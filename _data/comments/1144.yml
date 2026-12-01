@@ -1,0 +1,18 @@
+---
+- author: cdamian
+  content: Doesn't the new Google Maps API include geo-coding? I think this is a recent
+    addition, before you were just able to use coordinates. I know that maps.google.com
+    doesn't seem to have problems with addresses like "nw5 1lb, uk".
+  date: 2006-11-20 14:38:33
+  depth: 0
+  id: 2188
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: It's certainly supposed to. But it didn't work when I tried it. I should
+    really get on their forums and ask them why it didn't work.
+  date: 2006-11-20 15:09:28
+  depth: 0
+  id: 2189
+  parent: 0
+  url: http://dave.org.uk

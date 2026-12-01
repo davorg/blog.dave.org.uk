@@ -1,0 +1,16 @@
+---
+- author: M
+  content: "Dave,\r\nYour Wikipedia link here is broken. It's mixed up with an internal
+    link!\r\nhttp://blog.dave.org.uk/2012/03/en.wikipedia.org/wiki/Polygamy\r\nhttp://en.wikipedia.org/wiki/Polygamy"
+  date: 2012-03-06 10:46:15
+  depth: 0
+  id: 8496
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Damn. Yes, it was missing the http://. Fixed now. Thanks.
+  date: 2012-03-06 11:09:42
+  depth: 1
+  id: 8497
+  parent: 8496
+  url: http://dave.org.uk/

@@ -1,0 +1,31 @@
+---
+comments: true
+date: 2009-04-22 20:35:55
+layout: single
+permalink: /2009/04/local-planets.html
+render_with_liquid: false
+title: Local Planets
+wordpress_comments: 2
+wordpress_id: 1522
+categories: ["tech"]
+tags: ["feeds","local","planet","planet balham","planet clapham","planet streatham","planet tooting","tech","web"]
+---
+
+<p>Over the last few years I've written <a href="http://blog.dave.org.uk/2008/03/more-planets.html">a few times</a> about how I've been <a href="http://theplanetarium.org/">building planets</a>. A planet is a web site which aggregates web feeds on a particular topic and republishes them as a combined web site (almost certainly with a combined web feed as well). One of my earliest planets was <a href="http://planetbalham.org.uk/">Planet Balham</a> which combines feeds about Balham, the area of London where I live.</p>
+<p>The idea of using the internet to bring together local communities has been gaining a lot of traction recently, so I've been doing a bit of work on Planet Balham firstly to improve the design and secondly to make the content as interesting as possible. I've also promoting it a bit and, as a result of that work, someone suggested to me earlier today that a Planet Streatham might also be useful. For those of you who don't have an encyclopaedic knowledge of London geography I should probably point out that Streatham is the area to the east of Balham.</p>
+<p>I have a pretty good system in place for building planets quickly so in my lunch break I threw together a quick prototype for <a href="http://streatham.theplanetarium.org/">Planet Streatham</a>. And then (because I was on a roll) I did <a href="http://tooting.theplanetarium.org/">Planet Tooting</a> and <a href="http://clapham.theplanetarium.org/">Planet Clapham</a> too.</p>
+<p>Of course, the problem with building planets is finding good content. For Balham, I have some local knowledge and I'm pretty happy with what I have[1]. For Streatham, Tooting and Clapham I have less local knowledge and, to be honest, less inclination to research the subject. But I've discovered that you can actually build a decent local planet with just a few standard feeds. And those are what I've used for the new planets. I think these would be a good start for any local planet. The great thing about them is that it's easy to customise them for any other location.</p>
+<ul>
+<li>BBC Weather<br /><a href="http://news.bbc.co.uk/weather/forecast/4292/Next3DaysRSS.rss?area=Clapham">http://news.bbc.co.uk/weather/forecast/4292/Next3DaysRSS.rss?area=Clapham</a></li>
+<li>Flickr Photo Search<br /><a href="http://api.flickr.com/services/feeds/photos_public.gne?tags=clapham&amp;format=atom">http://api.flickr.com/services/feeds/photos_public.gne?tags=clapham&amp;format=atom</a></li>
+<li>Delicious Search<br /><a href="http://del.icio.us/rss/tag/clapham">http://del.icio.us/rss/tag/clapham</a></li>
+<li>Google News Search<br /><a href="http://news.google.com/news?q=clapham&amp;output=atom">http://news.google.com/news?q=clapham&amp;output=atom</a></li>
+<li>Technorati Search<br /><a href="http://feeds.technorati.com/search/clapham">http://feeds.technorati.com/search/clapham</a></li>
+<li>Twitter Search<br /><a href="http://search.twitter.com/search.atom?q=clapham">http://search.twitter.com/search.atom?q=clapham</a></li>
+</ul>
+<p>In all cases, I hope it's obvious how to customise the&nbsp; link.</p>
+<p>Automated searches aren't without their problem, of course. Since I've been following <a href="http://news.google.com/news?q=clapham">Google's news search for "Balham"</a>, I've learned more than I really wanted to about Nebraskan basketball player <a href="http://www.huskers.com/ViewArticle.dbml?DB_OEM_ID=100&amp;ATCLID=178570">Chris Balham</a>. But that's only to be expected and the "real" results far outweigh the problems. Initial results indicate that the problem might be worse for Planet Tooting. Tuning the search terms - perhaps to include "London" - might be an improvement.</p>
+<p>So I have basic planets for Streatham, Tooting and Clapham. I don't intend to spread my empire any further. But I'd really like to see more local planets like this springing up. I've already had a couple of people contact me on Twitter about creating others. There's already a <a href="http://planetse16.org.uk/">Planet SE16</a>, but there's no reason why every part of London shouldn't have one.</p>
+<p>The technology isn't hard. My planets are built with <a href="http://search.cpan.org/dist/Perlanet/">my own software</a>, but I expect pretty much any language will have some kind of planet application available. I'll write in more detail later this week about how I've built mine, but if I've inspired you to build one, please let me know and I'll start some kind of directory.</p>
+<p>[1] Still interested in adding more though, let me know if you know of a good local feed that I'm missing.</p>
+

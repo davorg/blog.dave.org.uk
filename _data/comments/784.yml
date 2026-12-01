@@ -1,0 +1,26 @@
+---
+- author: Lloyd
+  content: You can search for a URL - I've been playing around with Guardian URLs
+    for most of the day - which does sort of the same thing.
+  date: 2005-09-14 17:37:20
+  depth: 0
+  id: 1549
+  parent: 0
+  url: http://www.lllj.bet/blog
+- author: Aristotle Pagaltzis
+  content: <p>Searching for <a href="http://blogsearch.google.com/blogsearch?&amp;q=link%3Aplasmasturm.org"
+    rel="nofollow">link:plasmasturm.org</a> gives me the expected results.</p>
+  date: 2005-09-14 22:27:51
+  depth: 0
+  id: 1550
+  parent: 0
+  url: http://plasmasturm.org/
+- author: Dave Cross
+  content: Ah yes, "link:". I was going to try that, but forgot.But I wonder why there's
+    not a "Find pages that link to this blog" box on the <a href="http://blogsearch.google.com/blogsearch/advanced_blog_search"
+    rel="nofollow">advanced search page</a>.
+  date: 2005-09-15 10:08:47
+  depth: 0
+  id: 1551
+  parent: 0
+  url: http://dave.org.uk

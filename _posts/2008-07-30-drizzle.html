@@ -1,0 +1,25 @@
+---
+comments: true
+date: 2008-07-30 09:21:34
+layout: single
+permalink: /2008/07/drizzle.html
+render_with_liquid: false
+title: Drizzle
+wordpress_comments: 2
+wordpress_id: 1461
+categories: ["tech"]
+tags: ["database","drizzle","mysql","referential integrity","stored procs","tech","triggers","views"]
+---
+
+<p>When I first read about <a href="https://launchpad.net/drizzle">Drizzle</a> last week I assumed it was some kind of joke. It turns out that it isn't, so it just makes me a little depressed.</p>
+<p>Drizzle is[1] a cut-down version of <a href="http://www.mysql.com/">MySQL</a>. MySQL is the database server than has been known to make grown database designers cry because of its rather cavalier approach to the <a href="http://en.wikipedia.org/wiki/Relational_model">relational database model</a>. For much of its existence, MySQL didn't have many of the features that make databases useful - features like triggers, stored procedures and (specially) referential integrity. It was very fast, but it really couldn't be described as a relational database. It was just a data store with a vaguely SQL-like query languge. Over the last few years, MySQL has added more and more of these features and recent versions are very nearly like a real database[2].</p>
+<p>Of course, adding these more advanced features is going to effect the performance of the database. If you're checking referential integrity on each insertion, then things are bound to get slower. Or are they? I'm not sure that's the case. If you don't use the referential integrity checking in the database then you have to duplicate that functionality in your application code. But checking referential integrity is a core feature of a database system. That code is (hopefully) going to be well written. In most cases it's likely to be better than your code. So trusting the database to check referential integrity is likely to make your application seem slower until you turn off your own hand-crafted referential integrity code. Trust your database to do the work. It's what it's best at.</p>
+<p>But I think the damage has been done. There is a generation of database designers (and I use the term in a very loose sense) who don't know about "advanced" database features like referential integrity, triggers and views. They don't know about them because they learned database design whilst using an older version of MySQL which didn't have those features. Or they learned from someone who learned whilst using an older version of MySQL. We have systems like <a href="http://en.wikipedia.org/wiki/ActiveRecord_%28Rails%29">Activerecord</a> which encourage the developer to ignore the advanced features of the database and to use it as a dumb data store.</p>
+<p>So this generation of database designers don't see the need for these features and therefore don't use them. They see them as an unnecessary waste of resources which just slow down their application. In my opinion, if they learned about these features then they wouldn't think like that, but I'm not writing this entry just to plug my <a href="http://mag-sol.com/talks/yapc/2006/advdb/">Advanced Databases for Beginners</a> course.</p>
+<p>I don't deny for a second that many applications (mostly web sites as far as I can see) run really successfully without using these features. But as a database designer it makes me nervous. It's like programming without a safety net. Why take unnecessary risks with your business data?</p>
+<p>So this is the perceived need that Drizzle addresses. A need for a dumb data store that doesn't do any of the advanced things that a database should do. It's like we're turning back the clock to MySQL 3.x. And that's why Drizzle depresses me. It looks to me like a dumbed down tool for people who haven't taken the time to learn their craft.&nbsp; I spent far too much time working with MySQL 3.x. It always ended badly?</p>
+<p>Am I missing something here? Perhaps I'm a "database dinosaur" who just doesn't understand the new trends. Please point me at at articles that could enlighten me.</p>
+<p>But until you do, my databases will all include referential intergrity, triggers, views and stored procedures.</p>
+<p>[1] Or, more accurately, will be. It's a work in progress.<br />[2] Athough you still have to entertain doubts about a database system <a href="http://dev.mysql.com/doc/refman/5.0/en/server-sql-mode.html">which documents an option</a> (and one that is off by default) which makes it 'behave like a &#8220;<span class="quote">traditional</span>&#8221; SQL<br />
+database system'.</p>
+

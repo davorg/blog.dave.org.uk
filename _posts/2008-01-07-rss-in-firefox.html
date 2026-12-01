@@ -1,0 +1,28 @@
+---
+comments: true
+date: 2008-01-07 11:15:45
+layout: single
+permalink: /2008/01/rss-in-firefox.html
+render_with_liquid: false
+title: RSS in Firefox
+wordpress_comments: 2
+wordpress_id: 14
+categories: ["tech"]
+tags: ["firefox","media","newspapers","rss","times","web feeds"]
+---
+
+<p>Firefox (and, I assume, most other modern browsers) does some clever magic when viewing RSS feeds. It doesn't show the raw XML, but instead shows a neatly formatted version of the page along with a button allowing you to subscribe to the feed in your favourite feed reader.</p>
+<p>That, at least, is how it's supposed to work. It doesn't always work quite like that.</p>
+<p>I've received an email about my <a href="http://dave.org.uk/newsfeeds/">newsfeeds</a> page which points out that the <a href="http://www.timesonline.co.uk/tol/audio_video/rss/">feeds for The Times</a> don't seem to work correctly. If you go to a Times RSS feed (here's their <a href="http://www.timesonline.co.uk/tol/feeds/rss/topstories.xml">top stories feed</a> as an example) you get the raw RSS XML instead of the standard Firefox RSS viewer.</p>
+<p>So there's something about the Times RSS feeds that means that Firefox doesn't recognise it as an RSS feed. I've had a quick look, comparing the HTTP header that is returned to the header returned by <a href="http://www.guardian.co.uk/rss">a Guardian feed</a> but I can't see anything obvious. But there must be something that is controlling this behaviour.</p>
+<p>Does anyone know how Firefox recognises an RSS feed? Or is there anyone from The Times reading who would like to investigate why their feeds aren't working as expected?</p>
+<p><b>Update:</b> As pointed out in the comments, the problem is (rather obviously) that the Times feeds are being served with the incorrect Content-Type. There's a whole can of worms about what the correct Content-Type should be, but changing it to text/xml should tell Firefox to do the right thing. I've emailed the Times pointing out the issue. Let's hope they're more on the ball than the Sun's web team.</p>
+<p><b>Update:</b> Here we go again. <a href="http://www.timesonline.co.uk/tol/feeds/rss/topstories.xml">The Times top stories RSS feed</a> contains the following information:</p>
+<blockquote><p>&lt;webMaster>support@timesonline.co.uk&lt;/webMaster></p></blockquote>
+<p>But the mail I sent to that address bounced back as undeliverable.</p>
+<blockquote><p>&lt;support@timesonline.co.uk>:<br />
+143.252.81.140 does not like recipient.<br />
+Remote host said: 550 Mailbox unavailable or access denied - &lt;support@timesonline.co.uk><br />
+Giving up on 143.252.81.140.</p></blockquote>
+<p>What's the point of advertising an undeliverable address?</p>
+

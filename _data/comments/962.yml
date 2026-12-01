@@ -1,0 +1,67 @@
+---
+- author: Solveig Haugland
+  content: All books are most definitely not written in Word! Some people author in
+    Framemaker and deliver camera-ready (that's what I do and I love it). some people
+    author in InDesign (at O'Reilly notably), etc.I think anyone paying for Word should
+    definitely try OpenOffice as an alternative. Styles are far more reliable in OpenOffice,
+    which of course is very important for books.
+  date: 2006-03-27 16:05:20
+  depth: 0
+  id: 1927
+  parent: 0
+  url: http://openoffice.blogs.com
+- author: DJ
+  content: I wrote <a href='http://www.amazon.co.uk/exec/obidos/ASIN/0596002025/'
+    rel="nofollow">ProgJab</a> in DocBook (it was my choice, from DocBook or Word),
+    and <a href='http://www.amazon.co.uk/exec/obidos/ASIN/0596005504/' rel="nofollow">GPG</a>
+    in Word (the only real choice).Summary - DocBook was great; Word was a nightmare
+    and got in the way. I've never written anything substantial in Word before GPG,
+    and vowed never to again after GPG. That goes for Word and all other WYSIWYG WPs,
+    but especially Word. Text+markup is (and always will be by many people) highly
+    underrated.Hey, who turned off my 3270 terminal?
+  date: 2006-03-28 21:13:30
+  depth: 0
+  id: 1928
+  parent: 0
+  url: http://www.pipetree.com/qmacro
+- author: se71
+  content: ..ever heard of a self-fulfilling prophesy - you don't want to like Word,
+    and then you try and use it,  and then - miraculously, you don't like it!I'd quite
+    like to hear some concrete examples of what the problems are. Just turn it on,
+    start typing, and stop when you've finished. The 95% bloatware features can easily
+    be ignored.
+  date: 2006-03-30 08:47:36
+  depth: 0
+  id: 1929
+  parent: 0
+  url: http://se71.org/blog
+- author: davblog
+  content: |-
+    <strong>Why I Don't Use Word</strong>
+
+    Following on from Monday's post, I thought it might be interesting to go into a bit more detail about why...
+  date: 2006-03-31 09:39:27
+  depth: 0
+  id: 1932
+  parent: 0
+  url: http://blog.dave.org.uk/archives/000967.html
+- author: lee
+  content: I just saw this – X-Pubs 2006, Europe’s largest XML content management
+    and publishing conference. Looks like they have Ann Rockley and JoAnn Hackos,
+    plus Adobe, Mark Logic, XMetal, Idiom etc.Its on 2-21st June in LondonHave a lookwww.x-pubs.com
+  date: 2006-04-03 10:31:35
+  depth: 0
+  id: 1930
+  parent: 0
+  url: http://www.x-pubs.com
+- author: Nicole
+  content: Europe’s largest XML Conference X-Pubs 4th & 5th of June 2007(http://x-pubs.com)is
+    worth a look.Covers XML / DITA / CMS. 2006 was brilliant.End-users from Bombardier,
+    Schlumberger, BMJ, and the Irish Government are presenting their stories, AND
+    Michael Priestly (IBM), Steve Manning (Rockley Group), and other experts from
+    IBM, Adobe, PTC Arbortext,, XyEnterprise, Mekon, etc.
+  date: 2007-04-19 12:41:22
+  depth: 0
+  id: 1931
+  parent: 0
+  url: ''

@@ -1,0 +1,65 @@
+---
+- author: Matthew Malthouse
+  content: "The Tomorrow's World demo that I recall had them cutting four slots right
+    though an audio CD and having it still play.  This was, they claimed, because
+    of the over-kill error checking.\r\n\r\nI'd guess that when production started
+    in earnest error checking was sacrificed to stuffing more on the disc.  After
+    all who's going to cut the thing up and still expect it to play, right?  Only
+    so much went (all of it?) hat a speck of dust..."
+  date: 2011-02-03 07:38:38
+  depth: 0
+  id: 5837
+  parent: 0
+  url: http://www.guardian.co.uk
+- author: Jim
+  content: "I have a vague memory of them spreading jam (or maybe marmalade?) on a
+    disc and then playing it.  Years later I was told that they had spread the preserve
+    on the top side, which would of course have no effect on the readability of the
+    bottom side.\r\n\r\nAs for cutting slots, remember that the data on CDs (and DVDs
+    as far as I know) is written from the centre out, so any damage at the outside
+    edge, however dramatic, wouldn't be apparent until you played that far.  Unless
+    the disc was so unbalanced that it destroyed either itself or the player :-)"
+  date: 2011-02-03 13:57:41
+  depth: 1
+  id: 5843
+  parent: 5837
+  url: ''
+- author: Ian Howlett
+  content: 'How about a more radical solution: don''t watch films! Money saved, hours
+    of your life saved - job''s a good ''un!'
+  date: 2011-02-03 13:10:16
+  depth: 0
+  id: 5842
+  parent: 0
+  url: http://www.publisha.com
+- author: Kevin Spencer
+  content: "I just did the exact same thing with my Netflix account.  We've been paying
+    for something that we just don't use anymore.  I was grinning and nodding my head
+    as I read that you also found yourself not being in the mood to watch whatever
+    random DVD arrived in the post.  We found ourselves just sending the DVDs back
+    unwatched.\r\n\r\nWait, when did you switch from MT to Wordpress?  This might
+    explain why none of your posts have appeared in my feed reader of late ;-)"
+  date: 2011-04-08 16:36:48
+  depth: 0
+  id: 6029
+  parent: 0
+  url: http://kevinspencer.org
+- author: Geoffrey Rodgerson
+  content: Why have you charged me £6.99 for some thing I have not ordered or given
+    you permision to take it. I call this THEFT. please refund by return or I will
+    seek legal advice
+  date: 2015-03-11 23:37:16
+  depth: 0
+  id: 483929
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: |-
+    Hi Geoffery,
+
+    I don't think I have charged you £6.99. Are you mistaking me for someone else? Perhaps you think that I have some connection with LoveFilm. That's not the case, I'm just a customer. I don't even think that LoveFilm still exist - haven't they been completely subsumed by Amazon?
+  date: 2015-03-12 13:49:21
+  depth: 1
+  id: 484965
+  parent: 483929
+  url: http://dave.org.uk/

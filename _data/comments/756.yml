@@ -1,0 +1,43 @@
+---
+- author: Aristotle Pagaltzis
+  content: <p>I think it has to do with two things:</p><ul><li>Perl’s image, whereby
+    most people who’re not Perl programmers themselves think the language is either
+    ugly or passé, possibly even both. There’s not much we can do about that at this
+    point, unfortunately, though Perl6 being <em>new!</em> and <em>improved!</em>
+    will probably be a huge boon.</li><li>Perl’s crufty OO, which reinforces the notion
+    that Perl is ugly. There’s not been nearly enough evangelizing for writing Perl
+    OO code using inside-out objects. I hope <a href="http://search.cpan.org/dist/Class-Std/"
+    rel="nofollow">Class::Std</a> helps this at least a little. And Perl6 will start
+    with a clean slate here.</li></ul>
+  date: 2005-08-11 00:56:40
+  depth: 0
+  id: 1493
+  parent: 0
+  url: http://plasmasturm.org/
+- author: Adrian Howard
+  content: <p>In addition to what you and Aristotle said, the other thing is the sheer
+    number of Perl frameworks out there. OpenInteract, Bricolage, Maypole, Catalyst,
+    Krang, Bivio, AxKit, Mason, OpenFrame, TT2, etc. Everybody and their dog has their
+    own favourite.</p><p>On the Ruby side the vast majority have moved behind Rails
+    and that makes a big difference.</p><p>Ruby is hellishly nice language though.  I
+    love Perl, but recently whenever I see some Perl code I end up feeling that it
+    would be so much simpler in Ruby.</p>
+  date: 2005-08-11 14:09:18
+  depth: 0
+  id: 1494
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Adrian,It's important to compare like with like. And I think that your
+    list includes a number of things that can't be compared to Rails.Mason and TT2
+    are both components that you'd use to build a framework. And OpenInteract, Bricolage
+    and Krang are all applications that are build from a framework. Only Maypole and
+    Catalyst are really what I'd class as frameworks like Rails. This distinction
+    is, of course, fuzzy. I'm not really sure where to put AxKit in my categories.
+    It's somewhere between a component and a framework I suppose.And I don't know
+    enough about the other things on your list to know where to put them.
+  date: 2005-08-11 14:24:32
+  depth: 0
+  id: 1495
+  parent: 0
+  url: http://dave.org.uk

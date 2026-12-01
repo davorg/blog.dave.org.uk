@@ -1,0 +1,21 @@
+---
+comments: true
+date: 2009-05-08 14:05:12
+layout: single
+permalink: /2009/05/hack-day-plans.html
+render_with_liquid: false
+title: Hack Day Plans
+wordpress_comments: 1
+wordpress_id: 1525
+categories: ["tech"]
+tags: ["hackday","hackday london","local","location","openhacklondon","tech","web","web feeds","yahoo"]
+---
+
+<p>This weekend is Yahoo!'s <a href="http://groupsnearyou.com/">Hack Day</a>. And as in the last two years, I'm going to be there. Although (also like the last too years) I'm far to old and soft to consider staying up and hacking through the night. I'll be leaving at a reasonable time on Saturday evening to get home to a comfortable bed. This will be easier than in previous years as this year's venue is near the tube network (Alexandra Palace is a lovely venue - but a real bugger to get to).</p>
+<p>So the question is, what to hack on. Actually I already have some ideas. And (unsurprisingly for those of you who are regular readers) it'll be based around the local community stuff that I've been <a href="http://blog.dave.org.uk/2009/04/local-planets.html">writing about</a> (and <a href="http://www.lllj.net/blog/?p=799">talking to Lloyd about</a>) recently.</p>
+<p>Here's the current plan.</p>
+<p>Building local planets is all very well, but it can be hard work to get a good one going. As I've mentioned before, you need good local knowledge to pick up interesting feeds about a location. This certainly doesn't scale to building local community sites for the whole of the UK (well, not without a lot of help). But I think you can get a lot of the way there - close enough to be useful - with an automated process. Last month <a href="http://blog.dave.org.uk/2009/04/local-planets.html">I mentioned some feeds</a> that I was using as a basis for all of my local planets. I think that's an idea that is worth exploring further. There are other feeds that can be added to that list. Things like <a href="http://www.mysociety.org/">MySociety</a>'s <a href="http://www.fixmystreet.com/">FixMyStreet</a> and <a href="http://www.mysociety.org/projects/groupsnearyou/">GroupsNearYou</a>. There are also things like <a href="http://theyworkforyou.com/">TheyWorkForYou</a>'s feeds of when your MP has spaid something in Parliament.</p>
+<p>One problem with this approach is that localities aren't named consistantly. For some of these feed you need a placename (a Google news search for news mentioning "Balham") and for others you need a postcode (which MP represents SW12). I've been looking at Yahoo!'s <a href="http://developer.yahoo.com/geo/">GeoPlanet</a> API and it looks like it will get me some way towards solving this problem (as a bonus, there's already a <a href="http://search.cpan.org/dist/Net-GeoPlanet/">Perl module</a> for it).</p>
+<p>All of which leads me to my plan. A service that builds automated web sites providing local information for communities in the UK. I'm imagining that you put in a post code (or, perhaps, a placename) and it goes away and builds a useful and interesting web site for you.</p>
+<p>I have no idea how close I'll get in 24 hours of hacking, but it will be an interesting experiment. If you're going to be Hack Day and this sounds interesting to you, then please get in touch.</p>
+

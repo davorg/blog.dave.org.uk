@@ -1,0 +1,37 @@
+---
+- author: Craig
+  content: "While I very much agree that in modern applications forcing passwords
+    to be at most 10 characters is wrong, and that <a href=\"http://barkingiguana.com/2009/08/03/securing-passwords-with-salt-pepper-and-rainbows/\"
+    rel=\"nofollow\">plain-text passwords are evil</a>, there are three issues which
+    may be at work here which were recently discussed on the <a href=\"http://lists.webappsec.org/pipermail/websecurity_lists.webappsec.org/2011-May/007839.html\"
+    rel=\"nofollow\">Web Security mailing list</a>.\r\n\r\nA brief summary of the
+    points:\r\n\r\n1) Legacy systems suck. It's pretty easy to believe that a much
+    more limited system is still in use at an large ISP and that integration is an
+    issue, so passwords must be kept short. This costs (potentially quite a lot of
+    money which would have to be recouped somehow) to solve, and if passwords limited
+    to 10 characters are, after a risk assessment, discovered to be secure enough,
+    it may be a better decision to simply take that risk.\r\n\r\n2) Hashing massive
+    volumes of data can be expensive, so picking an upper limit to the input size
+    has to be done. Consider also that the has function designed to hash your password
+    should be slow and if possible should take up a lot of memory and CPU and suddenly
+    large numbers of large passwords become a very feasible operations issue.\r\n\r\n3)
+    There's a possible human factor here. I doubt this one is very likely, but where
+    it's possible to enter longer passwords it could also be possible that users feel
+    more secure typing longer passwords... and then writing them on pieces of paper
+    that they leave under their keyboards. It's possible to reduce the incidence of
+    this behaviour by limiting password size."
+  date: 2011-05-27 14:06:18
+  depth: 0
+  id: 6165
+  parent: 0
+  url: http://barkingiguana.com/
+- author: Ian Howlett
+  content: Hello Dave. I see that you write quite a few useful posts on these kind
+    of issues. I think it's time you put together a more formal list of all these
+    points that developers could refer to as a sort of checklist. This would be very
+    useful for people. Ian.
+  date: 2011-05-27 14:12:47
+  depth: 0
+  id: 6166
+  parent: 0
+  url: http://www.viewshound.com

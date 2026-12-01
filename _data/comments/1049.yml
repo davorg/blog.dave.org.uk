@@ -1,0 +1,33 @@
+---
+- author: Tom Morris
+  content: Nice, but it would be even nicer if Plagger / PlanetPlanet had OPML support.
+    It would mean that they could be included in OPML-powered directories.If OPML
+    were included and switched-on by default, it would help bootstrap the format and
+    allow developers to build a distributed blog directory - something we're slowly
+    doing, but it would speed it up an enormous amount.
+  date: 2006-06-30 15:04:04
+  depth: 0
+  id: 2049
+  parent: 0
+  url: http://blogs.opml.org/tommorris
+- author: Dave Cross
+  content: Tom,Looks like Plagger <i>does</i> have support for OPML  at both ends
+    of its processing (i.e. you can use an OPML file to define which <a href="http://search.cpan.org/dist/Plagger/lib/Plagger/Plugin/Subscription/OPML.pm"
+    rel="nofollow">feeds are aggregated</a> and you can also <a href="http://search.cpan.org/dist/Plagger/lib/Plagger/Plugin/Publish/OPML.pm"
+    rel="nofollow">publish an OPML file of your aggregated feeds</a>.As I said above,
+    the Plagger docs aren't great, but I'll see if I can get an OPML file published
+    for <a href="http://planetbalham.org.uk/" rel="nofollow">Planet Balham</a> over
+    the weekend.
+  date: 2006-06-30 15:16:29
+  depth: 0
+  id: 2050
+  parent: 0
+  url: http://dave.org.uk
+- author: Tom Morris
+  content: 'Cool stuff. Once you''ve got an OPML, I''ll put it in my big blogs directory.(Disclaimer:
+    I work for <a href="http://www.grazr.com" rel="nofollow">Grazr</a>, an OPML startup).'
+  date: 2006-06-30 21:44:34
+  depth: 0
+  id: 2051
+  parent: 0
+  url: http://blogs.opml.org/tommorris

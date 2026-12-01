@@ -1,0 +1,20 @@
+---
+comments: true
+date: 2006-07-28 12:49:21
+layout: single
+permalink: /2006/07/web-20-not-alwa.html
+render_with_liquid: false
+title: Web 2.0 Not Always Good
+wordpress_comments: 1
+wordpress_id: 1068
+categories: ["tech","web"]
+---
+
+<p>Yesterday's little spat about the BBC's weather data neatly illustrates a potential problem with the Web 2.0 "everything is an API" approach.</p>
+<p>To summarise what happened yesterday... For some months the BBC have been promising that weather feeds would be available from their <a href="http://backstage.bbc.co.uk/">Backstage</a> project. But they've been involved in protracted licensing negotiations with the Met Office which means that these feeds haven't yet been released. Yesterday Ben Metcalfe (who, until leaving the BBC a couple of months ago, lead Backstage) discovered that behind the BBC News site's new localisation features lurked access to an internal weather feed. He published this information <a href="http://benmetcalfe.com/blog/index.php/2006/07/27/finally-bbc-weather-rss-and-json-feeds/">on his blog</a> and to the Backstage mailing list. Ian Betteridge wrote a <a href="http://technovia.typepad.com/technovia/2006/07/if_web_20_has_a.html">stinging attack</a> on Ben for doing this and after a night's reflection Ben has now removed the information from his web site.</p>
+<p>It's clear that the feeds weren't for public use and Ben has admitted that he knew that before publishing his links. But I think it's naive of Ian to imply that Ben must have used insider information to work out how to access the feeds. It's something that any reasonably clued up geek with an HTTP traffic sniffer could have worked out in fifteen minutes.</p>
+<p>And that's where the problem lies. Or, at least, potentially lies. It's all very well building your web site out of feeds and APIs, but you need to realise that once you're using APIs like that on a public server then there will be curious geeks trying to work out how you did it. And generally succeeding pretty quickly.</p>
+<p>It's like the <a href="http://dave.org.uk/">BBC Radio streams</a>. On the BBC site they are accessed using a version of Real Player. This version of Real Player has had some features removed in order to make the rightsholders of the content happy. But the raw links are there in the BBC web pages. Anyone can access them with a little bit of work. The thing that the BBC were uncomfortable about my pages was that it made those raw links too easy to find. So, in the interest of helping the BBC in their negotiations with the rightsholders I removed those links from my pages. But they're still there in the BBC's web pages. Anyone else could publish them at any time.</p>
+<p>So by opening up you data in this way, you're also opening it up to abuse. Sure, you can stick terms and conditions all over your site, but that only stops some people. There are a lot of people out there with no regard for legal niceties like that. If it's important that these APIs and feeds are only used by certain people then you probably want to consider putting some kind of technological protection in place.</p>
+<p>I think that Ben was wrong to publish the information. But I don't think he used insider knowledge to do it. And I think that the BBC was being naive to think that the information wouldn't get into the public domain very quickly.</p>
+

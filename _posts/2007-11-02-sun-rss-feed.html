@@ -1,0 +1,26 @@
+---
+date: 2007-11-02 14:26:23
+layout: single
+permalink: /2007/11/sun-rss-feed.html
+render_with_liquid: false
+title: Sun RSS Feeds Broken
+wordpress_id: 1356
+categories: ["tech"]
+tags: ["rss","sun","tech","urls","validation"]
+---
+
+<p>It's been a while since the "sensational soaraway" <em>Sun</em> started publishing RSS feeds of their stories. I'm subscribed to a couple of their feeds (it keeps my blood pressure up) but I noticed a couple of hours ago that the feeds I was subscribed to no longer exist.</p>
+<p>It seems that at some point in the last few weeks they have completely revamped all of their feeds. The details of the new feeds are <a href="http://www.thesun.co.uk/sol/homepage/hygiene/rss_sign_up/article247949.ece">on their site</a>. Unfortunately the new feeds have been designed by someone who apparently knows very little about how RSS is supposed to work. These best example is that the links within the feeds are all relative instead of absolute - by which I mean that they don't include the server address. For example, one story in the current news feed contains the URL:</p>
+<ul>
+<li>/sol/homepage/sport/article420662.ece</li>
+</ul>
+<p>where it should be the full URL</p>
+<ul>
+<li>http://www.thesun.co.uk/sol/homepage/sport/article420662.ece</li>
+</ul>
+<p>Relative links only work for links within the same site. RSS feeds are (almost by definition) supposed to be displayed on other sites and therefore relative links won't work.</p>
+<p>Having discovered this, I decided to check the feed with the online web feed validation tool (something that the developers really should have done for themselves) only to find that <a href="http://feedvalidator.org/check.cgi?url=http%3A%2F%2Fwww.thesun.co.uk%2Fsol%2Fhomepage%2Ffeeds%2Frss%2Farticle247682.ece">they really haven't done very well at all</a>.</p>
+<p>Earlier this week, Martin pointed out that <a href="http://www.currybet.net/cbet_blog/2007/10/daily_star_rss_promo.php">the Daily Star have also started to publish RSS feeds</a>, so I was planning to do some work on my <a href="http://dave.org.uk/newsfeeds/">newspaper feeds page</a> this week. Looks like I'll have to do some work on the Sun section of that site as well.</p>
+<p><strong>Update:</strong> I was just looking at Martin's post about the <a href="http://www.currybet.net/cbet_blog/2007/11/top_100_british_newspaper_feeds_in_google_reader.php">top 100 UK newspaper web feeds</a> and I noticed that the most popular Sun feed (their news feed) had 12,000 subscribers (and that's just in Google Reader). The figures are for the old feed. As the old Sun feed now just returns a 404 error, the Sun have just potentially lost 12,000 readers. RSS feed addresses are as important as any other URL on you web site. It should be as permanent as you can possibly make it. If you change feed URLs for some reason then you should put redirections in place so that your old readers can still find you.</p>
+<p>This change gives every impression of being carried out by a complete amateur. I hope the Sun didn't pay too much for it.</p>
+

@@ -1,0 +1,34 @@
+---
+- author: Dave Hodgkinson
+  content: And you missed the greengrocer's apostrophe...
+  date: 2007-02-23 15:58:56
+  depth: 0
+  id: 2225
+  parent: 0
+  url: http://www.davehodgkinson.com/
+- author: Guide to IR35 Tax
+  content: IR35 Tax can be a nightmare for contractors. knowing exactly what it is
+    can be a nightmare. good luck with this petition.
+  date: 2011-11-17 11:02:57
+  depth: 0
+  id: 7335
+  parent: 0
+  url: http://www.sjdaccountancy.com/about/ir35_advice.html
+- author: Dave Cross
+  content: |-
+    Phil,
+
+    This post was from almost five years ago. The petition is long gone. Excellent advert for SJD's responsiveness :-)
+  date: 2011-11-17 11:07:54
+  depth: 1
+  id: 7336
+  parent: 7335
+  url: http://dave.org.uk/
+- author: Philip Billson
+  content: Sorry didnt notice the post date, just wanted to wish you good luck, obviously
+    a bit late on that one :D
+  date: 2011-11-17 12:31:14
+  depth: 2
+  id: 7338
+  parent: 7336
+  url: ''

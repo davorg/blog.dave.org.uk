@@ -1,0 +1,16 @@
+---
+- author: Martin
+  content: Looks like they've sussed it and have replaced the Twitter feed with a
+    text version. Does this mean they're now flouting Twitter guidelines?
+  date: 2015-04-25 09:12:26
+  depth: 0
+  id: 535843
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: "Martin,\r\n\r\nDoesn't look like that to me. I still see my embedded tweet."
+  date: 2015-04-25 13:23:42
+  depth: 1
+  id: 536133
+  parent: 535843
+  url: http://dave.org.uk/

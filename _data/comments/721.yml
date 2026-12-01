@@ -1,0 +1,19 @@
+---
+- author: Warren Togami
+  content: I have absolutely no idea how you have a 7 in your local.cf.  Fedora has
+    never shipped spamassassin with a changed default.  You are either using a package
+    from elsewhere, or some other software has modified your local.cf for some odd
+    reason.
+  date: 2005-07-12 09:10:47
+  depth: 0
+  id: 1441
+  parent: 0
+  url: ''
+- author: www.arcadeuk.com
+  content: My Fedora core 4 has spam assassin with a default of 7 aslo. Thanks for
+    the handy tip
+  date: 2006-06-09 15:05:43
+  depth: 0
+  id: 1442
+  parent: 0
+  url: http://www.arcadeuk.com

@@ -1,0 +1,187 @@
+---
+- author: Nick Grimshaw
+  content: Also controversial, but have you considered just not using Fedora?
+  date: 2011-08-29 09:40:09
+  depth: 0
+  id: 6858
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: "Well, switching to a Mac would entail not using Fedora.\r\n\r\nBut, yes,
+    I've started using Ubuntu in my current client's office. And their new default
+    interface, Unity, is no better than GNOME 3.\r\n\r\nAnd I'm loathe to give up
+    Fedora. Fifteen years of experience in Red Hat based distributions is a lot to
+    give up."
+  date: 2011-08-29 09:43:42
+  depth: 1
+  id: 6859
+  parent: 6858
+  url: http://dave.org.uk/
+- author: Rhesa
+  content: "At least with Ubuntu, you can easily switch to Gnome Classic on the login
+    screen (and that's sticky).\r\n\r\nI tried Unity for a couple of hours, but it
+    doesn't fit me at all. I will probably like Gnome 3 as much as you do..."
+  date: 2011-08-29 09:54:56
+  depth: 0
+  id: 6860
+  parent: 0
+  url: ''
+- author: Rich
+  content: "Don't worry about GNOME 3.  Just switch over the XFCE.  It's broadly similar
+    to GNOME 2 and actively maintained.\r\n\r\nyum install @XFCE\r\n\r\nThen log out,
+    and on the login screen select \"XFCE 4 Session\"."
+  date: 2011-08-29 12:00:15
+  depth: 0
+  id: 6861
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: I'll certainly be trying that. But it seems a shame that the GNOME developers
+    force me into making that choice.
+  date: 2011-08-29 13:20:12
+  depth: 1
+  id: 6862
+  parent: 6861
+  url: http://dave.org.uk/
+- author: Kevin Spencer
+  content: As someone who made the jump from a Dell Laptop running Ubuntu to a Macbook
+    Pro in 2008, I honestly haven't been happier or more productive.  YMMV of course,
+    and every desktop OS sucks in its own special way.  I've just found OS X sucks
+    a little less.
+  date: 2011-08-29 16:03:28
+  depth: 0
+  id: 6863
+  parent: 0
+  url: http://kevinspencer.org
+- author: Jim
+  content: "I'll second this comment (or should that be \"+1\" as I believe the kids
+    are saying ;-).  Much as I enjoyed tweaking stuff in Linux (Mandrake was my distribution
+    of choice), since switching to OS X I've spent a lot less time maintaining the
+    system and a lot more time getting on with everything else.  And if you do enjoy
+    fiddling with the gubbins there are at least two projects (Fink and Darwin Ports)
+    which make lots of open source software readily available :-)\r\n\r\nAnd I'll
+    give one tip for OS X which would have helped me no end.  When installing native
+    Mac apps they come on a disk image.  When you open this you see the contents in
+    Finder, often as the icon for the new app with an arrow pointing to the icon for
+    the Mac Applications folder.  What this means is so simple that it took a seasoned
+    IT veteran like myself a couple of days to find out: you're supposed to drag the
+    new icon onto the Applications icon, which will copy it there and thus install
+    it."
+  date: 2011-08-30 11:48:45
+  depth: 1
+  id: 6867
+  parent: 6863
+  url: ''
+- author: Ian Howlett
+  content: Yep, what they said. I started using a Macbook Pro in 2008 and it just
+    works (most of the time) - no need to faff about, I can just get on with my real
+    work!
+  date: 2011-09-03 20:04:50
+  depth: 2
+  id: 6885
+  parent: 6867
+  url: http://www.viewshound.com
+- author: Frank Wales
+  content: "Welcome to the GNOME Hater's Club; I've been in it so long, it's hard
+    to remember when it came into existence. (Shortly after the GNOME developers started
+    taking arrogantly uninformed decisions, I think. Or, around five minutes after
+    the GNOME project started.)\r\n\r\nThe only thing I miss from switching from KDE
+    on Gentoo Linux to OS X as my laptop operating system is focus-follows-mouse.
+    And it's not enough of a compelling feature to keep me away from the general just-get-stuff-done-without-fuss
+    niceness that is a MacBook Pro.\r\n\r\nYou'll probably find KDE 4 to be pretty
+    useable after GNOME 2, although it's not as useable as KDE 3.5.10 was before they
+    torched that boring-yet-utilitarian desktop and barged off into some Brave New
+    World of shiny-shiny clunky-clunky, which they're still trying to shore up with
+    huge, awkward widgets and ill-thought-through visual crapulence.\r\n\r\nBasically,
+    good luck. :-)"
+  date: 2011-08-29 16:08:04
+  depth: 0
+  id: 6864
+  parent: 0
+  url: http://blog.frankwales.com
+- author: TJL
+  content: A fork of gnome 2 is already in the works its called mate. XFCE and LXDE
+    are also pretty good choices too. Or you could just use gnome fallback mode.  Personally,
+    I kinda like gnome 3. I've been a fan of full screen menus since ubuntu netbook
+    remix and the dynamic workspaces is a pretty neat feature. You are right though,
+    gnome 3 is pretty much unusable until you install a few extensions. Gnome 3 is
+    still pretty new though, so I'm sure it will get better.
+  date: 2011-08-30 19:50:35
+  depth: 0
+  id: 6871
+  parent: 0
+  url: ''
+- author: paulez
+  content: "What you are describing is that you want to adapt Gnome 3 to be able to
+    use it like Gnome 2.\r\nThe best way to do this is to use Gnome 3 fallback mode,
+    which looks like Gnome 2 was, but lacks functionality.\r\nI get used to Gnome
+    3 by trying to adapt my work-flow to Gnome 3 and not adapting Gnome 3 to my work-flow,
+    but I know this is somewhat difficult when you've been using it for years. Maybe
+    in future release Gnome fallback mode will be more useable, and Gnome Shell more
+    customizable to behave more like Gnome 2.\r\nIt's well-known that users don't
+    like changes, so it doesn't surprise me that many people dislike Gnome 3. Gnome
+    guys tried to create new user experience for desktop.  This is a good think from
+    my point of view, because we have been stuck in Windows 95 paradigm for years
+    in major desktop environment. Creating a new paradigm is risky, but show that
+    GNU/Linux desktop is innovative."
+  date: 2011-09-01 15:16:30
+  depth: 0
+  id: 6877
+  parent: 0
+  url: ''
+- author: Mike Ratcliffe
+  content: I couldn't agree more, Gnome 3 is a disaster. They really need to fork
+    it.
+  date: 2011-09-27 21:44:14
+  depth: 0
+  id: 6950
+  parent: 0
+  url: http://www.msi-stuff.com
+- author: blackbelt_jones
+  content: "You know, I've been eating cereal with the same basic spoon for about
+    50 years.  So I mentioned my problem to the gnome developers, and they were nice
+    enough to design an innovative new spoon for me, with a clean rectangular shape,
+    \ They also removed the ugly and obtrusive handle.\r\n\r\n&gt;&gt;Or you could
+    just use gnome fallback mode.\r\n\r\nYou mean KDE?"
+  date: 2011-10-02 09:25:39
+  depth: 0
+  id: 6982
+  parent: 0
+  url: http://www.kiaragnulinux.blogspot.com
+- author: blackbelt_jones
+  content: "Seriously, my friend, my advice is that you do your best to roll with
+    it.   As a KDE user, I went through something like this a couple of years ago.
+    \ Three years later, I'm still using the Classic KDE interface that I had three
+    years ago.  KDE has been forked, and that means that the community has more choices.
+    \ It all worked out for the best.  \r\n\r\nThe power of developers is one of the
+    challenges of free software, but I think that in the end free software will take
+    care of you.  Just consider the community.  Some people like KDE4, and some people
+    like Gnome 3, and I wouldn't want to deprive them of their crazy choices."
+  date: 2011-10-02 18:00:28
+  depth: 0
+  id: 6984
+  parent: 0
+  url: http://www.kiaragnulinux.blogspot.com
+- author: Fidjet
+  content: "I've been a linux user for about 12 years, and I have to admit I was reluctant
+    on upgrading to a distro that uses gnome 3 due to reviews &amp; blogs. After about
+    2 weeks of using it, I must admit I couldn't be happier!!  I find it extremely
+    efficient when it comes to using multiple work spaces, quick keyboard short-cuts,
+    and since I love to use my keyboard for efficiency I couldn't ask for much more.
+    \r\n\r\nMy workplace required me to support Macbooks so obviously I had to learn
+    to use OS X.  I love the touch interface for OS X but I must admit I find it faster
+    STILL to do things in GNOME 3 than on Mac with slick touch gestures once you get
+    used to it.  Once you train your brain to accept efficient change it is amazing
+    how quickly you can adapt. (Tip is to try to put any your human emotion to deny
+    change.  I know this is difficult for most linux folk.)\r\n\r\nMy experience has
+    been great but that doesn't mean it is perfect for everyone.  Now when I use OS
+    X or Windoze it feels like I'm working on a Fisher Price wanna be computer.  GNOME
+    3 does need some improvements, but it definitely changes the way an interface
+    should be and I applaud the developers for what they have given me for free.\r\n\r\nThank
+    you to the GNOME team and to all those that allow me to continue to use great
+    open source software without having to take out a second mortgage. :)"
+  date: 2011-10-06 01:45:44
+  depth: 0
+  id: 7008
+  parent: 0
+  url: ''

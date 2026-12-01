@@ -1,0 +1,21 @@
+---
+comments: true
+date: 2005-10-07 13:06:38
+layout: single
+permalink: /2005/10/on-databases.html
+render_with_liquid: false
+title: On Databases
+wordpress_comments: 5
+wordpress_id: 805
+categories: ["programming","rails","ruby","tech"]
+tags: ["database"]
+---
+
+<p>Last week David Heinemeier Hansson wrote a rather <a href="http://www.loudthinking.com/arc/000516.html">controversial piece</a> about the use of stored procedures, triggers and relational constraints in databases. Later in the week Alex Bunardzic <a href="http://lesscode.org/2005/09/29/should-database-manage-the-meaning/">backed him up</a>. What they both seem to be saying is that because we now have powerful tools to represent our data models in code[1] then there is no longer any requirement for the database to use any of these features which model parts of an application's business logic. The argument seems to be that they want to model all of the business logic in the application code and that splitting it between the code and the database only complicates matters unnecessarily.</p>
+<p>I just can't agree with this point of view. If there are business rules which describe the valid states of your data then those rules belong in the database. The most obvious reason for this is that there will always be other applications that want to access the data in your database. These systems might not be built using the same tools as your original application and that makes it unlikely that they will be able to use your carefully constructed ActiveRecord code. Which means that someone else will need to reimplement the same business rules using their own favourite technology. And everytime the same logic gets reimplemented, there's a chance that discrepancies will creep in. This is the <a href="http://c2.com/cgi/wiki?DontRepeatYourself">Don't Repeat Yourself</a> principle in action.</p>
+<p>The original articles recognise this problem and they think they have an answer. They talk about the difference between <a href="http://martinfowler.com/bliki/DatabaseStyles.html">application databases and integration databases</a>. They say that their rules only apply to "application databases",  which are database that only support a single application, as opposed to "integration databases" which are there to share data between multiple applications.</p>
+<p>I think that this distinction is nonsense. In the real world, these "application databases" simply don't exist. Or, rather, there are so of them  that it's not worth considering them separately. Oh sure, most databases start out supporting a single application. But once you start getting an interesing amount of data in it, there will be other applications that want to use it. And then they'll want to start adding their data to your database. And before you know it your "single application" database is the company data warehouse.</p>
+<p>Yes I'm exaggerating. But it happens. I've been building databases for almost twenty years and I don't think I've every seen one that didn't eventually become an "integration database". And for a multi-application database you need to put as much as possible of the business logic into the database.</p>
+<p>If the Ruby on Rails people are seeing a lot of single application databases then good luck to them. But I think it puts a serious question mark over their experiences with databases in the real world.</p>
+<p>[1] They are tailking about the Ruby on Rails database access layer, ActiveRecord, but their points are just as applicable to things like Perl's Class::DBI or Java's HIberate.</p>
+

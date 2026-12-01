@@ -1,0 +1,21 @@
+---
+- author: todder
+  content: So what's the professional opinion on creating fields for data like email
+    address sizes, for example I have a set of users who register via the internet.
+    Basically 99% of them have an email address of less than 32 chars, and 100% have
+    an email less than 64 chars, but according to RFC the local part can be 64 chars,
+    and the domain part can be 255 chars. Should I just use 64 chars, and notify the
+    users that they were silly to choose such a long email address...?
+  date: 2006-11-16 17:13:23
+  depth: 0
+  id: 2103
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: If you use a VARCHAR column then there's no problem. You'll just use the
+    amount of storage that you need.
+  date: 2006-11-17 17:00:15
+  depth: 0
+  id: 2104
+  parent: 0
+  url: http://dave.org.uk

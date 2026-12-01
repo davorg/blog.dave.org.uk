@@ -1,0 +1,17 @@
+---
+comments: true
+date: 2007-05-17 10:06:22
+layout: single
+permalink: /2007/05/openid.html
+render_with_liquid: false
+title: OpenID
+wordpress_comments: 7
+wordpress_id: 1273
+categories: ["blogging"]
+---
+
+<p>Following requests from a number[1] of readers, I've implemented <a href="http://openid.net/">OpenID</a> for the authentication of commenters on this blog. That means you no longer need to authenticate using TypeKey (although that remains an option). It's worth pointing out that LiveJournal users already have a OpenID account, just use the full URL of your LiveJournal blog (e.g. <a href="http://davorg.livejournal.com/">http://davorg.livejournal.com</a>).</p>
+<p>So the usual caveats apply. If you see anything weird going on with comments in the next couple of weeks, please let me know.</p>
+<p>If you run a Movable Type blog and you're interested in adding OpenID support, then you might be interested to know that I used <a href="http://markpasc.org/code/mt/openid_comments/">this plugin</a>. I had one small problem. The plugin includes a version of the Perl module URI::Fetch which is rather old. Too old, in fact, to work with the Feed.App plugin that I also use. Removing the version of URI::Fetch that was bundled with the OpenID plugin solved the problem.</p>
+<p>[1] And, yes, one <em>is</em> a number.</p>
+

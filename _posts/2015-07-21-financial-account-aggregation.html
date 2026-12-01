@@ -1,0 +1,47 @@
+---
+comments: true
+date: 2015-07-21 13:05:50
+layout: single
+permalink: /2015/07/financial-account-aggregation.html
+render_with_liquid: false
+title: Financial Account Aggregation
+wordpress_comments: 2
+wordpress_id: 3438
+categories: ["tech"]
+tags: ["aggregation","finance","money dashboard","password","security","tech"]
+---
+
+<p>Three years ago, I wrote a blog post entitled <a href="http://blog.dave.org.uk/2012/03/internet-security-rule-one.html">Internet Security Rule One</a> about the stupidity of sharing your passwords with anyone. I finished that post with a joke.</p>
+<blockquote><p>Look, I’ll tell you what. I’ve got a really good idea for an add-on for your online banking service. Just leave the login details in a comment below and I’ll set it up for you.</p></blockquote>
+<p>It was a joke because it was obviously ridiculous. No-one would possibly think it was a good idea to share their banking password with anyone else.</p>
+<p>I should know not to make assumptions like that.</p>
+<p>Yesterday I was made aware of a service called <a href="https://www.moneydashboard.com/">Money Dashboard</a>. Money Dashboard aggregates all of your financial accounts so that you can see them all in one convenient place. They can then generate all sorts of interesting reports about where your money is going and can probably make intelligent suggestions about things you can do to improve your financial situation. It sounds like a great product. I'd love to have access to a system like that.</p>
+<p>There's one major flaw though.</p>
+<p>In order to collect the information they need from all of your financial accounts, they need your login details for the various sites that you use. And that's a violation of the Internet Security Rule One. You should never give your passwords to anyone else - particularly not passwords that are as important as your banking password.</p>
+<p>I would have thought that was obvious. But they have 100,000 happy users.</p>
+<p>Of course they have have <a href="https://www.moneydashboard.com/security">a page on their site</a> telling you exactly how securely they store your details. They use "industry-standard security practices", their application is read-only "which means it cannot be used for withdrawals, payments or to transfer your funds". They have "selected partners with outstanding reputations and extensive experience in security solutions". It all sounds lovely. But it really doesn't mean very much.</p>
+<p>It doesn't mean very much because at the heart of their system, they need to log on to your bank's web site pretending to be you in order to get hold of your account information. And that means that no matter how securely they store your passwords, at some point they need to be able to retrieve them in plain text so they can use them to log on to your banks web site. So there must be code somewhere in their system which punches through all of that security and gets the string "pa$$word". So in the worst case scenario, if someone compromises their servers they will be able to get access to your passwords.</p>
+<p>If that doesn't convince you, then here's a simpler reason for not using the service. Sharing your passwords with anyone else is almost certainly a violation of your bank's terms and conditions. So if someone does get your details from Money Dashboard's system and uses that information to wreak havoc in your bank account - good luck getting any compensation.</p>
+<p>Here, for example, are <a href="http://www1.firstdirect.com/content_static/pdf/account_terms_1114.pdf">First Direct's T&amp;Cs</a> about this (in section 9.1):</p>
+<blockquote><p>You must take all reasonable precautions to keep safe and prevent fraudulent use of any cards, security devices, security details (including PINs, security numbers, passwords or other details including those which allow you to use Internet Banking and Telephone Banking).</p>
+<p>These precautions include but are not limited to all of the following, as applicable:</p>
+<p>[snip]</p>
+<ul>
+<li><strong>not allowing anyone else to have or use your card or PIN or any of our security devices, security details or password(s) (including for Internet Banking and Telephone Banking) and not disclosing them to anyone, including the police, an account aggregation service that is not operated by us</strong></li>
+</ul>
+</blockquote>
+<p>Incidentally, that "not operated by us" is a nice piece of hubris. First Direct run their own account aggregation service which, of course, they trust implicitly. But they can't possibly trust anybody else's service.</p>
+<p>I started talking about this on Twitter yesterday and I got <a href="http://www.twitlonger.com/show/n_1sn43u5">this response</a> from the <a href="https://twitter.com/moneydashboard">@moneydashboard</a> account. It largely ignores the security aspects and concentrates on why you shouldn't worry about breaking your bank's T&amp;Cs. They seem to be campaigning to get T&amp;Cs changed so allow explicit exclusions for sharing passwords with account aggregation services.</p>
+<p>I think this is entirely wrong-headed. I think there is a better campaign that they should be running.</p>
+<p>As I said above, I think that the idea of an account aggregation service is great. I would love to use something like Money Dashboard. But I'm completely unconvinced by their talk of security. They need access to your passwords in plain text. And it doesn't matter that their application only reads your data. If someone can extract your login details from Money Dashboard's systems then they can do whatever they want with your money.</p>
+<p>So what's the solution? Well I agree with one thing that Money Dashboard say in their statement:</p>
+<blockquote><p>All that you are sharing with Money Dashboard is data; data which belongs to you. You are the customer, you should be telling the bank what to do, not the other way around!</p></blockquote>
+<p>We should be able to tell our banks to share our data with third parties. But we should be able to do it in a manner that doesn't entail giving anyone full access to our accounts. The problem is that there is only one level of access to your bank account. If you have the login details then you can do whatever you want. But what if there was a secondary set of access details - ones that could only read from the account?</p>
+<p>If you've used the web much in recent years, you will have become familiar with this idea. For example, you might have wanted to give a web app access to your Twitter account. During this process you will be shown a screen (which, crucially, is hosted on Twitter's web site, not the new app) asking if you want to grant rights to this new app. And telling you which rights you are granting ("This app wants to read your tweets." "This app wants to tweet on your behalf.") You can decide whether or not to grant that access.</p>
+<p>This is called <a href="https://en.wikipedia.org/wiki/OAuth">OAuth</a>. And it's a well-understood protocol. We need something like this for the finance industry. So that I can say to First Direct, "please allow this app to read my account details, but don't let them change anything". If we had something like that, then all of these problems will be solved. The Money Dashboard statement points to <a href="http://fdata.org.uk/">the Financial Data and Technology Association</a> - perhaps they are the people to push for this change.</p>
+<p>I know why Money Dashboard are doing what they are doing. And I know they aren't the only ones doing it (<a href="https://www.mint.com/">Mint</a>, for example, is a very popular service in the US). And I really, really want what they are offering. But just because a service is a really good idea, shouldn't mean that you take technical short-cuts to implement it.</p>
+<p>I think that the "Financial OAuth" I mentioned above will come about. But the finance industry is really slow to embrace change. Perhaps the Financial Data and Technology Association will drive it. Perhaps one forward-thinking bank will implement it and other bank's customers will start to demand it.</p>
+<p>Another possibility is that someone somewhere will lose a lot of money through sharing their details with a system like this and governments will immediately close them all down until a safer mechanism is in place.</p>
+<p>I firmly believe that systems like Money Dashboard are an important part of the future. I just hope that they are implemented more safely than the current generation.</p>
+<p>&nbsp;</p>
+

@@ -1,0 +1,16 @@
+---
+comments: true
+date: 2005-10-20 08:36:06
+layout: single
+permalink: /2005/10/activerecord-do.html
+render_with_liquid: false
+title: ActiveRecord Does It Wrong
+wordpress_comments: 5
+wordpress_id: 822
+categories: ["tech"]
+tags: ["conferences","database","dhh","euro oscon","programming","rails","ruby","tech"]
+---
+
+<p>I'm listening to the keynotes on the final day of EuroOSCON and David Heinemeier Hansson is talking about the secrets of Ruby on Rails. He talks about how they promote "convention over configuration" and how that means that you don't have to describe the same object attribute multiple times. This is a great idea, but one of the key parts of Rails (ActiveRecord, the part that talks to your database) forces developers to break this rule. When defining objects in ActiveRecord you need to describe all of the relationships that the object has with other objects (tables) in the database. This is repeating information that should be stored in the database. All databases (well, all databases that you should consider for serious development) allow you to define these relationships in the database metadata. Why doesn't ActiveRecord pull back this information from there? I suspect that it might be because most Rails users will be using MySQL as their database. And MySQL doesn't exactly make it easy to extract this data.</p>
+<p>I've written about this before. This post is really just here as a pointer so that new readers can find my <a href="http://blog.dave.org.uk/archives/000803.html">previous</a> <a href="http://blog.dave.org.uk/archives/000805.html">articles</a>.</p>
+

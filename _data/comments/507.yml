@@ -1,0 +1,14 @@
+---
+- author: Jonathan Buchanan
+  content: That kind of layout can be made to work in IE, but this is acheived by
+    "breaking" absolute positioning, so it's only of any use if there are no other
+    absolutely positioned elements on the page.Here's an example using conditional
+    comments to add the extra CSS to hack it for IE (you could link an older stylesheet
+    in for IE instead, I suppose):<a href="http://insin.woaf.net/web/layout/fixed/"
+    rel="nofollow"><a href="http://insin.woaf.net/web/layout/fixed/" rel="nofollow"><a
+    href="http://insin.woaf.net/web/layout/fixed/" rel="nofollow">http://insin.woaf.net/web/layout/fixed/</a></a></a>
+  date: 2004-11-22 16:43:11
+  depth: 0
+  id: 990
+  parent: 0
+  url: http://insin.woaf.net

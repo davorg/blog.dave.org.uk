@@ -1,0 +1,33 @@
+---
+- author: downlode.org
+  content: It matters very much. There's already enough of a problem with phishing
+    attacks; we should not be making anyone get used to giving their password to a
+    third party for anything.The one-word answer is, of course, <a href="http://oauth.net/"
+    rel="nofollow">OAuth</a>. As a technical solution for accessing private data exists
+    now, there is no longer any excuse for exhibiting this antipattern.
+  date: 2008-07-17 17:34:26
+  depth: 0
+  id: 2440
+  parent: 0
+  url: ''
+- author: jerakeen.org
+  content: Gmail do have a 'proper' bounce auth mechanism for getting your address
+    book now, for this exact reason. Not that many people have implemented it. <a
+    href="http://flickr.com/import/people/" rel="nofollow">Flickr have</a>, and <a
+    href="http://www.dopplr.com/account/invitations_via/gmail" rel="nofollow">Dopplr
+    have</a> (I work for Dopplr). I don't know of any others off the top of my head.<a
+    href="http://www.facebook.com/invite.php" rel="nofollow">Facebook get this wrong
+    for gmail</a>, though they do the right thing for Hotmail contacts import. Annoying.
+  date: 2008-07-17 17:36:45
+  depth: 0
+  id: 2441
+  parent: 0
+  url: ''
+- author: https://me.yahoo.com/a/4kS5BKxkodmUi1YidMec1JGkHQ--#ad41f
+  content: 'The Moo example is a non-issue: Check the URL of the page you are typing
+    your LinkedIn username and password into: it''s a secure page from LinkedIn.'
+  date: 2008-07-24 10:53:32
+  depth: 0
+  id: 2442
+  parent: 0
+  url: ''

@@ -1,0 +1,58 @@
+---
+- author: Steve
+  content: I was having similar problems with my bank.  I tried to log in using Mozilla
+    on Linux and it wouldn't let me in.  I then tried Mozilla on my Mac, and it worked
+    just fine.  After a little more experimenting, I realized my bank's website will
+    not authenticate customers if their USER_AGENT passed in by the browser has Linux
+    in it.  Thankfully, blocking on the USER_AGENT is pretty easily gotten around
+    with Konqueror.
+  date: 2004-04-30 14:43:23
+  depth: 0
+  id: 544
+  parent: 0
+  url: http://www.fisharerojo.org
+- author: pete
+  content: I had the same issue with first direct. I desperately want to get rid of
+    IE altogether, so i sent an email to them. My reply is as follows:Thank you for
+    your message dated 16-Jan-2005, regarding the new internet banking plus service.Unfortunately,
+    it is not possible to access the internet banking plus service using alternative
+    operating systems and browsers. The service requires the use of certain ActiveX
+    controls which allow your computer to make the internet banking plus service a
+    secure and highly interactive experience. As a result the service is currently
+    only available using Windows and Internet Explorer.In addition, the ActiveX controls
+    are used to create a Digital Safe and run the functionality in the internet banking
+    plus service on the computer. At present, other operating systems and browsers
+    do not support the use of these ActiveX controls.We may review this at a later
+    date and appreciate you taking the time to send us your comments. Your message
+    has been passed to our e-Commerce Project Team.Please let us know if you require
+    anything further.RegardsMatt PinderElectronic ServicesFirst Direct have been a
+    really good service to me , but they've really got to learn that sooner or later
+    people aren't going to stand for it. If i was a MAC user then I would be so insulted.
+  date: 2005-01-24 16:00:13
+  depth: 0
+  id: 545
+  parent: 0
+  url: ''
+- author: DaveK
+  content: Being a recent convert to Firefox I have just got round to doing something
+    as basic as trying to print my First Direct statements - surprise surprise - you
+    can only do that with IE as well.
+  date: 2005-02-07 20:25:51
+  depth: 0
+  id: 546
+  parent: 0
+  url: http://www.brentwoodtc.org
+- author: DaveK
+  content: 'Got a replay from First Direct as follows:07-Feb-2005   22:32To: Dave
+    KingabyRe: Internet BankingThank you for your message dated 07-Feb-2005, regarding
+    the above.When printing statements from Mozilla Firefox the browser will cache
+    the page onto the hard drive before printing the statement. On secure sites it
+    is always possible to save the contents and therefore Firefox may have problems
+    printing.Internet Explorer is designed to send the contents of a page directly
+    to the printer without caching the details on the computer.Please let us know
+    if you require anything further.Ketan RanmalElectronic Services'
+  date: 2005-02-08 09:26:32
+  depth: 0
+  id: 547
+  parent: 0
+  url: http://www.brentwoodtc.org

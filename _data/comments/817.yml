@@ -1,0 +1,44 @@
+---
+- author: Ian Howlett
+  content: I've found loads of sites where it's hard to find the actual feed URL.
+    Is there an official stardard for this? If not, there should be.While I'm on this
+    subject, I'd argue that the trouble with standards is that they're too hard to
+    find, so you don't know whether or not you're complying. There needs to be a single
+    proper way to find and access standards information.
+  date: 2005-10-14 13:53:32
+  depth: 0
+  id: 1604
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Well, Ben's <a href="http://www.amazon.co.uk/exec/obidos/ASIN/0596008813/davblog-21/"
+    rel="nofollow">excellent book</a> covers all of that, but in summary I'd say that
+    you need:<ul><li>An orange icon that contains a link to the feed</li><li>&lt;link
+    rel="alternate" ... /> links in the HTML header to enable autodiscovery.</li></ul>I've
+    been planning an article on this for some time... it's just a case of finding
+    the round tuits.
+  date: 2005-10-14 14:00:44
+  depth: 0
+  id: 1605
+  parent: 0
+  url: http://dave.org.uk
+- author: Simon Rumble
+  content: I think you're expecting a little much from TFL.  This is, after all, the
+    same organization that expects to be able to control who links to their site and
+    how:<a href="http://journeyplanner.tfl.gov.uk/user/XSLT_REQUEST?language=en&itdLPxx_view=AddToWebsite2"
+    rel="nofollow"><a href="http://journeyplanner.tfl.gov.uk/user/XSLT_REQUEST?language=en&itdLPxx_view=AddToWebsite2"
+    rel="nofollow"><a href="http://journeyplanner.tfl.gov.uk/user/XSLT_REQUEST?language=en&itdLPxx_view=AddToWebsite2"
+    rel="nofollow">http://journeyplanner.tfl.gov.uk/user/XSLT_REQUEST?language=en&itdLPxx_view=AddToWebsite2</a></a></a>
+  date: 2005-10-14 16:37:15
+  depth: 0
+  id: 1606
+  parent: 0
+  url: http://www.rumble.net/
+- author: Dave Cross
+  content: Simon,That's _very_ funny. They really don't understand the intahweb do
+    they :)
+  date: 2005-10-14 16:42:24
+  depth: 0
+  id: 1607
+  parent: 0
+  url: http://dave.org.uk

@@ -1,0 +1,20 @@
+---
+comments: true
+date: 2006-11-20 12:45:27
+layout: single
+permalink: /2006/11/geocoding-the-u.html
+render_with_liquid: false
+title: Geo-Coding the UK
+wordpress_comments: 2
+wordpress_id: 1144
+categories: ["programming","tech"]
+---
+
+<p>I'm currently building a web site that will involve plotting the positions of buildings onto maps. I'm going to be using <a href="http://maps.google.co.uk/">Google maps</a> for that. Unfortunately, the data that I need to plot is a list of postcodes and as far as I can see, the best way to plot stuff on a Google map is by using its latitude and longitude.</p>
+<p>So I needed a way to convert UK postcodes to lat/long. The frustrating part is that I know that the BBC has an application that does that (and many, many other things) and that they have been planning to release it as part of <a href="http://backstage.bbc.co.uk/">Backstage</a> for some time but that licensing issues have been preventing that from happening.</p>
+<p>And licensing is at the heart of the problems faced by people trying to write geographical systems for the UK. Most of the truely useful data is owned by commercial organisations who want to make money out of it. Postcode information is owned by the Post Office and a lot of other data is owned by the <a href="http://en.wikipedia.org/wiki/Ordnance_Survey">Ordnance Survey</a>. And the licenses for this data are expensive enough to prevent most people from using it. This is the basis of the <i>Guardian</i>'s <a href="http://www.freeourdata.org.uk/">Free Our Data</a> campaign.</p>
+<p>At this point, I should point out a couple of projects that are trying to address this problem by building a free database of postcodes - <a href="http://www.freethepostcode.org/">Free The Postcode</a> and <a href="http://www.npemap.org.uk/">New Popular Edition Maps</a>. I'd urge you to visit both of these sites and tell them about any postcodes that you know.</p>
+<p>Unfortunately, the coverage of both of these projects was too patchy to be of any use to me. But then someone pointed me at <a href="http://nearby.org.uk/">nearby.org.uk</a> and all my problems were solved. This site converts between many UK geographical coordinate systems - including converting postcodes to lat/long. And it has a nice web services API which made it simple to write a program to grab the hundred or so values that I wanted.</p>
+<p>All in all, a successful afternoon's work.</p>
+<p>Oh, and whilst experimenting with Google maps, I built this - <a href="http://dave.org.uk/gmap/">places I have lived in London</a></p>
+

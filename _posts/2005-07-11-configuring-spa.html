@@ -1,0 +1,20 @@
+---
+comments: true
+date: 2005-07-11 14:40:04
+layout: single
+permalink: /2005/07/configuring-spa.html
+render_with_liquid: false
+title: Configuring Spamassassin
+wordpress_comments: 2
+wordpress_id: 721
+categories: ["email","spam","tech"]
+---
+
+<p>I moved my email handling to a new server a month or so ago and since them I've noticed a larger than usual amount of spam getting into my inbox rather than being caught by <a href="http://spamassassin.apache.org/">Spamassassin</a>. Today I decided that enough was enough and that I'd investigate further.</p>
+<p>My first theory was that in moving my configuration onto the new server, I'd somehow lost my database of Bayesian scores but no, that still seemed to be be intact.</p>
+<p>Then I checked the spam score on on of the spam mails that had found its way into my inbox. It was 6.5. And everything over 5 is supposed to be identified as spam. Except on this box it wasn't. I'd installed Spamassassin from an RPM file provided by <a href="http://fedora.redhat.com/">Fedora</a>. And they had changed the default spam score from 5 to 7.</p>
+<p>And guess what. <i>Every</i> piece of spam that found its way into my inbox has a spam score of between 5 and 7.</p>
+<p>So a quick edit to /etc/mail/spamassassin/local.cf and everything seems to be back to normal.</p>
+<p>Which makes me wonder why the Fedora people decided to mess with the defaults. If it ain't broke, don't fix it.</p>
+<p><b>Update:</b> If you're on a Fedora system and you're having the same problem, don't forget to run "service spamassassin restart" in order for your changes to be registered.</p>
+

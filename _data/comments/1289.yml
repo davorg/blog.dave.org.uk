@@ -1,0 +1,29 @@
+---
+- author: hendry.myopenid.com
+  content: I really recommend <a href="http://princexml.com/" rel="nofollow">PrinceXML</a>
+    for turning HTML (or XML) into PDF.It's great. The license cost is a bit steep,
+    though in demo mode it is usable. However it embeds a little Prince logo in top
+    right corner of every page, which isn't too bad.As for S5, I remember it being
+    JS heavy (could be wrong). Might I suggest the CSS projection media type and the
+    Firefox extension FullerScreen:<a href="https://addons.mozilla.org/en-US/firefox/addon/4650"
+    rel="nofollow"><a href="https://addons.mozilla.org/en-US/firefox/addon/4650" rel="nofollow">https://addons.mozilla.org/en-US/firefox/addon/4650</a></a>I
+    like it so much, I've included it by default in the WebOS, <a href="http://webconverger.com/"
+    rel="nofollow">Webconverger</a> which I help develop.
+  date: 2007-06-05 17:33:58
+  depth: 0
+  id: 2323
+  parent: 0
+  url: http://hendry.iki.fi
+- author: LanX
+  content: We discussed this on the last perlmongers meeting in Frankfurt.I'm not
+    using S5, but it should be straightforward to add a printing css, and then print
+    to pdf.Check the examples on this (German) page <a href="http://de.selfhtml.org/css/eigenschaften/printlayouts.htm"
+    rel="nofollow">http://de.selfhtml.org/css/eigenschaften/printlayouts.htm</a> they
+    work perfectly for my firefox.Changing CSS and starting to print can be integrated
+    in  a bookmarklet, so you can convert any S5-presentation into pdf.Hope it helps.Cheers
+    Rolf
+  date: 2008-11-25 10:06:07
+  depth: 0
+  id: 2324
+  parent: 0
+  url: ''

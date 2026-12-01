@@ -1,0 +1,34 @@
+---
+- author: Dave Hodgkinson
+  content: Are they paying any more?
+  date: 2007-02-01 13:38:07
+  depth: 0
+  id: 2206
+  parent: 0
+  url: http://www.davehodgkinson.com/
+- author: Dave Cross
+  content: <blockquote>Are they paying any more?</blockquote>It's not quite back to
+    1999 levels, but it's getting close. It'll get there in the next few months.
+  date: 2007-02-01 13:47:18
+  depth: 0
+  id: 2207
+  parent: 0
+  url: http://dave.org.uk
+- author: Mike Woods
+  content: Yes, I work in Staines, and seen the job advertisements but they usually
+    are more specific in their requirements. eg. Perl, and Postgres experience. Now
+    I write Perl programs that interface with Oracle and mySQL and need very little
+    knowledge of the said DBMS. I wonder who writes the job requirements, if they
+    knew something about Perl, everybody uses DBI/DBD to interface to DBMSs. But when
+    you enquire about the job they always quote "they need Postgres experience".Indeed
+    I have this theory that there isn't an IT resouce problem, it's just employers
+    expecting to find somebody with exactly the experience and skills they require
+    and not accepting somebody who may match the 70% of what they want. The same goes
+    for programming languages; they are simply tools it's the ability to write and
+    design a program that is important. All programming languages have similar concepts
+    and can be easily picked up.
+  date: 2007-02-13 22:33:35
+  depth: 0
+  id: 2208
+  parent: 0
+  url: ''

@@ -1,0 +1,13 @@
+---
+- author: Kevin Spencer
+  content: When I upgraded to MT4.0 I also ran across the hyphens vs underscores issue.  And
+    in true not-very-helpful-at-all fashion, I don't bloody remember what I did to
+    fix it nor did I write it down.I *think* it was something to do with archive mapping
+    on entry templates.  I *think* I had to change the hyphens to underscores and
+    then rebuild.Could I be any less helpful?  Sorry mate.  If I suddenly have an
+    "aha" moment as to exactly what I did I'll , er, let you know.
+  date: 2007-09-14 19:24:35
+  depth: 0
+  id: 2381
+  parent: 0
+  url: http://kevinspencer

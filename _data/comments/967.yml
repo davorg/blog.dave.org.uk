@@ -1,0 +1,66 @@
+---
+- author: Aristotle Pagaltzis
+  content: <p>Personally, I find it much easier to get plaintext + markup to look
+    the way I intend to than figuring out WYSIWYG + magic keystrokes. Expressing complex
+    things like nested lists with headers inside blockquotes is completely straightforward
+    with markup but an excercise in hair-pulling with WYSIWYG apps. Additionally,
+    using lightweight markup like Markdown makes source documents just as readable
+    as the formatted end result.</p><p>Something you didn’t mention explicitly (although
+    your point about using standard tools alludes to it) is that being plaintext makes
+    a document easy to track using standard version control systems. In comparison,
+    the builtin versioning in MSWord and friends is limited and unreliable (although
+    admittedly, the integration makes some nice visualisation features possible).</p><p>Finally,
+    as far as I’m concerned, MSWord can’t hold a candle to vim’s raw editing power.
+    Other people will want to substitute Emacs here if they belong to that church
+    – but the point is that proficiency with a powerful editor gives you productivity
+    far beyond anything you could achieve with MSWord.</p>
+  date: 2006-04-01 01:34:26
+  depth: 0
+  id: 1937
+  parent: 0
+  url: http://plasmasturm.org/
+- author: Ian Howlett
+  content: Personally I prefer UltraEdit on Windows to vim or emacs, but each to their
+    own.Anyway, Dave, what is it exactly that you do with your text files using unix
+    that is so useful but that Word won't do? I'm sure there are lots of things, but
+    I just can't think of them.
+  date: 2006-04-01 18:00:21
+  depth: 0
+  id: 1938
+  parent: 0
+  url: http://www.ianhowlett.com
+- author: Dave Cross
+  content: Ian,I've already mentioned getting the word count across multiple files
+    and Aristotle has mentioned source code control. Of course, it's possible to store
+    binary word processing documents in source code control as well, but showing the
+    differences between versions becomes much harder for non-text formats.And then
+    there's stuff like, searching for files using a combination of 'find' and 'grep'
+    or making changes to multiple files with one command line Perl program.But, to
+    me, the major advantage is knowing that anyone on any computer in the world will
+    be able to open my document with just the tools that come as standard with their
+    operating system.
+  date: 2006-04-02 10:50:11
+  depth: 0
+  id: 1939
+  parent: 0
+  url: http://dave.org.uk
+- author: Clint Laskowski
+  content: I write a lot of shorter reports adn my tools of choice are TextPad (a
+    great Windows text editor) and ReST (Restructured Text, part of the DocUtils package).
+    ReST is easy to read, yet can be quickly converted to HTML. I also like to use
+    KeyNote, a hierarchical notebook. I set KeyNote to format all nodes (pages in
+    the notebook) to be monospaced (Courier), 9pt. I cut and paste between TextPad
+    and KeyNote as needed. TextPad has very nice regex-based search and replace. Many
+    times I don't even convert to HTML, etc., since ReST is so easy to read.<a href="http://www.textpad.com/"
+    rel="nofollow"><a href="http://www.textpad.com/" rel="nofollow">http://www.textpad.com/</a></a><a
+    href="http://docutils.sourceforge.net" rel="nofollow"><a href="http://docutils.sourceforge.net"
+    rel="nofollow">http://docutils.sourceforge.net</a></a><a href="http://docutils.sourceforge.net/rst.html"
+    rel="nofollow"><a href="http://docutils.sourceforge.net/rst.html" rel="nofollow">http://docutils.sourceforge.net/rst.html</a></a><a
+    href="http://www.tranglos.com/free/keynote.html" rel="nofollow"><a href="http://www.tranglos.com/free/keynote.html"
+    rel="nofollow">http://www.tranglos.com/free/keynote.html</a></a>-- Clint (clint
+    at robotic dot com)
+  date: 2006-04-04 20:59:09
+  depth: 0
+  id: 1940
+  parent: 0
+  url: http://www.robotic.com

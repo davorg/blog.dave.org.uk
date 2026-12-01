@@ -1,0 +1,42 @@
+---
+- author: Alex mclintock
+  content: |-
+    My Be Broadband was down for nearly 24 hours but was only fixed when I realised that it had already been migrated to Sky and my router was still trying to access Be's DNS servers....I had in fact been told this was happening on a different (later) date.
+
+    So I am migrated to Sky and I have already noticed 'brown outs'... Not terribly happy, but not yet annoyed enough to leave.
+  date: 2014-04-16 21:22:14
+  depth: 0
+  id: 12391
+  parent: 0
+  url: ''
+- author: Aaron Crane
+  content: |-
+    Hi, Dave. I had essentially the same history with Be as you did, right down to merely not getting round to switching to a different provider. I'm relieved that our internet was only out for a day, not a week, but I can also warn you that our throughput has dropped by a third now that we do have a connection. My exchange has just been upgraded to fibre, so I'm going with BT as the lowest-friction option, but they can't give me an engineer appointment for another few weeks, so I can't report on it yet.
+
+    Oddly, Sky didn't even make me speak to the retention department when I requested a MAC. When the operator asked why I was switching, I said (politely, I hope) that I never wanted to be a Sky customer in the first place, and network performance had dropped substantially since the switch, so there was nothing that would make me want to stay with Sky. To her credit, she merely thanked me for explaining.
+
+    My experience with Virgin Media has been that their network has really terrible performance, so personally, I'm avoiding them like the plague. But that was some years ago now, so it's possible they've fixed the problems since then.
+  date: 2014-04-16 21:30:22
+  depth: 0
+  id: 12395
+  parent: 0
+  url: http://aaroncrane.co.uk/
+- author: Chris
+  content: Hi Dave, I ended up in a similar situation with another provider, ADSL24,
+    who were very technically competent but who were bought by Coms who are apalling.  I
+    too was looking for a decent replacement.  I moved to Andrews &amp; Arnold and
+    can heartily recommend them to anyone who is remotely clued up.
+  date: 2014-04-19 23:50:31
+  depth: 0
+  id: 14509
+  parent: 0
+  url: ''
+- author: Sky phone number customer service advisor
+  content: If you call up Sky and explain this situation I am sure they would try
+    to compensate you or at the very least attempt to dissuade you from joining Virgin
+    Media :)
+  date: 2014-06-02 14:32:03
+  depth: 0
+  id: 51131
+  parent: 0
+  url: http://www.sky-customerservice.co.uk/

@@ -1,0 +1,96 @@
+---
+- author: Michel Valdrighi
+  content: <p>From my limited experience, there are two problems with automagically
+    finding out foreign keys:</p><ol><li>SGBDs differ wildly in how they allow you
+    to query them for metadata.</li><li>You can't tell the difference between an has_one
+    and a has_many relationship by just looking at table descriptions.</li></ol><p>The
+    first one is only a matter of implementation.<br />The second one would require
+    either some arcane SQL or some hint in the model's class -- and then you might
+    aswell describe the whole relationship in the model.</p>
+  date: 2005-10-20 14:50:29
+  depth: 0
+  id: 1615
+  parent: 0
+  url: http://zengun.org/weblog/
+- author: Dave Cross
+  content: "Michel,\r\n\r\nThanks for your comments.\r\n\r\nAs you say, the first
+    problem is simply a matter of implementation. The ORM is going to need to have
+    pluggable modules for dealing with different database systems. This is just one
+    more thing that will need to go into those modules. In many cases, the code might
+    already exist. For example, in Perl all database access goes through the DBI module
+    and underneath the DBI module you have a DBD (database driver module) which is
+    specific to the database that you are using. Recent versions of the DBI specification
+    include a subroutine called 'foreign_key_info' which the DBD modules should implement.
+    Given a table name, this function will return details of the foreign keys. Any
+    ORM built in Perl can therefore simply reuse this functionality.\r\n\r\nI think
+    that your second problem is wrong. If you have a foreign key that is also marked
+    as only containing unique values then it must represent a one to one relationship.
+    In fact if your database system supports it, you should probably think about setting
+    up your tables so that the foreign key in the dependent table is also its primary
+    key. That way the two tables will share the same primary key."
+  date: 2005-10-22 08:53:20
+  depth: 0
+  id: 1616
+  parent: 0
+  url: http://dave.org.uk
+- author: David Heinemeier Hansson
+  content: "Please tell me how to implement the following associations using database
+    introspection:\r\n\r\n<pre>class Project \"Milestone\", :order => \"created_at
+    DESC\"\r\n  has_many :milestones, :order => \"deadline_at DESC\"\r\n  has_one
+    :leader, :class => \"Person\", :foreign_key => \"leader_id\"\r\nend</pre>\r\n\r\nWhile
+    database introspection in some aspects can handle the superficial cases, it can't
+    handle no where near the bulk of the real-life cases.\r\n\r\nThis means that you'd
+    have to investigate multiple sources to identify all the collections available.
+    So if you want to be DRY in this aspect, you can do as many Rails developers already
+    do: Don't respecify this information in the database (that is, don't use foreign
+    key constraints or constraints of any kind). All the 37signals applications behave
+    like this.\r\n\r\nSo whether or not to be DRY in this case is fully determined
+    by your own actions."
+  date: 2005-10-22 11:39:22
+  depth: 0
+  id: 1617
+  parent: 0
+  url: http://www.loudthinking.com
+- author: Dave Cross
+  content: "David,\r\n\r\nYou're talking Ruby which is a language that I'm only just
+    starting to learn so I'm not sure that I understand exactly what you mean, but
+    here's my attempt anyway.\r\n\r\nYou have three tables called project, person,
+    and milestone. The project table has a non-null column called leader_id which
+    is a foreign key that links back to the person table (a project always has exactly
+    one leader, but a person can lead more than one project). The milestone table
+    has a non-null column called project_id which is a foreign key to the project
+    table (a milestone belongs to exactly one project but a project has many milestones).\r\n\r\nAssuming
+    that your latest_milestone attribute is the latest completed milestone and that
+    the milestone table has a date_completed column, then there's no need for a latest_milestone
+    attribute as you can always get that information without it and adding it would
+    denormalise the data model. However, it's possible that you might want to deliberately
+    denormalise the database by adding the latest_milestone column and I assume that
+    is the situation that you are suggesting. In that case I would add the latest_milestone
+    column to the project table as a foreign key to the milestone table and I would
+    have this column updated in the update trigger on the milestone table. In my opinion
+    using triggers like this is the only sensible way to allow denormalised data in
+    your database.\r\n\r\nSo in this case I don't agree that database introspection
+    isn't up to the job. I do, however, agree that there may be some (rare) cases
+    where you can't store all of the required metadata in the database. In those cases,
+    you <i>will</i> need to put some of the the metadata in the ORM but that should
+    be your last resort and you shouldn't use it as an excuse to move all of the metadata
+    out of the database. As I've <a href=\"http://blog.dave.org.uk/archives/000803.html\"
+    rel=\"nofollow\">written previously</a>, I think that's a terrible idea. The metadata
+    should always be stored at the lowest level possible - i.e. in the database whenever
+    possible. If your database system of choice prevents you from doing that then
+    you need to get a better database system."
+  date: 2005-10-22 15:42:33
+  depth: 0
+  id: 1618
+  parent: 0
+  url: http://dave.org.uk
+- author: davblog
+  content: |-
+    <strong>Joel on Rails</strong>
+
+    Joel Spolsky has been playing with Ruby on Rails. He's written about some of the problems that he found. This...
+  date: 2006-02-17 09:56:23
+  depth: 0
+  id: 1619
+  parent: 0
+  url: http://blog.dave.org.uk/archives/000923.html

@@ -1,0 +1,28 @@
+---
+- author: Ian Howlett
+  content: Why is this exciting, exactly?
+  date: 2005-10-31 22:31:55
+  depth: 0
+  id: 1630
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: I can think of three good reasons just off the top of my head.<ul><li>The
+    content of the database will be interesting. I can see myself wasting hours exploring
+    it.</li><li>It'll be one of the biggest and most complex Ruby on Rails programs.
+    It'll be interesting to see how Rails scales.</li><li>Matt, Ben and Murray all
+    have in depth knowledge of how the semantic web should work. It'll be interesting
+    to see how they use technologies like FOAF and RDF to model the data.</li></ul>
+  date: 2005-10-31 22:54:06
+  depth: 0
+  id: 1631
+  parent: 0
+  url: http://dave.org.uk
+- author: Ian Howlett
+  content: Ah, the semantic web. Well that is pretty interesting, although I don't
+    know much about it beyond what wikipedia has to offer.
+  date: 2005-11-01 12:05:42
+  depth: 0
+  id: 1632
+  parent: 0
+  url: ''

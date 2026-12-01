@@ -1,0 +1,23 @@
+---
+comments: true
+date: 2003-07-30 15:37:08
+layout: single
+permalink: /2003/07/shoddy-journali.html
+render_with_liquid: false
+title: Shoddy Journalism
+wordpress_comments: 1
+wordpress_id: 208
+categories: ["tech"]
+---
+
+<p>I've just read <a href="http://news.com.com/2100-1033_3-5055803.html?tag=fd_lede1_hed">U.S. shrugs off world's address shortage</a> which is an interesting article about how the world is running out of IP addresses and how the new IP standard IPv6 addresses(!) this problem.</p>
+<p>But the article is full of basic errors. Here's one.</p>
+<blockquote><p><i>IPv6 addresses are 128 bits. The resulting list of IP addresses is two googols long, an enormous number.</i></p></blockquote>
+<p>The bit about IPv6 addresses being 128 bits is true. It's the rest that's nonsense. As anyone who followed the recent <i>Who Wants To Be A Millionaire</i> cheating scandal knows, a googol is 1e100 (i.e. 1 followed by 100 zeroes). That's a large number.</p>
+<p>The number of IPv6 addresses is simple to calculate. If there are 128 bits and each bit can be 1 or 0 then there are 2**128 (where ** means "to the power of") addresses. This number is about 3.4e38. Still a huge number, but nowhere near the size of 2 googols (or even 1 googol).</p>
+<p>Here's another interesting sounding fact, that turns out to be nonsense.</p>
+<blockquote><p><i>IPv6 creates enough IP addresses for every person on Earth to have 1,000 Web-enabled devices.</i></p></blockquote>
+<p>Now, 1,000 personal IP addresses sounds like a lot. But remember when 64k sounded like a lot of memory in a computer? It's quite possible that in a few decades time we all have a use for more than 1,000 IP addresses. IPv6 is supposed to deal with these issues for centuries to come.</p>
+<p>And, of course, it does. One <a href="http://www.ibiblio.org/lunarbin/worldpop">current estimate</a> has just under 6.5 billion people living on Earth right now. Another quick calculation and we can see that 3.4e3 IP addresses spread between 6.5e9 people gives us 5.2e28 IP addresses each. Plenty to go round for years to come.</p>
+<p>All of this is just simple mathematics. I really don't understand why the author of the article couldn't run some simple checks to verify the accuracy of what he was saying.</p>
+

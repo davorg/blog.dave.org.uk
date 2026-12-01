@@ -1,0 +1,46 @@
+---
+date: 2015-08-14 13:02:05
+header:
+  image: /wp-content/uploads/2015/08/converters.png
+  teaser: /wp-content/uploads/2015/08/converters.png
+layout: single
+permalink: /2015/08/writing-books-the-easy-bit.html
+render_with_liquid: false
+title: Writing Books (The Easy Bit)
+wordpress_id: 3446
+categories: ["tech"]
+tags: ["amazon","calibre","ebook","kindlegen","pandoc","tech"]
+---
+
+<p>Last night I spoke at a <a href="http://london.pm.org/">London Perl Mongers</a> meeting. As part of the talk I spoke about a toolchain that I have been using for creating ebooks. In this article I'll go into a little more detail about the process.</p>
+<p>Basically, we're talking about a process that takes one or more files in some input format and (as easily as possible) turns them into one or more output formats which can be described as "ebooks". So before we can decided which tools we need, we should decide what those various file formats should be.</p>
+<p>For my input format I chose <a href="http://daringfireball.net/projects/markdown/">Markdown</a>. This is a text-based format that has become popular amongst geeks over the last few years. Geeks tend to like text-based formats more than the proprietary binary formats like those produced by word processors. This is for a number of reasons. You can read them without any specialised tools. You're not tied down to using specific tools to create them. And it's generally easier to store them in a revision management system like <a href="https://github.com/">Github</a>.</p>
+<p>For my output formats, I wanted <a href="https://en.wikipedia.org/wiki/EPUB">EPUB</a> and <a href="https://en.wikipedia.org/wiki/Mobipocket">Mobipocket</a>. EPUB is the generally accepted standard for ebooks and Mobipocket is the ebook format that Amazon use. And I also wanted to produce <a href="https://en.wikipedia.org/wiki/Portable_Document_Format">PDFs</a>, just because they are easy to read on just about any platform.</p>
+<p>(As an aside, you'll notice that I said nothing in that previous paragraph about <a href="https://en.wikipedia.org/wiki/Digital_rights_management">DRM</a>. That's simply because nice people don't do that.)</p>
+<p>Ok, so we know what file formats we'll be working with. Now we need to know a) how we create the input format and b) how we convert between the various formats. Creating the Markdown files is easy enough. It's just a text file, so any text editor would do the job (it would be interesting to find out if any word processor can be made to save text as Markdown).</p>
+<p>To convert our Markdown into EPUB, we'll need a new tool. <a href="http://pandoc.org/">Pandoc</a> describes itself as "a universal document converter". It's not quite universal (otherwise that would be the only tool that we would need), but it is certainly great for this job. Once you have installed Pandoc, the conversion is simple:</p>
+<pre>pandoc -o your_book.epub title.txt your_book.md --epub-metadata=metadata.xml --toc --toc-depth=2</pre>
+<p>There are two extra files you need here (I'm not sure why it can't all be in the same file, but that's just the way it seems to be). The first (which I've called "title.txt"), contains two lines. The first line has the title of your book and the second has the author's name. Each line needs to start with a "%" character. So it might look like this:</p>
+<pre>% Your title
+% Your name</pre>
+<p>The second file (which I've called "metadata.xml") contains various pieces of information about the book. It's (ew!) XML and looks like this:</p>
+<pre class="lang:xhtml decode:true ">&lt;metadata xmlns:dc="http://purl.org/dc/elements/1.1/"&gt;
+  &lt;dc:title id="main"&gt;Your Title&lt;/dc:title&gt;
+  &lt;meta refines="#main" property="title-type"&gt;main&lt;/meta&gt;
+  &lt;dc:language&gt;en-GB&lt;/dc:language&gt;
+  &lt;dc:creator opf:file-as="Surname, Forename" opf:role="aut"&gt;Forename Surname&lt;/dc:creator&gt;
+  &lt;dc:publisher&gt;Your name&lt;/dc:publisher&gt;
+  &lt;dc:date opf:event="publication"&gt;2015-08-14&lt;/dc:date&gt;
+  &lt;dc:rights&gt;Copyright ©2015 by Your Name&lt;/dc:rights&gt;
+&lt;/metadata&gt;</pre>
+<p>So after creating those files and running that command, you'll have an EPUB file. Next we want to convert that to a Mobipocket file so that we can distribute our book through Amazon. Unsurprisingly, the easiest way to do that is to use a piece of software that you get from Amazon. It's called Kindlegen and you can <a href="http://www.amazon.com/gp/feature.html?docId=1000765211">download it from their site</a>. Once it is installed, the conversion is as simple as:</p>
+<pre>kindlegen perlwebbook.epub</pre>
+<p>This will leave you with a file called "your_book.mobi" which you can upload to Amazon.</p>
+<p>There's one last conversion that you might need. And that's converting the EPUB to PDF. Pandoc will make that conversion for you. But it does it using a piece of software called LaTeX which I've never had much luck with. So I looked for an alternative solution and found it in <a href="http://calibre-ebook.com/">Calibre</a>. Calibre is mainly an ebook management tool, but it also converts between many ebook formats. It's pretty famous for having a really complex user interface but, luckily for us, there's a command line program called "ebook-convert" - which we can use.</p>
+<pre>ebook-convert perlwebbook.epub perlwebbook.pdf</pre>
+<p>And that's it. We start with a Markdown file and end up with an ebook in three formats. Easy.</p>
+<p>Of course, that really is the easy part. There's a bit that comes before (actually writing the book) and a bit that comes after (marketing the book) and they are both far harder. Last year I read a book called <em><a href="http://apethebook.com/">Author, Publisher, Entrepreneur</a></em> which covered these three steps to a very useful level of detail. Their step two is rather different to mind (they use Microsoft Word if I recall correctly) but what they had to say about the other steps was very interesting. You might find it interesting if you're thinking of writing (and self-publishing) a book.</p>
+<p>I love the way that ebooks have democratised the publishing industry. Anyone can write and publish a book and make it available to everyone through <a href="http://amazon.co.uk/">the world's largest book distribution web site</a>.</p>
+<p>So what are you waiting for? Get writing. If you find my toolchain interesting (or if you have any comments on it) then please let me know.</p>
+<p>And let me know what you've written.</p>
+

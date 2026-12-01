@@ -1,0 +1,103 @@
+---
+- author: Adam Auden
+  content: <p>Which suprises you more, that MS are using their installed software
+    base to tout their own standards, or that they're to tight to pay the small licence
+    fee required for an MPEG1 encoder? Frankly I would expect nothing less on either
+    count.</p><p>As for free mp3 encoders for Windows I have little experience.  MusicMatch
+    used to suck a lot.  <a href="http://cdexos.sourceforge.net/" rel="nofollow">CDeX</a>
+    comes recommended from a friend, but I've never tried it.</p>
+  date: 2005-03-09 13:12:49
+  depth: 0
+  id: 1326
+  parent: 0
+  url: http://bimble.net/
+- author: se71
+  content: I think it's time to move away from win98 really. I know that's not much
+    help, but support for this OS is getting less and less. I <a>tried </a> to install
+    Rails on it last weekend and failed, the installer just doesn't work.iTunes on
+    Win2K automatically converts WMA files to MP3 for you by the way.
+  date: 2005-03-09 14:44:42
+  depth: 0
+  id: 1327
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: I suspect you're right about moving away from Win98, but I have several
+    reasons for not doing so. Firstly, I'm not sure if the hardware will support anything
+    more recent. Secondly, I have a fundamental moral objection to paying for an operating
+    system when I know that better stuff is available out there for free. And finally
+    as I understand it (and I could be wrong here) any more recent version of Windows
+    has the new "activation code" stuff in place and I really don't want to use software
+    that places such draconian restrictions on what I can do with it.I suspect the
+    solution that we'll end up with is to buy her a new PC (probably a laptop) before
+    she goes away to university in September.
+  date: 2005-03-09 14:58:55
+  depth: 0
+  id: 1328
+  parent: 0
+  url: http://dave.org.uk
+- author: PerfDave
+  content: I've found <a href="http://www.exactaudiocopy.de/" rel="nofollow">Exact
+    Audio Copy</a> to be a good tool for ripping MP3 and Ogg Vorbis from CD in Windows,
+    and it seems to be Win98 compatiable.
+  date: 2005-03-09 18:07:11
+  depth: 0
+  id: 1329
+  parent: 0
+  url: http://www.livejournal.com/users/diffrentcolours
+- author: Kev Spencer
+  content: Winamp can rip to MP3 but you have to pony up for the 'Pro' version.  The
+    free version of MusicMatch can also rip to MP3.  I think my wife used MusicMatch
+    recently on her Winders box and she told me it was a little slow at ripping and
+    you have to pony up for the paid version for faster ripping speeds.
+  date: 2005-03-09 18:11:42
+  depth: 0
+  id: 1330
+  parent: 0
+  url: http://vek.perlmonk.org
+- author: Nik-W
+  content: As Adam Auden said, CDeX is a very good program - I have been using it
+    for years. It's easy to use, fast, and can rip CDs into a variety of formats (most
+    notably, MP3, WMA, WAV, & OGG). Assuming you want to rip every CD in the same
+    format (I think MP3 is the default), just put the CD in the drive, and hit a button
+    and it'll get to work.
+  date: 2005-03-10 00:04:02
+  depth: 0
+  id: 1331
+  parent: 0
+  url: http://nik-w.livejournal.com
+- author: Barbie
+  content: Have you tried <a href='http://www.mgshareware.com/frmmain.shtml' rel="nofollow">FreeRIP</a>.
+    It's freeware and does a pretty damn fine job for me :) It can rip to wma, mp3
+    and (your favourite) Ogg. It can also convert between the formats.
+  date: 2005-03-10 12:19:56
+  depth: 0
+  id: 1332
+  parent: 0
+  url: http://birmingham.pm.org
+- author: Aristotle
+  content: Win2k doesn't have the activation code stuff. That was introduced with
+    WinXP.
+  date: 2005-03-10 13:48:06
+  depth: 0
+  id: 1333
+  parent: 0
+  url: http://plasmasturm.org/
+- author: wigz
+  content: But surely you used the itunes disk that comes with the ipod to simply
+    convert the songs to the required format? I did mine with absolutely no problems
+    - converted all 3000 plus songs in media player straight to itunes and then into
+    the ipod. could not have been simpler!
+  date: 2005-04-05 18:11:39
+  depth: 0
+  id: 1334
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Nope. The disk that comes with the iPod doesn't work at all under Windows
+    98.
+  date: 2005-04-05 21:12:07
+  depth: 0
+  id: 1335
+  parent: 0
+  url: http://dave.org.uk

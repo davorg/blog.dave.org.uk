@@ -1,0 +1,36 @@
+---
+comments: true
+date: 2016-03-20 11:25:48
+header:
+  image: /wp-content/uploads/2016/03/3255575238_64f2e5bb08_o.jpg
+  teaser: /wp-content/uploads/2016/03/3255575238_64f2e5bb08_o.jpg
+layout: single
+permalink: /2016/03/twitters-early-adopters.html
+render_with_liquid: false
+title: Twitter's Early Adopters
+wordpress_comments: 3
+wordpress_id: 3537
+categories: ["tech"]
+tags: ["early adopter","tech","twitter"]
+---
+
+<p>https://twitter.com/jack/status/20</p>
+<p>You'll be seeing that tweet a lot over the next few days. It's the first ever public tweet that was posted to the service we now know as Twitter. And it was sent ten years ago by Jack Dorsey, one of Twitter's founders.</p>
+<p>Today, Twitter has over a hundred million users, who send 340 million tweets a day (those numbers are almost certainly out of date already) but I thought it would be interesting to look back and look at Twitter's earliest users.</p>
+<p>Every Twitter user has a user ID. That's an integer which uniquely identifies them to the system. This is a simple incrementing counter[1]. You can use a site like <a href="http://mytwitterid.com/">MyTwitterID</a> to get anyone's ID given their Twitter username. It's worth noting that you can change your username, but your ID is fixed. When I registered a new account last week, I got an ID that was eighteen digits long. But back in 2006, IDs were far shorter. Jack's ID, for example, is 12. That's the lowest currently active ID on the system. I assume that the earlier numbers were used for test accounts.</p>
+<p>Using the <a href="https://dev.twitter.com/rest/public">Twitter API</a> you can write a program that will give you details of a user from their ID. Yesterday I wrote a simple program to get the details of the first 100,000 Twitter users (<a href="https://github.com/davorg/first-100000">the code is available on Github</a>). The results from running the program are <a href="https://docs.google.com/spreadsheets/d/10p9lBBkzOEjNt8cXPAmBVz9TT3njKfb6zhnG17-7QyI/pubhtml">online</a>. That's a list of all of the currently active Twitter users with an ID less than 100,000.</p>
+<p>The first thing you'll notice is that there are far fewer than you might expect. The API only returns details on currently active users. So anyone who has closed their account won't be listed. I expected that perhaps 20-25% of accounts might fall into that category, but it was much higher than that.</p>
+<p>There are 12,435 users in the file. That means that 87,500 of the first 100,000 Twitter accounts are no longer active. That was such a surprise to me that I assumed there was a bug in my program. But I can't find one. It really looks like almost 90% of the early Twitter users are no longer using the service.</p>
+<p>The dates that the account were created range from <a href="https://twitter.com/Jack">Jack</a>'s on 21st March 2006 to <a href="https://twitter.com/nothingistrue">Jeremy Hulette</a> (ID 99983 - the closest we have to 100,000) exactly nine months later on 21st December 2006.  I guess you could get a good visualisation of Twitter's early growth by plotting ID against creation date - but I'll leave that to someone else.</p>
+<p>My file also contains location. But it's important to note that I'm getting the location that is currently associated with that account - not the original location (I wonder if Twitter still have that information). I know a large number of people who were in London when they joined Twitter by who are now in San Francisco, so any conclusions you draw from the location field are necessarily sketchy. But bearing that in mind, here are some "firsts".</p>
+<ul>
+<li>First non-Californian: <a href="https://twitter.com/rabble">rabble</a> (ID 22, PDX &amp; MVD)</li>
+<li>First non-America: <a href="https://twitter.com/florian">florian</a> (ID 38, Berlin)</li>
+<li>First Brit: <a href="https://twitter.com/blaine">blaine</a> (ID 246, London)</li>
+</ul>
+<p>That last one seems a little high to me. I might have missed someone earlier who didn't put "UK" in their location.</p>
+<p>So who's on the list? Is there anyone famous? Not that I've seen yet. Oh, there are well-known geeks on the list. But no-one you'd describe as a celebrity. No musicians, no actors, no politicians, no footballers or athletes. I may have missed someone - please let me know if you spot anyone.</p>
+<p>Oh, and I'm on the list. I'm at number 14753. I signed up (as <a href="https://twitter.com/davorg">@davorg</a>) at 11:30 on Wednesday 22nd November 2006. I suspect I'm one of the first thousand or so Brits on the list - but it's hard to be sure of that.</p>
+<p>Anyway, happy birthday to Twitter. I hope that someone finds this data interesting. Let me know what you find.</p>
+<p>[1] Actually, there's a good chance that this is no longer the case - but it was certainly true back in 2006.</p>
+

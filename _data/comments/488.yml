@@ -1,0 +1,27 @@
+---
+- author: Steve Rushe
+  content: They do have the data available for download at least. It's at <a href="http://xmltv.radiotimes.com/xmltv/channels.dat"
+    rel="nofollow"><a href="http://xmltv.radiotimes.com/xmltv/channels.dat" rel="nofollow"><a
+    href="http://xmltv.radiotimes.com/xmltv/channels.dat" rel="nofollow">http://xmltv.radiotimes.com/xmltv/channels.dat</a></a></a>
+  date: 2004-10-28 13:09:32
+  depth: 0
+  id: 964
+  parent: 0
+  url: http://deeden.co.uk/
+- author: Dave Cross
+  content: Ah. And the data for the individual channels is in (for example) <a href="http://xmltv.radiotimes.com/xmltv/92.dat."
+    rel="nofollow"><a href="http://xmltv.radiotimes.com/xmltv/92.dat." rel="nofollow"><a
+    href="http://xmltv.radiotimes.com/xmltv/92.dat." rel="nofollow">http://xmltv.radiotimes.com/xmltv/92.dat.</a></a></a>The
+    "92" there comes from the channel number in <a href="http://xmltv.radiotimes.com/xmltv/channels.dat"
+    rel="nofollow"><a href="http://xmltv.radiotimes.com/xmltv/channels.dat" rel="nofollow"><a
+    href="http://xmltv.radiotimes.com/xmltv/channels.dat" rel="nofollow">http://xmltv.radiotimes.com/xmltv/channels.dat</a></a></a>
+    - so that example is for BBC1.And there's the most excellent XMLTV project (<a
+    href="http://membled.com/work/apps/xmltv/" rel="nofollow"><a href="http://membled.com/work/apps/xmltv/"
+    rel="nofollow"><a href="http://membled.com/work/apps/xmltv/" rel="nofollow">http://membled.com/work/apps/xmltv/</a></a></a>
+    ) doing useful work with all this data.I'd still like RSS feeds and a Web Services
+    API tho' - call me greedy :)
+  date: 2004-10-28 13:28:29
+  depth: 0
+  id: 965
+  parent: 0
+  url: http://dave.org.uk

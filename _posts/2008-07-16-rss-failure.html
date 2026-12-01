@@ -1,0 +1,19 @@
+---
+date: 2008-07-16 09:59:18
+layout: single
+permalink: /2008/07/rss-failure.html
+render_with_liquid: false
+title: RSS Failure
+wordpress_id: 1455
+categories: ["tech"]
+tags: ["atom","rss","tech","web feeds"]
+---
+
+<p>Oops. Busted.</p>
+<p>Earlier this year, I wrote a mild rant about <a href="http://blog.dave.org.uk/2008/04/redirecting-rss.html">web sites who change their RSS feeds</a> without redirecting them and thereby losing a number of readers.</p>
+<p>Last night <a href="http://blog.dave.org.uk/2008/04/redirecting-rss.html#comment-2362">mou commented on that entry</a> pointing out that I'd done something very much like that myself. For the last two months, I haven't been publishing a new index.rdf feed.</p>
+<p>I strongly suspect that the date of the last new version of that file coincides with the date that I installed a new version of Movable Type and reset all of the templates to the defaults. By default, current versions of MT don't seem to publish RSS feeds. They just publish an Atom version (atom.xml).</p>
+<p>That's no excuse though. I knew about that problem. Previously I'd worked around it by installing an RSS template from an older version of MT. I might do that again when I have some spare time to think about it. But in the meantime I've taken the easiest option and created a symbolic link from atom.xml to index.rdf. Hopefully that'll work in the short term.</p>
+<p>Apologies to anyone who was subscribed to the RSS feed and who, no doubt, thinks that I've dropped off the face of the world. I'm sorry that you'll suddenly have two months worth of my nonsense to plough through this morning.</p>
+<p>It might be a good time to mention the <a href="http://dave.org.uk/feeds/">other feeds that I set up recently</a>.&nbsp; There's one contains all of my <a href="http://dave.org.uk/feeds/long.xml">long-form writing</a> from this and other blogs, one that has <a href="http://dave.org.uk/feeds/short.xml">shorter items from various microblogging platforms</a> and then there's the feed from <a href="http://davorg.theplanetarium.org/">planet davorg</a> which <a href="http://davorg.theplanetarium.org/atom.xml">contains everything</a>.</p>
+

@@ -1,0 +1,46 @@
+---
+- author: chiara
+  content: "Hello Dave,\r\ncan I ask you where you were sitting during Renbourn, Williamson
+    and Jones show? :)\r\n\r\nThanks,\r\nChiara."
+  date: 2012-04-22 20:52:48
+  depth: 0
+  id: 8624
+  parent: 0
+  url: http://chiarafelice.blogspot.co.uk/?view=magazine
+- author: Dave Cross
+  content: "Hi Chiara,\r\n\r\nI was downstairs, sitting just to the right of the right-hand
+    aisle, about halfway down."
+  date: 2012-04-23 12:19:03
+  depth: 1
+  id: 8630
+  parent: 8624
+  url: http://dave.org.uk/
+- author: chiara
+  content: "Oh...sorry David, I thought I saw you just behind me (I was on the left
+    in the first bench) but I made a mistake.\r\nNice concert. I had the opportunity
+    to talk with Renbourn and I realised that he is a really special person!!!\r\n\r\nBest
+    waves,\r\nChiara."
+  date: 2012-04-24 17:56:27
+  depth: 2
+  id: 8634
+  parent: 8630
+  url: http://chiarafelice.blogspot.co.uk/?view=magazine
+- author: Jason Clifford
+  content: "Have you tried the printer driver at:\r\n\r\nhttp://www.dell.com/support/drivers/us/en/04/DriverDetails/DriverFileFormats?c=us&amp;l=en&amp;s=bsd&amp;cs=04&amp;DriverId=R293728"
+  date: 2012-04-24 08:57:39
+  depth: 0
+  id: 8631
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: "Yeah, that's what I'm currently investigating. That downloads a gzipped
+    tarball. When you extract that you get a shell script called dell-inkjet-09-driver-1.0-1.i386.deb.sh.tar.gz
+    and that \".deb\" means it's not going to work well on a Fedora system. The README
+    I mentioned about implies there's a .rpm version too, but I can't find that anywhere.\r\n\r\nI
+    have, however, managed to extract the files from the .deb version. And I hope
+    I can use those to get it all working."
+  date: 2012-04-24 09:14:13
+  depth: 1
+  id: 8633
+  parent: 8631
+  url: http://dave.org.uk/

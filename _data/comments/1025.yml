@@ -1,0 +1,26 @@
+---
+- author: Darren Chamberlain
+  content: It's not inconceivable that they're storing the passwords encrypted in
+    the database, instead of hashed, and that the mail-your-password program has the
+    key to decrypt the password before it's sent to the user.  (It's not a good technique,
+    but it's possible.)  A significant fraction of Typepad users are not techinically
+    savvy, and might have a hard time going through the process of resetting their
+    password.
+  date: 2006-06-02 14:15:47
+  depth: 0
+  id: 2011
+  parent: 0
+  url: http://sevenroot.org/dlc/
+- author: Dave Cross
+  content: You're right that it's not inconceivable. And you're right that this wouldn't
+    be a good technique. As I said above, the only system that I think is acceptable
+    is having the passwords encrypted using a one-way encryption algorithm so that
+    no-one in Six Apart can possible find out my password. That's obviously not what
+    is happening though.I strongly suspect that their excuse for doing this way will
+    be something similar to your explaination about non-technical users. But I don't
+    think that making things easier for users justifies making things less secure.
+  date: 2006-06-02 14:42:20
+  depth: 0
+  id: 2012
+  parent: 0
+  url: http://dave.org.uk

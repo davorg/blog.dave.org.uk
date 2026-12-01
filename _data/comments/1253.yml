@@ -1,0 +1,27 @@
+---
+- author: Dave Hodgkinson
+  content: Regexps? How retro.Template::Extract is my new best friend.
+  date: 2007-04-23 14:28:24
+  depth: 0
+  id: 2270
+  parent: 0
+  url: http://davehodg.blogspot.com/
+- author: Dave Cross
+  content: You're right, of course. But this was a quick fix of an existing prototype,
+    I didn't have time to reimplement it.When I _do_ reimplement it, I'll definitely
+    be looking at <a href="http://search.cpan.org/dist/Template-Extract/lib/Template/Extract.pm"
+    rel="nofollow">Template::Extract</a>.
+  date: 2007-04-23 16:22:00
+  depth: 0
+  id: 2271
+  parent: 0
+  url: http://dave.org.uk
+- author: Martin Belam
+  content: Ah, exellent web synergy. I was just trying to work out the quickest way
+    of subscribing to whole bunches of newspaper RSS feeds in one go to do some stats
+    on them, and viola, there are your updated OPML files for them. Cheers :-)
+  date: 2007-04-24 12:12:54
+  depth: 0
+  id: 2272
+  parent: 0
+  url: http://www.currybet.net

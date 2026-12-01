@@ -1,0 +1,34 @@
+---
+- author: Adam Auden
+  content: MythTV does its best to achieve this by keeping track of which shows it
+    has recorded by looking at episode title and description provided from your tv
+    schedule source.  It works as well as the data is consistent, so it's not perfect
+    but will a little tweaking I avoid most dupes.
+  date: 2005-10-27 11:47:37
+  depth: 0
+  id: 1625
+  parent: 0
+  url: http://bimble.net/
+- author: Leo Lapworth
+  content: We'd like to do so much more, but you are correct about where the problem
+    is - the quality of data.In fact it's so bad (especially for non-bbc) that we
+    are actually generating the "Series" from the program title and which channel
+    it's on - which is far from ideal, but the best we can do.Our initial investigations
+    seem to suggest that we could buy semi decent info - but that <strong><i>starts</i></strong>
+    at 300 pounds a year per channel for the basic info! and I'm afraid we just don't
+    have that sort of cash!
+  date: 2005-10-30 09:41:49
+  depth: 0
+  id: 1626
+  parent: 0
+  url: http://www.mightyv.com/
+- author: davblog
+  content: |-
+    <strong>Ask And You Shall Receive</strong>
+
+    A few days ago I mentioned in passing that I really wanted to see the series Dark Skies again. At...
+  date: 2005-11-05 23:02:33
+  depth: 0
+  id: 1627
+  parent: 0
+  url: http://blog.dave.org.uk/archives/000838.html

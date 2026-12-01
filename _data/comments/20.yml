@@ -1,0 +1,80 @@
+---
+- author: Mark Fowler
+  content: As an alternative, assuming you're not going to use that much bandwidth,
+    you could connect the tablet to a mobile phone over bluetooth.  This, unsuprisingly,
+    works really well with nokia phones.T-Mobile offer so called unlimited internet
+    (really a gig a month) for about 15 quid.
+  date: 2008-01-18 12:01:31
+  depth: 0
+  id: 16
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Yeah, I've got that set up with my N91. It works well, but isn't wireless
+    going to be a lot faster than 3G?I've got a tiny amount of bundled data transfer
+    with my current O2 plan. I'll investigate how much it would cost to add a decent
+    data plan to that.But I suspect that if I get used to this way of working I could
+    be burning through quite a lot of bandwidth.
+  date: 2008-01-18 13:09:36
+  depth: 0
+  id: 17
+  parent: 0
+  url: http://dave.org.uk
+- author: se71.myopenid.com
+  content: I tried going to the OS2008 page on my N800, and completely failed to find
+    any option to download/upgrade my OS.Upon reading a bit further, I find it's a
+    fairly hefty change that might break a few things, like the browser most importantly.
+    Also, it looks like I have to be connected to a PC to do the upgrade, which seems
+    bizarre to me on an internet enabled device - the PSP manages it.Is there anything
+    in OS2008 I really need?
+  date: 2008-01-24 16:30:30
+  depth: 0
+  id: 18
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Yep, you have do do the upgrade by connecting the N800 to a PC. It's a
+    huge upgrade that rebuilds the OS and all the applications from scratch. It will
+    return your N800 to its default state, so you'll have to back up all of your data.As
+    to whether you really need it - well everything has been updated. The system looks
+    a lot nicer. There are also a few new application that (I think) need OS2008 to
+    run. There's a terminal application that gives you command line access to the
+    system and a mapping application (but I haven't yet been able to successfully
+    download any of the maps).I hadn't done anything useful with mine, so I had nothing
+    to back up and the upgrade was a no-brainer. If you need to back stuff up then
+    it might take a bit more thought.
+  date: 2008-01-24 20:43:08
+  depth: 0
+  id: 19
+  parent: 0
+  url: http://dave.org.uk
+- author: se71.myopenid.com
+  content: I can't say honestly that I've done anything useful with mine, but it is
+    working OK, so I'm not going to break it until I find an application that requires
+    OS2008, or I get bored, whichever is the sooner :-)
+  date: 2008-01-25 08:50:58
+  depth: 0
+  id: 20
+  parent: 0
+  url: ''
+- author: James Cridland
+  content: The Cloud does have a £6.99-a-month plan, which appears to work just fine.
+    That's just for one single device, like your N800, rather than the £9.99 "whatever
+    you like" version.They do also have one which is £3.95 for iPod Touch devices.
+    I'm unclear how they'd know whether your device is a Touch or anything else; you
+    need a MAC address to sign up. I used this, it was good. (I know have an iPhone,
+    so get Cloud access for free).But as others have said, you might just wish to
+    go via Bluetooth to your phone; you might get a better deal that way possibly.
+  date: 2008-01-27 23:39:44
+  depth: 0
+  id: 21
+  parent: 0
+  url: http://james.cridland.net
+- author: James Cridland
+  content: (When submitting a comment, your server waits for a million years and then
+    rewards me with a 500 Server Error, incidentally)
+  date: 2008-01-27 23:46:23
+  depth: 0
+  id: 22
+  parent: 0
+  url: http://james.cridland.net

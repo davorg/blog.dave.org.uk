@@ -1,0 +1,27 @@
+---
+comments: true
+date: 2003-08-20 11:21:49
+layout: single
+permalink: /2003/08/spam-and-viruse.html
+render_with_liquid: false
+title: Spam and Viruses
+wordpress_comments: 2
+wordpress_id: 227
+categories: ["tech"]
+---
+
+<p>Spam doesn't really bother me. Since I installed <a href="http://www.spamassassin.org/">SpamAssassin</a> the vast majority of it gets filtered off into a junk folder that I never read. I get hundreds of spam emails a day and I'm currently seeing three or four of them. If you administer a mail system you should seriously consider installing SpamAssassin.</p>
+<p>Viruses don't really bother me much either. A large proportion of them as also caught by SpamAssassin and anyway I run Linux so any that <i>do</i> get thru to my inbox can't do any damage.</p>
+<p>Of course, I'd be far happier if spam and viruses didn't exist, but the point I'm making is that with my mail setup I can still function pretty normally even tho' I'm inundated with them every day.</p>
+<p>Actually, make that "I <i>could</i> still function". That's no longer true. It's not spam or viruses that are making my life hell - it's bounce messages.</p>
+<p>You know, I'm sure that most spam comes from a fake email address.  And that viruses use random email addresses from your address book or other sources. It seems that some of my email addresses are amongst those that are being used for spam. Every day I'm getting hundreds of bounces saying that my email about penile enlargement or some other dodgy business couldn't be delivered. And now I'm also getting emails saying that the email I tried to send was deleted because it contains a virus.</p>
+<p>Bounce messages are useful. Or, at least, they used to be. In the current climate they seem to be doing more harm than good. They are just adding to the problem. In my case they are <i>most</i> of the problem.</p>
+<p>So if you administer a mail server here's what I suggest (if you don't administer a mail server you might consider passing these suggestions on).</p>
+<ul>
+<li>Run decent spam recognition software on your server.</li>
+<li>If an email is indentified as spam and you can't deliver it, then <i>don't</i> send a bounce message.</li>
+<li>If for some reason you can't install spam filtering software then configure your mail server to not send bounce messages.
+<li>If you run virus recognition software then don't send virus notifications to the sender, because the sender almost certainly isn't the sender.</li>
+</ul>
+<p>Please help to make the internet usable again.</p>
+

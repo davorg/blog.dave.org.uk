@@ -1,0 +1,146 @@
+---
+- author: Ian Howlett
+  content: Hear hear. Although in my new guise as a marketer I wouldn't advise people
+    to send emails from an unsubscribe account, since the most likely thing a customer
+    will do to contact you is to hit "reply". You don't want to then chop them off
+    the mailing list for showing interest in you!Another topic here worthy of mention
+    is RSS. I think that these days the following setup works well:1. Emails are sent2.
+    The same content is published to an RSS web feed3. There is a link in both these
+    messages to the same content on a web page.This linking to the content on a web
+    page is important. It lets customers go back through the archives if there's something
+    they're looking for,  you can add search capability, and it gives more flexibility
+    in how customers access the site.For a good introduction to mass emailing from
+    a marketing perspective, I recommend a book called <a href="http://www.amazon.co.uk/exec/obidos/ASIN/0684856360/qid=1134483013/sr=8-2/ref=sr_8_xs_ap_i2_xgl/026-7156492-8050021"
+    rel="nofollow">Permission Marketing</a> by Seth Godin.
+  date: 2005-12-13 14:12:52
+  depth: 0
+  id: 1745
+  parent: 0
+  url: http://www.ianhowlett.com
+- author: Ian Howlett
+  content: 'Another thing: if you provide people with a link to unsubscribe, please
+    personalise the link for that user so that clicking it just does the job and unsubscribes.
+    It is very irritating to have to try and find a username and password (especially
+    for a site which you obviously don''t use) just to stop receiving messages.'
+  date: 2005-12-13 14:20:34
+  depth: 0
+  id: 1746
+  parent: 0
+  url: http://www.ianhowlett.com
+- author: Smylers
+  content: 'Having an option for customers to pick plain or HTML format can still
+    be worth it: there are people who will complain at getting multipart alternative
+    instead of plain text (even when one of the parts is plain text).I think this
+    is because there are some mail clients which if given the choice will pick an
+    HTML alternative over a plain text one.  Mutt certainly lets users configure which
+    alternative they prefer; perhaps other clients don''t, or perhaps they do but
+    users don''t know how to configure this.  Either way, there are definitely people
+    who prefer plain text only, no alternatives.So it''s arguably better to offer
+    the choice of either plain text (which is just that) or HTML (which is actually
+    multipart alternative, and still contains a plain text part).'
+  date: 2005-12-13 17:11:57
+  depth: 0
+  id: 1747
+  parent: 0
+  url: ''
+- author: Smylers
+  content: 'I can think of a couple more rules:5  One way of ensuring that the plain
+    text part has equivalent content to the HTML part is to use something like lynx
+    -dump to produce the text from the HTML.  That''s a good idea, but make sure that
+    any hyperlinks are still sensible in the text version: there''s no point in simply
+    having the words "Click here!" in a plain text document with no URL given!6  Ensure
+    that any &lt;img&gt; tags in the HTML part have good alt attributes -- that is,
+    content which is actually an <em>alternative</em> to what the image says, so that
+    whichever a reader sees they get the same information.  Many mail clients don''t
+    by default display images in e-mails, so it''s no good having messages which only
+    make sense with the images visable.'
+  date: 2005-12-13 17:29:45
+  depth: 0
+  id: 1748
+  parent: 0
+  url: ''
+- author: Ian Howlett
+  content: 'Smyler''s point 6 is vital: Apple (and a lot of other companies) often
+    sends me emails that are mostly images, and I can''t make head nor tale of them
+    without bothering to accept the images. At least have the headline in normal text
+    so that it will display properly!'
+  date: 2005-12-14 10:20:51
+  depth: 0
+  id: 1749
+  parent: 0
+  url: http://www.ianhowlett.com
+- author: Ian Howlett
+  content: Given your password handling and email articles, I wonder if there might
+    be a short book to come here that could be useful, of a similar size to an O'Reilly
+    pocket guide, that collates all this knowledge and reader comments. I think it
+    would be very handy, especially in a good format such as the numbered lists that
+    you're using. I reckon you should try and persuade O'Reilly about it. And if you're
+    looking for a co-author... ;-)
+  date: 2005-12-14 10:23:16
+  depth: 0
+  id: 1750
+  parent: 0
+  url: http://www.ianhowlett.com
+- author: Dave Cross
+  content: Smylers,"Basic HTML Email Creation" is a completely different article -
+    and one that I'm not the right person to write.There were three main reasons that
+    I didn't put details like that in this article.<ol><li>I don't want to encourage
+    people to use HTML email</li><li>Having never (knowingly) created an HTML email
+    I have no idea of the best practices to follow</li><li>I actuallly quite enjoy
+    seeing the errors people make when they assume that everyone will read their message
+    in Outlook and therefore don't test it in other email programs</li></ol>
+  date: 2005-12-15 10:36:53
+  depth: 0
+  id: 1751
+  parent: 0
+  url: http://dave.org.uk
+- author: se71
+  content: I agree with you on the html email issue, I really do. But there is a certain
+    amount of King Canuteness about trying to fight it.There are a lot of things like
+    this, now that normal people have discovered the interweb and email and stuff.I
+    have a constant battle trying to persuade a friend that he needs to have Flash
+    installed in order to browse the web. I quite like looking at movie websites (eg
+    <a href="http://adisney.go.com/disneypictures/narnia/index.html)" rel="nofollow"><a
+    href="http://adisney.go.com/disneypictures/narnia/index.html)" rel="nofollow"><a
+    href="http://adisney.go.com/disneypictures/narnia/index.html)" rel="nofollow">http://adisney.go.com/disneypictures/narnia/index.html)</a></a></a>
+    and I am just cutting off my nose to spite my face if I stick to purist attitudes.I
+    really have trouble reading the MSN messages that come from teenagers - there
+    are so many smiley emoticons that the screen is a complete mess. But that's how
+    they talk to each other, so I'm learning to embrace it or be left behind.HTML
+    mail is a fact of life, it's never going away, we have to learn to deal with it
+    appropriately. I have images turned off in Thunderbird, and only click the "Show
+    Images" button if I am sufficiently interested and I know it's not spam. I find
+    this works very well.Is it worth fighting a battle you will never win :-)
+  date: 2005-12-30 13:30:45
+  depth: 0
+  id: 1752
+  parent: 0
+  url: http://se71.org/blog
+- author: Dave Cross
+  content: se71,That's exactly why I said "Companies are never going to stop sending
+    HTML email and I'm not going to waste my breath explaining why they should."My
+    point is not that people should stop sending HTML email (they should, as we both
+    agree, but they won't). My point is that they should send a meaningful plain text
+    version alongside it. Particularly in the case (like my HMV example) where the
+    message is nothing but plain text just converted to simple HTML.I use Thunderbird
+    set to show me the plain text version of messages. If there isn't a plain text
+    version then it seems to do a pretty good job of synthesising one out of the HTML
+    version. It only has a problem when there's a pointless plain text version attached
+    - like the HMV example which just said "textContent".If people take one thing
+    away from this article, then I hope it's the idea that they should think about
+    what goes in the plain text version of their email messages.
+  date: 2005-12-30 13:41:13
+  depth: 0
+  id: 1753
+  parent: 0
+  url: http://dave.org.uk
+- author: davblog
+  content: |-
+    <strong>SIDStore are Spammers</strong>
+
+    (This is me using what limited Googlejuice this site has to get personal revenge) Last June I bought a t-shirt...
+  date: 2006-02-08 11:57:28
+  depth: 0
+  id: 1754
+  parent: 0
+  url: http://blog.dave.org.uk/archives/000914.html

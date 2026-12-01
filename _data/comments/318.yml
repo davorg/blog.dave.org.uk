@@ -1,0 +1,22 @@
+---
+- author: Dominic Mitchell
+  content: To actually /use/ the odeon website, you might find this reimplementation
+    quite useful:<a href="http://www.dracos.co.uk/odeon/" rel="nofollow"><a href="http://www.dracos.co.uk/odeon/"
+    rel="nofollow"><a href="http://www.dracos.co.uk/odeon/" rel="nofollow">http://www.dracos.co.uk/odeon/</a></a></a>I
+    picked it up from NTK a little while back.  It's really what the site should have
+    been in the first place.  I do wonder how much time and effort they have to spend
+    to make a website explicitly as bad as that.-Dom
+  date: 2004-01-26 14:45:39
+  depth: 0
+  id: 446
+  parent: 0
+  url: http://happygiraffe.net
+- author: Dave Cross
+  content: I know about that version of the Odeon website, but as it screen-scrapes
+    the official site, it would had the same incorrect information. Also, you can't
+    book  tickets thru it.
+  date: 2004-01-26 22:23:23
+  depth: 0
+  id: 447
+  parent: 0
+  url: http://dave.org.uk

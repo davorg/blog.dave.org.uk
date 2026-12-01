@@ -1,0 +1,19 @@
+---
+- author: bob
+  content: I've been pondering the last few days about making the frontpage of my
+    site a plagger install grabbing the various rss feeds of things. sicne after all
+    at the moment its just a bunch of links to them anyway
+  date: 2006-07-18 23:32:49
+  depth: 0
+  id: 2071
+  parent: 0
+  url: http://randomness.org.uk
+- author: kennyg
+  content: Sure would be great to see a clone of <a href="http://planet.perl.org/,"
+    rel="nofollow"><a href="http://planet.perl.org/," rel="nofollow">http://planet.perl.org/,</a></a>
+    except powered by perl..
+  date: 2006-07-20 20:21:06
+  depth: 0
+  id: 2072
+  parent: 0
+  url: http://www.orbitalworks.com

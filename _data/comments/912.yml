@@ -1,0 +1,21 @@
+---
+- author: Darren Chamberlain
+  content: I find Amazon's URLs to be some of the most annoying, because the vast
+    majority of their URLs can be simplified to <a href="http://amazon.co.uk/0000000000"
+    rel="nofollow"><a href="http://amazon.co.uk/0000000000" rel="nofollow"><a href="http://amazon.co.uk/0000000000"
+    rel="nofollow">http://amazon.co.uk/0000000000</a></a></a>, where 000000000 is
+    the ASIN.
+  date: 2006-02-07 14:15:25
+  depth: 0
+  id: 1818
+  parent: 0
+  url: http://sevenroot.org/dlc/
+- author: Aristotle Pagaltzis
+  content: <p>I wrote about some technical URL design goals and how to achieve them
+    in <a href="http://plasmasturm.org/log/358/" rel="nofollow">Transparent opaque
+    changeable permanent URLs</a>.</p>
+  date: 2006-02-07 15:28:32
+  depth: 0
+  id: 1819
+  parent: 0
+  url: http://plasmasturm.org/

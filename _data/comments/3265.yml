@@ -1,0 +1,27 @@
+---
+- author: Robert
+  content: "A bit too interesting.\r\n\r\nMy buildings insurance people provided a
+    free emergency plumber service. When my boiler broke, I had someone there within
+    a couple of hours. 6 days seems a long time."
+  date: 2013-07-18 07:47:28
+  depth: 0
+  id: 11608
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Yeah, it appears that my cover doesn't include emergencies. Which seems
+    weird. I'll be looking into that when the dust settles on this.
+  date: 2013-07-19 07:14:06
+  depth: 1
+  id: 11622
+  parent: 11608
+  url: http://dave.org.uk/
+- author: Will
+  content: "Aspect are good guys, but a bit expensive, you should work with Gethandyman
+    LTD\r\nwww.gethandyman.co.uk\r\nI had my boiler replaced and it did not cost me
+    an arm and a leg."
+  date: 2013-09-28 19:59:54
+  depth: 0
+  id: 11813
+  parent: 0
+  url: http://www.gethandyman.co.uk

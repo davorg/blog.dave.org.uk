@@ -1,0 +1,26 @@
+---
+- author: Rob Fitzgerald
+  content: I run a public hotspot from each of my company offices. I use Meraki access
+    points which although are a bit pricey, they do the job SO well. I simply have
+    a splash landing page when users connect, with a short blurb about what my company
+    does, with a "continue" button at the bottom. No complicated registrations, no
+    logins, just a "continue" button. The session expires after one week, where they
+    just click continue again. My networks seem very popular even in rural areas and
+    each one has on average 15 regular users with a few people 'driving by'. And even
+    before a user opens the browser to click continue, you can still use apps without
+    having to do that.
+  date: 2013-06-11 13:56:37
+  depth: 0
+  id: 11375
+  parent: 0
+  url: http://www.tech-assist.co
+- author: Russell Blandamer
+  content: Absolutely agree with your point here. 3g coverage is so good now that
+    I barely ever resort to public wifi. Not least because in many locations 3g gets
+    you a faster connection. The only reason public wifi still exists is the absurdly
+    low caps on data usage imposed by the telos.
+  date: 2013-06-11 17:22:35
+  depth: 0
+  id: 11380
+  parent: 11373
+  url: http://Www.peppermintspencer.Com

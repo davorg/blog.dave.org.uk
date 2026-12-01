@@ -1,0 +1,40 @@
+---
+- author: se71.myopenid.com
+  content: "Hi Dave, welcome back.\r\n\r\nI actually thought the blog was still broken,
+    as bloglines wasn't registering it and was displaying a red [!]. Anyway, I've
+    resubbed now and it's working again.\r\n\r\nI see you are splitting your posts
+    and now have a 'continue reading ...\" line. I've never seen the point in this.
+    At least it isn't happening in the atom feed though.One reason maybe for less
+    comments so far is that the typekey option seem to be different/missing. I've
+    had to use myopenid. I know registering to give comments is a necessary evil these
+    days.I like your positive conclusion that you're glad you don't have to regret
+    never going caving before. I had similar feelings following a microlight flying
+    lesson a few years back."
+  date: 2008-01-02 15:40:17
+  depth: 0
+  id: 6
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: "1/ I think the bloglines subscription is broken because the default MT4
+    installation doesn't publish an RDF feed. When you resubscribed you got either
+    the RSS 2 or Atom feed. I remember fixing this problem the first time I installed
+    MT 4. Just copying the RDF template from an old blog worked. I'll fix that over
+    the weekend.\r\n\r\n2/ I split this post because I thought it had the potential
+    to get quite long and I didn't want it to take over the front page. It was a bit
+    of an experiment. Not sure if I'll do it again.\r\n\r\n3/ I'll look into the TypeKey
+    problems you mention over the weekend."
+  date: 2008-01-03 12:51:05
+  depth: 0
+  id: 7
+  parent: 0
+  url: http://dave.org.uk
+- author: kevinspencer.org
+  content: '@se71 - at least Bloglines told you there was a problem.  Google Reader
+    it would seem is all rather happy to just fail silently in the background with
+    you none the wiser that the feed you''ve subscribed to no longer exists.  Nice.'
+  date: 2008-01-04 15:46:31
+  depth: 0
+  id: 8
+  parent: 0
+  url: http://kevinspencer.org

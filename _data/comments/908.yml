@@ -1,0 +1,24 @@
+---
+- author: Kai Hendry
+  content: "Isn't it up to the programmer's programming language/tool to make use
+    of these new features in some sort of data abstraction layer (not sure of the
+    terminology)?\r\n\r\nI think it's passe nowadays to code SQL directly."
+  date: 2006-02-03 23:57:10
+  depth: 0
+  id: 1814
+  parent: 0
+  url: http://hendry.iki.fi
+- author: Dave Cross
+  content: "Kai,\r\n\r\nI agree that programmers <i>should</i> be using some kind
+    of data abstraction layer. However, I suspect that the number of programmers using
+    something like that is small compared to the total number of people writing programs
+    that use databases (particularly when you include all of the little web apps written
+    in languages like PHP).\r\n\r\nAlso, I think that some of these data abstraction
+    tools aren't using as many database features as they could - and that's at least
+    partly because the most common database that they support (MySQL) didn't include
+    them until recently."
+  date: 2006-02-05 08:37:53
+  depth: 0
+  id: 1815
+  parent: 0
+  url: http://dave.org.uk

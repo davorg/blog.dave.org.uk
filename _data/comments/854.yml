@@ -1,0 +1,118 @@
+---
+- author: Ian Howlett
+  content: So how does this affect your professional publishing activities? Any plans?
+  date: 2005-11-18 12:25:39
+  depth: 0
+  id: 1657
+  parent: 0
+  url: ''
+- author: Jules Bean
+  content: I wasn't there, but I have read Matt's slides. I would hope that anyone
+    sufficiently interested in web frameworks to attend a web frameworks night would
+    have at least a passing familiarity with Perl. Enough to grok those slides pretty
+    effortlessly. I certainly have a passing familiarity with Python and Ruby would
+    be able to understand equivalents...
+  date: 2005-11-18 14:29:37
+  depth: 0
+  id: 1658
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Jules,I think it's a bit of a stretch to assume that anyone interested
+    in web frameworks would automatically have some familiarity with Perl.But that's
+    not really my point. And it's not that Matt's presentation was bad. It's just
+    that it was the wrong presentation for the audience.Matt had half an hour to introduce
+    Catalyst to people who might not have heard of it. For that you need to choose
+    a few cool features and demonstrate them. Baffling the audience with the breadth
+    of available options is a bad idea.
+  date: 2005-11-18 14:38:28
+  depth: 0
+  id: 1659
+  parent: 0
+  url: http://dave.org.uk
+- author: Mark Fowler
+  content: Forget the fact that we can talk effortlessly to all the databases.  Out
+    of all the tools there, it's the only one that doesn't force you to control the
+    database (rails forces you to use exactly it's form of database, django wants
+    to control the database not use a pre-existing form.)Of course, that's hard to
+    point out when you go last ;-)The main problem with Matt's Trout's slides is they
+    were tell not show in the wrong places.  Too often Matt Trout described stuff
+    rather than just showing it (to be fair, Matt B did a little too much of the same
+    for my liking.)Typical example, I've been playing with Catalyst today and, I'm
+    impressed as Matt said I would be about the debug information.  But I'm impressed
+    _today_, not last night, where if I'd <a href="http://2shortplanks.com/temp/catalyst_debug.png"
+    rel="nofollow">been shown this</a> I would have been.  Likewise the four line
+    and you've got a website running could have been better emphasised by <a href="http://2shortplanks.com/temp/catalyst_gogogo.png"
+    rel="nofollow">showing the running website</a>.Still, I don't think Matt did too
+    bad a job.  I just think it's a an inherient problem with the takahashi method...instead
+    of just moving the ballance to words telling rather than reading, you also run
+    the risk of not showing.
+  date: 2005-11-18 15:48:52
+  depth: 0
+  id: 1660
+  parent: 0
+  url: http://2shortplanks.com/contact/
+- author: Simon Brunning
+  content: I was there. I understood virtually nothing of the Catalyst presentation.
+    Certainly I wouldn't choose to take a look at it based on what I saw.
+  date: 2005-11-18 16:51:20
+  depth: 0
+  id: 1661
+  parent: 0
+  url: http://www.brunningonline.net/simon/blog/
+- author: Dan Horne
+  content: Don't forget CGI::Application. Although it's been around for a while, the
+    heavy plugin development it has undergone over the last year has meant that it
+    has been keeping up with the Joneses. There's a feature comparison with Catalyst
+    on the <a href="http://cgiapp.erlbaum.net/cgi-bin/cgi-app/index.cgi?CatalystCompared"
+    rel="nofollow">wiki</a>
+  date: 2005-11-22 18:03:03
+  depth: 0
+  id: 1662
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Dan,Not sure where you got the impression that we had forgotten CGI::Application.
+    There was no way that the organisers could cover all of the frameworks available
+    for all of the languages. This is particularly true of Perl where writing your
+    own web framework seems to have replaced writing your own templating system as
+    the default rite of passage.I had nothing to do with the selection of the frameworks
+    covered, but I think that only Catalyst and Maypole were considered from the Perl
+    world as they seem to have most of the mindshare currently. This shouldn't be
+    taken as a recommendation of one framework above another.
+  date: 2005-11-23 10:46:04
+  depth: 0
+  id: 1663
+  parent: 0
+  url: http://dave.org.uk
+- author: manu
+  content: Can you tell me if Matt Trout's slides are available ?
+  date: 2005-11-23 15:12:48
+  depth: 0
+  id: 1664
+  parent: 0
+  url: ''
+- author: davblog
+  content: |-
+    <strong>Templating Systems</strong>
+
+    I've been thinking about templating systems a lot recently. By templating systems I mean technologies that allow you to mix...
+  date: 2005-11-28 14:19:06
+  depth: 0
+  id: 1666
+  parent: 0
+  url: http://blog.dave.org.uk/archives/000859.html
+- author: Ivan Dilber
+  content: Regarding too much perl-oriented presentation for Catalyst, I believe it
+    was ok. Perl is not an easy language to learn (at least not as easy as php or
+    python), and Catalyst AFAIK is not framework for total beginners either. It's
+    target audience are not java or php or python developers, since switching to perl
+    for them would be too much of effort anyway. Noone wants to learn another  (rather
+    complicated) language just for the sake of new framework IMO. Catalyst will come
+    handy to people  who know enough perl to start working in it, and those have understood
+    the presentation, so i think it was ok.
+  date: 2006-05-26 02:05:15
+  depth: 0
+  id: 1665
+  parent: 0
+  url: http://www.script-dev.com

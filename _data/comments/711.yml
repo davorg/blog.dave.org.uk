@@ -1,0 +1,91 @@
+---
+- author: se71
+  content: I am constantly annoyed by software performing this alphabetic reordering.
+    It's as if the developers never listened to albums. I've just looked at Pink Floyd's
+    The Wall, and Jeff Wayne's War of the Worlds (both topical) alphabetically listed
+    by title, not very clever.That arbitrary 200 .m3u limit also seems very stupid.
+    Luckily, I only have a 256Mb iRiver player :-)
+  date: 2005-07-06 11:22:51
+  depth: 0
+  id: 1422
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: '"The Wall" and "The War of the Worlds" were two of the albums that I was
+    considering listening to on the way in this morning. In both cases I decided against
+    it as I didn''t fancy listening to them in alphabetical order.From looking at
+    how other people work, I''ve decided that I''m in the minority. It seems that
+    most people put the track number in their filenames anyway.'
+  date: 2005-07-06 11:35:14
+  depth: 0
+  id: 1423
+  parent: 0
+  url: http://dave.org.uk
+- author: PerfDave
+  content: Yes, I've always used "artist/album/tracknum - trackname.format" as filenames
+    for things. And I don't even have an iRiver ;)
+  date: 2005-07-06 14:48:47
+  depth: 0
+  id: 1424
+  parent: 0
+  url: http://www.livejournal.com/users/diffrentcolours
+- author: David Mccowan
+  content: 'does iriver read the track number id3 tag. if it does you can simply edit
+    the track number via a script.  i use this python script to add track info to
+    all of my audiofilesit is a bit messy  because it is cut and pasted from other
+    scripts but is self contained uses audiotag availibe in gentoo to make the changes.#!/usr/bin/env
+    pythonimport osimport sysimport stringdef main():args = sys.argv[1:]playlist =
+    args[0]album = load_album(playlist)cmdlst = process_album(album)for x in cmdlst:print
+    xmap(lambda x :os.system(x),cmdlst)def load_album(x):"""Read the contents of an
+    album"""f = open(x)lst = f.read()lst = string.split(lst, ''\n'')return lstdef
+    process_album(album):"""Create the commands to prepend the track number before
+    each album."""cmd = ""r =1lst = []for x in album:lst.append([r,x])r += 1cmdlst
+    = map(lambda x: mkcmd(x[0],x[1]),lst)return cmdlstdef mkcmd(num, file):return
+    "~/bin/album-tracknum-set.sh \"%s\" \"%s\"" % (num, file)if __name__==''__main__'':main()'
+  date: 2005-07-10 20:20:23
+  depth: 0
+  id: 1425
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: David,Thanks for the suggestion, but I previously said:<blockquote>So the
+    alternative is to play each track in an album's directory in order. All of my
+    music files contain (mostly) accurate tags listing the track number. So if we
+    could play the tracks in a directory ordered by that, then everything would be
+    fine. But the iRiver won't do that. It will only order the tracks by filename.</blockquote>My
+    files already have track numbers in them (I have a Perl program that does much
+    the same thing as your Python program), but the iRiver completely ignores them.
+  date: 2005-07-10 20:59:59
+  depth: 0
+  id: 1426
+  parent: 0
+  url: http://dave.org.uk
+- author: Ian Howlett
+  content: In defence of Apple and iTunes, it knows about track numbers, and lists
+    albums by track number even when the track number isn't in the filename (it picks
+    it up from the MD3 tag).You should have just bought an iPod and been done with
+    it - why do techies have to complicate everything! ;-)
+  date: 2005-07-10 21:14:41
+  depth: 0
+  id: 1427
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Well, the main reason is that the iPod won't play my Ogg Vorbis files.
+    But also the iRiver has a built-in FM radio and a microphone for recording stuff.On
+    balance it's just a better player.
+  date: 2005-07-10 21:52:51
+  depth: 0
+  id: 1428
+  parent: 0
+  url: http://dave.org.uk
+- author: Ian Howlett
+  content: But if you weren't a techie you wouldn't have the Ogg Vorbis files! :)
+    It's a fair point about the FM radio and the microphone though. Also, the wheel
+    on my iPod mini is irritating because it doesn't work very well if your hands
+    are too dry! Very strange.
+  date: 2005-07-11 10:21:06
+  depth: 0
+  id: 1429
+  parent: 0
+  url: ''

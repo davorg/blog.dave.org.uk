@@ -1,0 +1,44 @@
+---
+- author: Chris
+  content: Have you tried some kind of comment verification system like this :<a href="http://www.syndic8.com/~jeff/blog/?p=358"
+    rel="nofollow"><a href="http://www.syndic8.com/~jeff/blog/?p=358" rel="nofollow"><a
+    href="http://www.syndic8.com/~jeff/blog/?p=358" rel="nofollow">http://www.syndic8.com/~jeff/blog/?p=358</a></a></a>   ?Simple,
+    but seems to be quite effective. Maybe you wouldn't need to give up control of
+    your blog after all ...
+  date: 2006-06-01 14:57:10
+  depth: 0
+  id: 2008
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Chris,Thanks for the suggestion, but I think that's addressing a slightly
+    different problem. I already have a pretty good comment moderation system. None
+    of the comment spam gets anywhere near to being published on the site.My problem
+    is the sheer numbers of requests that are made to the site - sometimes I see the
+    server trying to handle dozens of requests simultaneously. Something like Jeff's
+    verification system won't achieve anything. I'll still get the same number of
+    requests to handle.Or am I missing something?
+  date: 2006-06-01 15:11:54
+  depth: 0
+  id: 2009
+  parent: 0
+  url: http://dave.org.uk
+- author: Martin Belam
+  content: I used Typepad for 'A lemon tree of our own' for pretty much the reasons
+    you mentioned - I didn't want the hassle of setting up another MT install, or
+    handling the spam ir installing the plug-ins or breaking it every six months when
+    I upgrade. But I'm very familiar with the MT tags and layouts and didn't want
+    to learn a whole new thing.The pro account on Typepad lets you control all of
+    the templates, although it is a little bit more complicated than the standard
+    set of Movable Type templates because of the number of modules and micro-modules
+    included.The downside of hacking your templates together is that they keep announcing
+    all these great new features that I can't use because I've gone down the roll-my-own
+    route. At some point I might revisit trying to replicate the "design" just with
+    a CSS overlay on the default template set.On the whole it has suited me fine so
+    far - although I have a couple of gripes about the UI of the application when
+    you are posting.
+  date: 2006-06-02 12:02:07
+  depth: 0
+  id: 2010
+  parent: 0
+  url: http://www.currybet.net

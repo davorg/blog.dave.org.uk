@@ -1,0 +1,21 @@
+---
+- author: David Cantrell
+  content: Wouldn't it be better to extract the old posts (with all their metadata)
+    form the old database and then feed them into the new database as new posts with
+    old dates?  You might have to set up an old version of MT to do the extraction,
+    but it'll be cleaner and easier, and less likely to lead to subtle databasey bugs
+    in the future.
+  date: 2008-01-08 12:18:52
+  depth: 0
+  id: 9
+  parent: 0
+  url: http://www.cantrell.org.uk/david/journal/
+- author: Dave Cross
+  content: I've actually been thinking along the same lines myself. I might give that
+    a go this evening.I'm not sure how much of the metadata (categories, tags, things
+    like that) are exported using that method.
+  date: 2008-01-08 13:26:33
+  depth: 0
+  id: 10
+  parent: 0
+  url: http://dave.org.uk

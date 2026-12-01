@@ -1,0 +1,52 @@
+---
+- author: Ian Howlett
+  content: I couldn't agree with you more, Dave. This stuff about coding everything
+    in the application layer and just having a dumb database is just storing up trouble
+    for the future.Perhaps the databases could make it a bit easier to put the relevant
+    business logic in there. For me, it's usually just validation rules; what would
+    you class as the busines logic that's relevant to go in a datbase layer?
+  date: 2005-10-07 17:22:31
+  depth: 0
+  id: 1577
+  parent: 0
+  url: ''
+- author: davblog
+  content: |-
+    <strong>Databases and Metadata</strong>
+
+    Following on from my previous post let's take a closer look at the kinds of metadata that you might put...
+  date: 2005-10-09 14:45:52
+  depth: 0
+  id: 1578
+  parent: 0
+  url: http://blog.dave.org.uk/archives/000805.html
+- author: Pigsaw Blog
+  content: |-
+    <strong>Domain driven design, and different kinds of databases</strong>
+
+    While reading Eric Evans' excellent Domain Driven Design, I was put in mind of one of Dave's recent blog entries and what is being called The Great Application/Integration Database War of Attrition (by absolutely no-one).The debate has been sparked...
+  date: 2005-10-18 12:36:37
+  depth: 0
+  id: 1579
+  parent: 0
+  url: http://blog.pigsaw.org/permalink/2005/10/18/212
+- author: davblog
+  content: |-
+    <strong>ActiveRecord Does It Wrong</strong>
+
+    I'm listening to the keynotes on the final day of EuroOSCON and David Heinemeier Hansson is talking about the secrets...
+  date: 2005-10-20 08:50:56
+  depth: 0
+  id: 1580
+  parent: 0
+  url: http://blog.dave.org.uk/archives/000820.html
+- author: davblog
+  content: |-
+    <strong>Joel on Rails</strong>
+
+    Joel Spolsky has been playing with Ruby on Rails. He's written about some of the problems that he found. This...
+  date: 2006-02-17 09:56:27
+  depth: 0
+  id: 1581
+  parent: 0
+  url: http://blog.dave.org.uk/archives/000923.html

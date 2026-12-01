@@ -1,0 +1,61 @@
+---
+- author: Jouke Visser
+  content: No other comment than "hear! hear!" :)
+  date: 2005-12-02 11:39:03
+  depth: 0
+  id: 1697
+  parent: 0
+  url: http://jouke.pvoice.org
+- author: Ian Howlett
+  content: This not doing things is probably directly linked to what I would consider
+    to be the poor marketing campaign of Perl and its frameworks, and hence the low
+    adoption of these technologies. In other words people get inspired by practical
+    results.
+  date: 2005-12-02 15:40:59
+  depth: 0
+  id: 1698
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Ian,Yes. That's pretty much exactly what I meant.
+  date: 2005-12-03 08:26:57
+  depth: 0
+  id: 1699
+  parent: 0
+  url: http://dave.org.uk
+- author: Aristotle Pagaltzis
+  content: I don&#8217;t think that&#8217;s a particularly productive way to break
+    down things; see <a href="http://use.perl.org/~Aristotle/journal/27840" rel="nofollow">my
+    response to this on use Perl</a>.
+  date: 2005-12-03 16:11:34
+  depth: 0
+  id: 1700
+  parent: 0
+  url: http://plasmasturm.org/
+- author: Ovid
+  content: <blockquote>But on the other hand it often seems that writing reusable
+    code libraries is all that Perl programmers do. There's precious little evidence
+    of them ever writing useful end-user applications.</blockquote><p>While it might
+    seem like that, quite often we're writing end-user applications for @work.  Those
+    generally cannot be open-sourced.  Instead, many of us take the knowledge we've
+    gleaned there and share the results with others even though the end-user apps
+    cannot be shared.  This is simple economics, too.  It's much easier to release
+    small, special-purpose modules than to build and release an entire application.</p>
+  date: 2005-12-03 17:27:08
+  depth: 0
+  id: 1701
+  parent: 0
+  url: http://users.easystreet.com/ovid/
+- author: PerfDave
+  content: Maybe visible Perl projects need to be more explicit about the frameworks
+    they use? I note (since it's about the only visible Perl project I'm even remotely
+    involved in) that <a href="http://openguides.org/page/software" rel="nofollow"><a
+    href="http://openguides.org/page/software" rel="nofollow">http://openguides.org/page/software</a></a>
+    is directly linked from the OpenGuides front page, but doesn't mention Template
+    Toolkit or any of the other frameworks that it builds on. It does at least mention
+    that it's written in Perl.
+  date: 2005-12-15 14:43:22
+  depth: 0
+  id: 1702
+  parent: 0
+  url: http://www.livejournal.com/users/diffrentcolours/

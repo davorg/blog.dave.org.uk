@@ -1,0 +1,23 @@
+---
+- author: Simon Brunning
+  content: Know of any good books or sites that tell you how you *should* go about
+    this? I mean, not storing passwords as plain text (or even as anything recoverable)
+    makes perfect sense, but I'm sure that there's a lot more to it than that.I'm
+    looking for a general principals kind of thing - nothing too platform specific.
+    (Though one of those books that purports to be platform specific but is actually
+    a good source of general principals, in the vein of "Python Network Programming"
+    or "Effective Java" would be fine.)
+  date: 2006-06-14 13:10:56
+  depth: 0
+  id: 2029
+  parent: 0
+  url: http://www.brunningonline.net/simon/blog/
+- author: Dave Cross
+  content: Simon,I scribbled <a href="http://blog.dave.org.uk/archives/000860.html"
+    rel="nofollow">some basic notes</a> on the subject a few months ago.I'm no expert.
+    But this just seems like common sense to me.
+  date: 2006-06-14 13:27:57
+  depth: 0
+  id: 2030
+  parent: 0
+  url: http://dave.org.uk

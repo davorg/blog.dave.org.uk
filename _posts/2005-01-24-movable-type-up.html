@@ -1,0 +1,19 @@
+---
+date: 2005-01-24 15:08:06
+layout: single
+permalink: /2005/01/movable-type-up.html
+render_with_liquid: false
+title: Movable Type Upgrade
+wordpress_id: 562
+categories: ["tech"]
+---
+
+<p>As I mentioned in passing last week, I've upgraded this site to the latest version of <a href="http://movabletype.org/">Movable Type</a>. But it looks like the upgrade wasn't as successful as it could have been.</p>
+<p>I first noticed problems with the comment features. MT3 gives you the ability to moderate comments from not-registered users. This is all very useful, but as all my comment templates were from MT2 the site didn't have any support for people wanting to register and therefore I was having to approve all comments.</p>
+<p>So I found <a href="http://www.anzidesign.com/archives/000443.html">this page</a> which tells you all the changes that you need to make to MT2 templates to enable all the MT3 features. Well I'm sure I followed all of the instructions, but it wasn't a major success.</p>
+<p>Then I had a brainwave. It was only really the main index template and the stylesheet that I'd changed so I could overwrite all of the other templates with the <a href="http://www.movabletype.org/default_templates.shtml">real MT3 ones</a> and it would all just work, right? Well, wrong as it turns out.</p>
+<p>Oh, I got all the new features but it looked horrible. The way that the pages interact with the stylesheet has changed completely in MT3 (it's got a lot simpler) so my stylesheet no longer had the right selectors for the new pages. And if I used the new stylesheet it would break the look of my front page.</p>
+<p>So in the end I decided to go the whole way and use the default MT3 stylesheet and main index template as well. Which explains why this page suddenly different and a load of stuff has gone missing from the front page. I took copies of the old ones before I did it, so I'll be adding stuff back over the next week or so.</p>
+<p>I was planning a major redesign at some point soon. I just wasn't expected to be forced into it like this.</p>
+<p>But the site now all works as expected. If you have a <a href="http://www.typekey.com/">TypeKey</a> login then you can now comment without moderation.</p>
+

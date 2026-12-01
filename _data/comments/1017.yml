@@ -1,0 +1,26 @@
+---
+- author: Kevin Spencer
+  content: 'I maintain a fairly heavily visited MT based site for my wife.  A couple
+    of things I did that have worked rather well are:  1)  Close old comments.  I
+    wrote a quick script that runs nightly in cron to automatically turn off comments
+    for entries that are at least 20 days old.  2)  Rename mt-comments.cgi to something
+    the spammers are unlikely to guess.  Update your MT config and rebuild any static
+    pages so that any reference to mt-comments.cgi goes away.YMMV of course but this
+    approach has worked rather well for me.'
+  date: 2006-05-25 20:19:17
+  depth: 0
+  id: 1998
+  parent: 0
+  url: http://kevinspencer.org
+- author: Dave Cross
+  content: Kevin,Thanks for the suggestions. I'm not keen on the first one as one
+    of the joys of running this blog is the fact that people keep coming across old
+    entries and commenting on them. I have closed comments on a couple of entries
+    that seemed to be becoming particular hotspots for comment spam.I used to have
+    a renamed mt-comments.cgi. I think that changed must have been reverse when I
+    upgraded to MT3. I'll reinstate it over the weekend.
+  date: 2006-05-26 12:02:07
+  depth: 0
+  id: 1999
+  parent: 0
+  url: http://dave.org.uk

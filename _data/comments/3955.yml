@@ -1,0 +1,33 @@
+---
+- author: David
+  content: "I enjoyed the article - I am the other person who still uses Bootstrap
+    (and thinks they're being modern!). The last site I worked on definitely had JQuery
+    too so thank you for the steer on that also. Ditto JSON-LD which I liked - I'm
+    all for labeling to assist good general data management and retrieval. \r\n\r\nSadly
+    this brings me on to the next point (and pardon the pun but I mean this constructively)
+    - what's with the awful picture? I understand the desire to illustrate your article,
+    but should we really be patronising technology which produces such output?\r\nDisclosure
+    - I am a builder who uses Perl - and that picture is appalling.\r\nIt's a form
+    CJD for computers. Don't get me wrong, I'll use a bit of AI for mindless tasks
+    (like compliance paperwork), but artwork is not it's forte. And soon another engine
+    will scrape this diabolical effort: giant  2-3x workmen, broken cranes, driverless
+    crane, a set of steps turning into a crane in the middle of a floor, headless
+    workman, body-twisted-90-degrees workman, workman with broken legs, floating notice
+    boards at unfeasible sizes, missing columns... it's a little like a puzzle where
+    you circle the problems. Perhaps it is?\r\n\r\nAnyway - great article from you,
+    but grating art (again) from AI."
+  date: 2025-03-17 13:10:05
+  depth: 0
+  id: 765856
+  parent: 0
+  url: ''
+- author: Matt
+  content: "I run my cavign club's website (sharkspeleo.com) using a fairly similar
+    markdown-based approach. A Hugo template then turns into HTML, which in turn is
+    served from a Caddy server running in AWS Lightsail.\r\n\r\nHow's Jekyll's maintainability?
+    Hugo itself works well enough but the theme I'm using seems to break fairly regularly."
+  date: 2025-03-17 13:20:07
+  depth: 0
+  id: 765857
+  parent: 0
+  url: http://www.sharkspeleo.com

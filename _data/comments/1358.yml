@@ -1,0 +1,27 @@
+---
+- author: Tony
+  content: It is interesting to note that at the same time the BBC is trailing a namespace
+    to give permanent addresses for programmes:www.bbc.co.uk/programmes/ but has again
+    chosen TinyURL style meaningless strings at the end. While I detest most programmes
+    having to say "go to bbc.co.uk/radio4 and navigate from there" I can't see respected
+    presenters wanting to read out www.bbc.co.uk/programmes/b006qskw
+  date: 2007-11-06 15:23:38
+  depth: 0
+  id: 2389
+  parent: 0
+  url: http://blog.pint.org.uk
+- author: John
+  content: "I would have a few more picky suggestions for those URLs.Why does the
+    extension matter? Why do users still think www. is needed for URLs? Is trial a
+    permenant page, or just a meta page used in the here-and-now for signups? Why
+    does the trial have its own login system?With those dealt with, we have a reasonably
+    shorter, and still informative, URL.\r\n\r\nhttp://bbc.co.uk/login/problems\r\nhttp://archive.bbc.co.uk/trial
+    (anyone not logged in gets a redirect + return)\r\n\r\nWhat I dislike about TinyURL,
+    aswell as your comments, is the dependence on another provider to route to your
+    site. It’ll be a shocking day when adverts appear while accessing a tinyurl link.\r\n\r\nPS:
+    Had a problem logging in via ClaimID’s OpenID, the mt plugin just kept looping."
+  date: 2007-11-06 21:59:41
+  depth: 0
+  id: 2390
+  parent: 0
+  url: http://johndrinkwater.name/

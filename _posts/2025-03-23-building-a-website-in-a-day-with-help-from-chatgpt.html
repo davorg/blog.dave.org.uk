@@ -1,0 +1,101 @@
+---
+date: 2025-03-23 12:48:55
+header:
+  image: /wp-content/uploads/2025/03/Screenshot-2025-03-23-124659.png
+  teaser: /wp-content/uploads/2025/03/Screenshot-2025-03-23-124659.png
+layout: single
+permalink: /2025/03/building-a-website-in-a-day-with-help-from-chatgpt.html
+render_with_liquid: false
+title: Building a website in a day — with help from ChatGPT
+wordpress_id: 3960
+categories: ["web"]
+tags: ["ai","chatgpt","tech tools","web development","website building"]
+---
+
+<p data-pm-slice="1 1 []">A few days ago, I looked at an unused domain I owned — <a href="https://balham.org">balham.org</a> — and thought: <em>"There must be a way to make this useful… and maybe even make it pay for itself."</em></p>
+<p>So I set myself a challenge: <strong>one day to build something genuinely useful.</strong> A site that served a real audience (people in and around Balham), that was fun to build, and maybe could be turned into a small revenue stream.</p>
+<p>It was also a great excuse to get properly stuck into <strong>Jekyll</strong> and the <strong>Minimal Mistakes</strong> theme — both of which I’d dabbled with before, but never used in anger. And, crucially, I wasn’t working alone: I had <strong>ChatGPT</strong> as a development assistant, sounding board, researcher, and occasional bug-hunter.</p>
+<h2>The Idea</h2>
+<p>Balham is a reasonably affluent, busy part of south west London. It’s full of restaurants, cafés, gyms, independent shops, and people looking for things to do. It also has a surprisingly rich local history — from Victorian grandeur to Blitz-era tragedy.</p>
+<p>I figured the site could be structured around three main pillars:</p>
+<ul data-spread="false">
+<li>A <strong>directory of local businesses</strong></li>
+<li>A <strong>list of upcoming events</strong></li>
+<li>A <strong>local history section</strong></li>
+</ul>
+<p>Throw in a curated homepage and maybe a blog later, and I had the bones of a useful site. The kind of thing that people would find via Google or get sent a link to by a friend.</p>
+<h2>The Stack</h2>
+<p>I wanted something static, fast, and easy to deploy. My toolchain ended up being:</p>
+<ul data-spread="false">
+<li><strong>Jekyll</strong> for the site generator</li>
+<li><strong>Minimal Mistakes</strong> as the theme</li>
+<li><strong>GitHub Pages</strong> for hosting</li>
+<li><strong>Custom YAML data files</strong> for businesses and events</li>
+<li><strong>ChatGPT</strong> for everything from content generation to Liquid loops</li>
+</ul>
+<p>The site is 100% static, with no backend, no databases, no CMS. It builds automatically on GitHub push, and is entirely hosted via GitHub Pages.</p>
+<h2>Step by Step: Building It</h2>
+<p>I gave us about six solid hours to build something real. Here's what we did ("we" meaning me + ChatGPT):</p>
+<h3>1. Domain Setup and Scaffolding</h3>
+<p>The domain was already pointed at GitHub Pages, and I had a basic "Hello World" site in place. We cleared that out, set up a fresh Jekyll repo, and added a <code>_config.yml</code> that pointed at the Minimal Mistakes remote theme. No cloning or submodules.</p>
+<h3>2. Basic Site Structure</h3>
+<p>We decided to create four main pages:</p>
+<ul data-spread="false">
+<li>Homepage (<code>index.md</code>)</li>
+<li>Directory (<code>directory/index.md</code>)</li>
+<li>Events (<code>events/index.md</code>)</li>
+<li>History (<code>history/index.md</code>)</li>
+</ul>
+<p>We used the <code>layout: single</code> layout provided by Minimal Mistakes, and created custom permalinks so URLs were clean and extension-free.</p>
+<h3>3. The Business Directory</h3>
+<p>This was built from scratch using a YAML data file (<code>_data/businesses.yml</code>). ChatGPT gathered an initial list of 20 local businesses (restaurants, shops, pubs, etc.), checked their status, and added details like name, category, address, website, and a short description.</p>
+<p>In the template, we looped over the list, rendered sections with conditional logic (e.g., don’t output the website link if it’s empty), and added anchor IDs to each entry so we could link to them directly from the homepage.</p>
+<h3>4. The Events Page</h3>
+<p>Built exactly the same way, but using <code>_data/events.yml</code>. To keep things realistic, we seeded a small number of example events and included a note inviting people to email us with new submissions.</p>
+<h3>5. Featured Listings</h3>
+<p>We wanted the homepage to show a curated set of businesses and events. So we created a third data file, <code>_data/featured.yml</code>, which just listed the <em>names</em> of the featured entries. Then in the homepage template, we used <code>where</code> and <code>slugify</code> to match names and pull in the full record from <code>businesses.yml</code> or <code>events.yml</code>. Super DRY.</p>
+<h3>6. Map and Media</h3>
+<p>We added a map of Balham as a hero image, styled responsively. Later we created a <code>.responsive-inline-image</code> class to embed supporting images on the history page without overwhelming the layout.</p>
+<h3>7. History Section with Real Archival Images</h3>
+<p>This turned out to be one of the most satisfying parts. We wrote five paragraphs covering key moments in Balham’s development — Victorian expansion, Du Cane Court, The Priory, the Blitz, and modern growth.</p>
+<p>Then we sourced five CC-licensed or public domain images (from Wikimedia Commons and Geograph) to match each paragraph. Each was wrapped in a <code>&lt;figure&gt;</code> with proper attribution and a consistent CSS class. The result feels polished and informative.</p>
+<h3>8. Metadata, SEO, and Polish</h3>
+<p>We went through all the basics:</p>
+<ul data-spread="false">
+<li>Custom <code>title</code> and <code>description</code> in front matter for each page</li>
+<li>Open Graph tags and Twitter cards via site config</li>
+<li>A branded favicon using RealFaviconGenerator</li>
+<li>Added <code>robots.txt</code>, <code>sitemap.xml</code>, and a hand-crafted <code>humans.txt</code></li>
+<li>Clean URLs, no <code>.html</code> extensions</li>
+<li>Anchored IDs for deep linking</li>
+</ul>
+<h3>9. Analytics and Search Console</h3>
+<p>We added GA4 tracking using Minimal Mistakes' built-in support, and verified the domain with Google Search Console. A sitemap was submitted, and indexing kicked in within minutes.</p>
+<h3>10. Accessibility and Performance</h3>
+<p>We ran Lighthouse and WAVE tests. Accessibility came out at 100%. Performance dipped slightly due to Google Fonts and image size, but we did our best to optimise without sacrificing aesthetics.</p>
+<h3>11. Footer CTA</h3>
+<p>We added a site-wide footer call-to-action inviting people to email us with suggestions for businesses or events. This makes the site feel alive and participatory, even without a backend form.</p>
+<h2>What Worked Well</h2>
+<ul data-spread="false">
+<li><strong>ChatGPT as co-pilot</strong>: I could ask it for help with Liquid templates, CSS, content rewrites, and even bug-hunting. It let me move fast without getting bogged down in docs.</li>
+<li><strong>Minimal Mistakes</strong>: It really is an excellent theme. Clean, accessible, flexible.</li>
+<li><strong>Data-driven content</strong>: Keeping everything in YAML meant templates stayed simple, and the whole site is easy to update.</li>
+<li><strong>Staying focused</strong>: We didn’t try to do everything. Four pages, one day, good polish.</li>
+</ul>
+<h2>What’s Next?</h2>
+<ul data-spread="false">
+<li>Add category filtering to the directory</li>
+<li>Improve the OG/social card image</li>
+<li>Add structured JSON-LD for individual events and businesses</li>
+<li>Explore monetisation: affiliate links, sponsored listings, local partnerships</li>
+<li>Start some blog posts or "best of Balham" roundups</li>
+</ul>
+<h2>Final Thoughts</h2>
+<p>This started as a fun experiment: could I monetise an unused domain <em>and</em> finally learn Jekyll properly?</p>
+<p>What I ended up with is a genuinely useful local resource — one that looks good, loads quickly, and has room to grow.</p>
+<p>If you’re sitting on an unused domain, and you've got a free day and a chatbot at your side — you might be surprised what you can build.</p>
+<div>
+<hr />
+</div>
+<p>Oh, and one final thing - obviously you can also get ChatGPT to write a blog post talking about the project :-)</p>
+

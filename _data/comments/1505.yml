@@ -1,0 +1,58 @@
+---
+- author: se71.myopenid.com
+  content: "I've used Microsoft Outlook for many years, and found it to be a very
+    reliable and easy to use email system. I have no experience administering the
+    server, perhaps that's more of a problem. I see a lot of Outlook bashing, but
+    no specific reasons - it works and works well from a user point of view.\r\n\r\nIt
+    doesn't randomly email twice changing the subject, as you say :-)"
+  date: 2009-01-27 20:48:17
+  depth: 0
+  id: 2511
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: "I can think of a couple of specific problems that I have with Outlook.\r\n\r\n*
+    It doesn't use the standard \"References\" and \"In-Reply-To\" headers to denote
+    replies to mail. This can break threading in mail readers that follow the standard.
+    Microsoft instead decided to invent their own \"Thread-Index\" header.\r\n\r\n*
+    It encourages non-standard ways of formatting replies to email which are largely
+    responsible for the huge number of people who believe that top-posting is a sensible
+    way to carry out a email conversation.\r\n\r\nIt may be reliable. It may be easy
+    to use. But because Microsoft have taken their usual approach to standards, it
+    is horrible when you use it to interact with people outside of Microsoft's bubble.
+    Of course the Outlook user might not notice the horror."
+  date: 2009-01-28 10:21:09
+  depth: 0
+  id: 2512
+  parent: 0
+  url: ''
+- author: se71.myopenid.com
+  content: "The great thing about standards is that there are so many to choose from.\r\n\r\nThreading
+    is so broken everywhere that I turned it off years ago and never use it. I'm sure
+    you're right about this, but I know no 'normal' person who wants to thread their
+    email.\r\n\r\nAgain, 'normal' people don't give a toss about top posting. In fact,
+    I am embracing it now and have decided that it is in fact a more correct way to
+    use email. I know you've written a similar post about how this war is already
+    lost.\r\n\r\nBut I'll rephrase my earlier comment \"In a company where everyone
+    uses Outlook to communicate business email, it is reliable, has all the features
+    you need, and so works very well\"."
+  date: 2009-01-29 09:31:52
+  depth: 0
+  id: 2513
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: "Do you mean \"In a company where everyone uses Outlook to communicate
+    business email, it is reliable, has all the features you need, and so works very
+    well <i>when communicating with people within the same company</i>\"?\r\n\r\nSurely
+    everyone eventually needs to communicate with people outside of MS-land at some
+    point.\r\n\r\nAnd I disagree completely with your comment about standards. When
+    Outlook (or its predecessor MS Mail) was written there were a clear set of useful
+    standards in place for internet email. MS chose to ignore them and implement their
+    own systems which almost interact successfully with the outside world most of
+    the time."
+  date: 2009-01-29 16:52:51
+  depth: 0
+  id: 2514
+  parent: 0
+  url: ''

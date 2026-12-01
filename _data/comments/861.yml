@@ -1,0 +1,89 @@
+---
+- author: Darren Chamberlain
+  content: Back when I was doing work in Zope, we were using <a href="http://www.zope.org/Wikis/DevSite/Projects/ZPT/TAL"
+    rel="nofollow">Tal</a>, which was an XML-based display language.  Although you
+    could hardcode Python *hock* *spit* into the templates, most of the variables
+    were generated in the calling program (the controller, although Zope doesn't call
+    it that) and passed in.  This seems like like the best compromise to me.  There
+    are TAL implementations for <a href="http://search.cpan.org/dist/Petal/" rel="nofollow">Perl</a>
+    and standalone (i.e., non-Zope) ones for <a href="http://www.owlfish.com/software/simpleTAL/"
+    rel="nofollow">Python</a>.
+  date: 2005-11-28 15:18:36
+  depth: 0
+  id: 1675
+  parent: 0
+  url: http://sevenroot.org/dlc/
+- author: DJ
+  content: This is a great idea -- we could even do it for non-templating languages
+    too!Ah, wait - someone already has done. It's called "Java". Ahem ;-)
+  date: 2005-11-28 15:20:17
+  depth: 0
+  id: 1676
+  parent: 0
+  url: http://www.pipetree.com/qmacro
+- author: Dave Cross
+  content: Darren,Yeah, a couple of people have mentioned TAL to me. But I think there's
+    probably a reason why few people are using TAL and all other templating languages
+    are converging on something that looks like TT.I don't know TAL well enough to
+    know what the reason is, but it might have something to do with the fact that
+    TAL is XML :)
+  date: 2005-11-28 15:22:50
+  depth: 0
+  id: 1677
+  parent: 0
+  url: http://dave.org.uk
+- author: yDNA
+  content: Indeed. I think this is definitely worth pursuing. The specification for
+    this template system would have to carefully spell out the behavior of the abstraction
+    to remain independent of both the presentation media and the controller.
+  date: 2005-11-28 16:20:20
+  depth: 0
+  id: 1678
+  parent: 0
+  url: ''
+- author: Ian Howlett
+  content: 'With my manager''s hat on, it''s a pain in the neck that there are so
+    many programming languages out there, simply because it makes it hard to recruit
+    staff. Hypothetically, if there was just one way to program a computer then it
+    would be so much easier to find people with the right skills.All these niche languages
+    and templating kits are actually self-defeating: they might make it a bit easier
+    from a technical point of view to do the work, but they actually make it very
+    hard to assemble a good team, just because the best programmers are split between
+    many languages. So actually the project suffers more than it would if there was
+    a single standard language, even if that language was technically less accomplished.I
+    don''t know what the answer is to this problem. I used to wonder if it was Java,
+    but that just got so complicated that I can''t be bothered with it. (Well, I couldn''t
+    be bothered with any of it so I went and did an MBA!)Perhaps the root of the problem
+    is just that techies can''t help themselves from fiddling about and coming up
+    with "improvements".One of the big annoyances I always had when I was a developer,
+    especially as a contractor, was that the skills that employers demand are often
+    changing, and so you have to constantly have one eye on your CV and staying up-to-date
+    with new things. So for this reason there are very few people with deeply-specialised
+    knowledge. Whereas if there was a single standard for something, that was so fixed
+    in stone that it wasn''t going to change, people could actually develop those
+    deep skills that make the best developers so much more productive than the rest.Maybe
+    the answer is for the big boys to band together behind one technology and just
+    give it a massive push. Of course, techies will complain that their personal favourite
+    technology didn''t win, but anyone decent can pretty quickly pick up a new language.The
+    impact on project management and productivity of this kind of standard would be
+    immense.'
+  date: 2005-11-28 17:42:27
+  depth: 0
+  id: 1679
+  parent: 0
+  url: ''
+- author: Peter Keane
+  content: Bravo.  I am in the middle of a number of web application projects, some
+    with PHP/DB_DataObjects/Smarty and some with Perl/Class::DBI/Template::Toolkit.
+    My hunch is that a good first step would be to get the Smarty and TT folks talking.  The
+    differences are trivial when you get down to it.We are starting to see common
+    conventions on the database side as well (I mean around table naming, column names,
+    etc.).  Who really cares what language the glue is written in, when you get down
+    to it (Ruby, Perl, PHP).  I have been porting a Java/Struts application to PHP
+    which has been a pain in the rear.  I see distinct benefit in web application
+    "best practices" (or conventions at least) reaching language-agnostic consensus.
+  date: 2005-11-29 05:23:43
+  depth: 0
+  id: 1680
+  parent: 0
+  url: ''

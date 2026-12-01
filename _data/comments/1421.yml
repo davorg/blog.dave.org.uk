@@ -1,0 +1,19 @@
+---
+- author: grahambleach.myopenid.com
+  content: The last path component of the URLs is usually formed from the first two
+    keywords assigned to the content (not always though, as it can be manually overridden).
+    You can see the keywords on the article itself.It's simply been tagged incorrectly.
+    These things happen and, yes, that URL will probably work forever now :) I've
+    reported it to the people who fix such things.
+  date: 2008-03-28 00:37:46
+  depth: 0
+  id: 2416
+  parent: 0
+  url: ''
+- author: grahambleach.myopenid.com
+  content: Corrected. With a shiny new URL (the old one still works though).
+  date: 2008-03-28 12:07:23
+  depth: 0
+  id: 2417
+  parent: 0
+  url: ''

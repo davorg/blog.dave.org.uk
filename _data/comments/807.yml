@@ -1,0 +1,35 @@
+---
+- author: davblog
+  content: |-
+    <strong>ActiveRecord Does It Wrong</strong>
+
+    I'm listening to the keynotes on the final day of EuroOSCON and David Heinemeier Hansson is talking about the secrets...
+  date: 2005-10-20 08:51:00
+  depth: 0
+  id: 1584
+  parent: 0
+  url: http://blog.dave.org.uk/archives/000820.html
+- author: Coruscation
+  content: |-
+    <strong>Dave Cross, data munger</strong>
+
+    Dave Cross, London based perl guy, has long been in my pingoshere. Picks up on techs trends, not ASAP, but as they start crossing the chasm. And summarizes them. Also a fierce advocate for good customer service, with emphasis on...
+  date: 2005-10-29 19:11:55
+  depth: 0
+  id: 1585
+  parent: 0
+  url: http://omor.com/coruscation/archives/2005/10/dave_cross_data.html
+- author: Greg
+  content: You are discounting stored procedures as central to an ORM framework, and
+    I would argue with that. One entirely appropriate design choice is to maintain
+    data integrity by making CRUD operations available only through stored procedures,
+    and to maintain user permissions by restricting the permissions on those stored
+    procedures. I would like to see (and may get around to writing) an ORM for Ruby
+    that depends upon stored procedures (with a particular naming scheme, following
+    the same "convention over configuration" that ActiveRecord and Rails in general
+    promotes) for its database interaction.
+  date: 2006-04-11 13:05:26
+  depth: 0
+  id: 1583
+  parent: 0
+  url: ''

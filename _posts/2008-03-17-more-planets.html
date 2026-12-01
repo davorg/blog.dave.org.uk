@@ -1,0 +1,16 @@
+---
+date: 2008-03-17 12:56:00
+layout: single
+permalink: /2008/03/more-planets.html
+render_with_liquid: false
+title: More Planets
+wordpress_id: 1414
+categories: ["tech"]
+tags: ["atom","perl","planet","planet balham","planet dr who","planet westminster","web feeds"]
+---
+
+<p>Over the weekend I found time to rebuild the rest of my missing planets. I've resurrected <a href="http://planetbalham.org.uk/">Planet Balham</a> (<a href="http://planetbalham.org.uk/atom.xml">Atom</a>), <a href="http://mps.theplanetarium.org/">Planet Westminster</a> (<a href="http://mps.theplanetarium.org/atom.xml">Atom</a>) and <a href="http://drwho.theplanetarium.org/">Planet Doctor Who</a> (<a href="http://drwho.theplanetarium.org/atom.xml">Atom</a>). They all have Atom feeds available as well.</p>
+<p>This has been an interesting test of <a href="http://svn.mag-sol.com/perlanet/">Perlanet</a> (my simple planet-building program). When building <a href="http://davorg.theplanetarium.org/">planet davorg</a>, I was only using feeds that I had some kind of control over. It was therefore pretty simple to ensure that the web page created was valid HTML (though, due to some <a href="http://rt.cpan.org/Public/Dist/Display.html?Name=XML-Feed">bugs in the Perl modules</a> I'm using, the same can't be said of the Atom feed). But with these new planets, I'm aggregating feeds from all sorts of places and am seeing problems that I hadn't seen before. In particular I've changed Perlanet to deal with the cases where the feed can't be downloaded for some reason (I think that some of the MPs on my list have stopped blogging) and where the feed isn't valid.</p>
+<p>There are also plenty of examples of feeds that have some pretty mad HTML in them which are breaking the layout of the output pages. On Planet Balham there seems to be some broken HTML that is badly effecting the &amp;lt;div&gt;s on the page, moving the Google Adsense block halfway down the page. Also, the second half of the page is currently in italics due, I suspect, to an unclosed &amp;lt;i&gt; tag. On Planet Westminster there's also some kind of problem which means that the names of the feeds change size halfway down the page.</p>
+<p>So it's clear that I need to add something to clean up the feeds. I'll probably look at using <a href="http://search.cpan.org/dist/HTML-Tidy/">HTML::Tidy</a> or <a href="http://search.cpan.org/dist/HTML-Scrubber/">HTML::Scrubber</a> (perhaps both). Expect some better looking pages in the next few days.</p>
+

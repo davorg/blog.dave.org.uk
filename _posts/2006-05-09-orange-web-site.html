@@ -1,0 +1,21 @@
+---
+comments: true
+date: 2006-05-09 21:27:53
+layout: single
+permalink: /2006/05/orange-web-site.html
+render_with_liquid: false
+title: Orange Web Site in Firefox
+wordpress_comments: 4
+wordpress_id: 1008
+categories: ["tech"]
+tags: ["firefox","ie","open source","orange","tech","usability","web"]
+---
+
+<p>Large corporations with broken web sites are, of course, still very common. But with the new version of their <a href="http://www.business.orange.co.uk/">business web site</a>, Orange are breaking all records.</p>
+<p>The main symptom is that Firefox users can't click on any of the links. Clicks seem to just be ignored. Right-clicking on a link and selecting "open in new tab" still works, but that's not a fun way to navigate a web site. Discussions on the Orange mailing list indicate that it works in IE and Safari, but little else.</p>
+<p>Trying to work out how the page works in order track down the problem is a nightmare. The site is created by some horrible looking Java servlet engine. And there are large numbers of interacting Javascript files.</p>
+<p>Firefox, of course, is helpful in tracking down the problem. Actually, it's almost too helpful. Opening the Javascript console shows a huge number of errors. But clearing it and reloading the page shows that there's a Javascript function (called dcsLoadHref) which isn't getting defined. This function seems to be part of the click-tracking software that Orange are using and that this software is supplied by <a href="http://www.webtrends.com/">WebTrends</a>. I can't tell if the WebTrends software is fundamentally broken or if it's just whoever implemented it on the Orange site who broke it.</p>
+<p>There's also some browser detection code in there as the site wants to use ActiveX if you're running IE. I think it's trying to use it to display a Flash presentation, but I don't see why it can't use EMBED or OBJECT tags like most sites do.</p>
+<p>All in all it's very broken and looks like a very amateur job. There has certainly been no testing of the site on anything other than IE and with IE market share falling, that's an incredibly stupid mistake to make.</p>
+<p>It's worrying to think that even in 2006 there are still web design companies who buy into the Microsoft "one browser web" idea and even more worrying to think that there are big companies who will accept this view of the web.</p>
+

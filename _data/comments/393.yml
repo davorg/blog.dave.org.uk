@@ -1,0 +1,25 @@
+---
+- author: Redvers Davies
+  content: Please tell me you are joking...
+  date: 2004-06-10 12:59:32
+  depth: 0
+  id: 676
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: I'm not joking. But I suspect that the Guardian may be.
+  date: 2004-06-10 13:14:46
+  depth: 0
+  id: 677
+  parent: 0
+  url: http://dave.org.uk
+- author: FSP 1.1
+  content: |-
+    <strong>Sunday papers</strong>
+
+    Catching up on Sunday papers, I see the LA Times has a story on recent proliferation of the English flag
+  date: 2004-06-14 02:42:10
+  depth: 0
+  id: 678
+  parent: 0
+  url: http://omor.com/b/archives/000056.html

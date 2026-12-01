@@ -1,0 +1,26 @@
+---
+- author: Simon Brunning
+  content: 'For presentation purposes, I like dates formatted like so: 07 Dec 2005.
+    Impossible to misinterpret.'
+  date: 2005-08-25 12:57:49
+  depth: 0
+  id: 1511
+  parent: 0
+  url: http://www.brunningonline.net/simon/blog/
+- author: Aristotle Pagaltzis
+  content: Personally, I prefer the &#8220;Dec 07, 2005&#8221; style &#8211; if the
+    day were in front, it would have to include a &#8220;st/rd/th/nd&#8221; suffix
+    to avoid offending my sensibilities. But that&#8217;s a matter of taste, any choice
+    with a written month name is equally unambiguous.
+  date: 2005-08-25 18:48:10
+  depth: 0
+  id: 1512
+  parent: 0
+  url: http://plasmasturm.org/
+- author: Ian Howlett
+  content: Who needs the extra comma? I like 07 Dec 2005 the best.
+  date: 2005-08-26 09:03:28
+  depth: 0
+  id: 1513
+  parent: 0
+  url: ''

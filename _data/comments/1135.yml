@@ -1,0 +1,19 @@
+---
+- author: Ian Howlett
+  content: I think there's a fundamental problem with the approach of educating people.
+    Many computer users don't know anything technical, and they don't care. They never
+    will. Why should they? It's all about abstraction, and security should be abstracted
+    away below the level at which the user operates.Trying to get users to look after
+    their own computer security is a losing battle; it just won't happen.In my view,
+    the only way to drive up standards in security is to totally rethink it. Take
+    it away from the user's responsibility, as much as possible, because users - by
+    and large - couldn't care less. Windows Vista perhaps takes the first steps down
+    this path, but it seems like a sticking plaster solution.Unfortunately I don't
+    have the answer (if I think of it, look out for products from Howlett Security
+    Solutions!), but a radical overhaul is needed. After all, you write that Linux
+    and MacOS aren't immune either, so the whole system is rotten.
+  date: 2006-11-19 18:40:07
+  depth: 0
+  id: 2180
+  parent: 0
+  url: http://www.ianhowlett.com

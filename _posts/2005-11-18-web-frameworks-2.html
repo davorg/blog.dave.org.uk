@@ -1,0 +1,34 @@
+---
+comments: true
+date: 2005-11-18 09:14:55
+layout: single
+permalink: /2005/11/web-frameworks-2.html
+render_with_liquid: false
+title: Web Frameworks Night - Report
+wordpress_comments: 10
+wordpress_id: 854
+categories: ["tech"]
+tags: ["catalyst","django","framework","london","perl","programming","python","rails","ruby","web"]
+---
+
+<p>So last night was the Web Frameworks NIght. A great time had by all. Many thanks to the organisers.</p>
+<p>We had talks on three frameworks - <a href="http://catalyst.perl.org/">Catalyst</a>, <a href="http://www.djangoproject.com/">Django</a> and <a href="http://www.rubyonrails.org/">Ruby on Rails</a>. My overwhelming impression was how similar all three frameworks are. There really seems to be little to differentiate them.</p>
+<p>As always the Perl community shot itself in the foot a bit. I know that Catalyst is a great framework and I know that Matt Trout knows a lot about Catalyst. Unfortunately he doesn't know enough about how to sell Catalyst in a presentation. As a result his talk had a lot of slides full of code which would have been almost inpenetrable to anyone who didn't already know Perl. He also failed to give any demos of Catalyst in action. But I thought his biggest mistake was to overlook the one area where Catalyst scores heavily over the other frameworks - the <a href="http://en.wikipedia.org/wiki/Object-SQL_mapping">ORM</a> tools that Catalyst are much more powerful than the ones used by the other frameworks. For example, with Class::DBI::Loader you can automatically pull the relationships between your tables out of the database.</p>
+<p>Django looked interesting. In particular the default admin screens that it creates had everyone in the audience going "oooh". Django templates use a language that looks a lot like the <a href="http://tt2.org/">Template Toolkit</a>, but apparently they are based on the PHP templating system <a href="http://smarty.php.net/">Smarty</a> - so it must have been them that borrrowed the ideas from TT.</p>
+<p>Then there was Rails. I don't really think anyone in the audience was there to find out about Rails. It's been getting quite enough publicity recently so I think every has at least a basic knowledge of how it worked. I think most people were there for a first look at the BBC programme catalogue that <a href="http://www.hackdiary.com/archives/000071.html">Matt Biddulph</a> is building. And it didn't disappoint. It looked lovely. I foresee a few wasted days when that is released next year. Oh, and it was nice to hear that some Rails programmers are moving away from the idea of using embedded Ruby as their templating language. A new templating language called <a href="http://home.leetsoft.com/liquid">Liquid</a> has just been released. This is based on the Django templating language (which is based on Smarty, which is based on TT).</p>
+<p>So, to summarise.</p>
+<ul>
+<li>All MVC web frameworks look very similar</li>
+<li>Catalyst has the best ORM capabilities</li>
+<li>Django has the best default admin templates</li>
+<li>Rails has the mindshare</li>
+<li>They are all starting to use templates that look like the Template Toolkit</li>
+</ul>
+<p><b>Update:</b> <a href="http://2lmc.org/spool/id/5209">blech points out</a> that I missed out Catalyst's big advantage. By building on Perl's existing <a href="http://dbi.perl.org/">DBI</a> framework, it already comes with connectivity to far more database systems than any of the other frameworks.</p>
+<p><b>Update:</b> Here are links to all the presentation slides:</p>
+<ul>
+<li>Matt Trout - <a href="http://shadowcatsystems.co.uk/static/london/catalyst.xul">Catalyst</a></li>
+<li>Simon Willison - <a href="http://simon.incutio.com/slides/2005/lwfe/IntroductionDjango.pdf">Django</a></li>
+<li>Matt Biddulph - <a href="http://www.hackdiary.com/slides/wf2005/">Ruby on Rails</a></li>
+</ul>
+

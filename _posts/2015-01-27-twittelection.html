@@ -1,0 +1,23 @@
+---
+date: 2015-01-27 13:26:30
+header:
+  image: /wp-content/uploads/2015/01/twittelection.png
+  teaser: /wp-content/uploads/2015/01/twittelection.png
+layout: single
+permalink: /2015/01/twittelection.html
+render_with_liquid: false
+title: TwittElection
+wordpress_id: 3410
+categories: ["politics"]
+tags: ["ge2015","general election","politics","ppc","twittelection","twitter"]
+---
+
+<p>I was convinced that the general election in 2010 was going to be the "Twitter election". I built a web site (now sadly lost somewhere in cyberspace) that monitored what <abbr title="Prospective Parliamentary Candidates"><a href="https://en.wikipedia.org/wiki/Prospective_parliamentary_candidate">PPCs</a></abbr> were saying on Twitter in <a href="https://en.wikipedia.org/wiki/Battersea_%28UK_Parliament_constituency%29">my local constituency</a>. But, all in all, it wasn't very impressive. I <a href="http://www.slideshare.net/davorg/battersea-election-candidates-on-the-internet">gave a talk</a> about how disappointing it had all been but then I forgot about it all.</p>
+<p>But there's another general election coming. And, surely, this one must be the Twitter election? A lot has changed in the last five years. Everyone is using Twitter. Surely this time some useful and interesting political discussion will take place on Twitter.</p>
+<p>I set the bar a lot higher this time. Instead of just monitoring my local constituency, I've <a href="http://twittelection.co.uk/">created a site</a> that monitors all 650 constituencies in the country. <a href="http://twittelection.co.uk/c/">Each constituency has a page</a>, and on that page you'll find a Twitter widget which displays a list I'm curating which contains all of the PPCs I can find for that constituency.</p>
+<p>Well, when I say "I can find", that's a bit of a simplification. Obviously, finding details of all of the PPCs for 650 constituencies would be a bit of a mammoth task. But I've had help. There is a wonderful site called <a href="https://yournextmp.com/">YourNextMP</a> which is crowdsourcing details of all of the PPCs. And they have an <a href="https://yournextmp.com/help/api">API</a> which allows me to grab their data periodically and update my information. If you have any information about PPCs in a constituency that they don't already have, please consider adding it to their database.</p>
+<p>After I found YourNextMP, it was just a simple matter of programming. I made heavy use of the <a href="https://dev.twitter.com/rest/public">Twitter API </a>(via the <a href="https://metacpan.org/pod/Net::Twitter">Net::Twitter</a> Perl module) and I've hosted the site on <a href="https://pages.github.com/">Github Pages</a> (so I don't need to worry if it suddenly gets massively popular). All of my code is <a href="https://github.com/davorg/twittelection">available on Github</a> - so feel free to send pull requests if there are features you'd like to add.</p>
+<p>Oh, and obviously there's a Twitter account - <a href="https://twitter.com/TwittElection/">@TwittElection</a>. Follow that if you want updates about the site or general chatter about the election campaign.</p>
+<p>Today marks 100 days until the general election. I thought that was an appropriate day on which to officially launch the site.</p>
+<p>Please let me know if you find the site useful.</p>
+

@@ -1,0 +1,24 @@
+---
+- author: dankuck
+  content: Says the guy who doesn't have a link actually called "permalink".
+  date: 2010-11-16 03:09:36
+  depth: 0
+  id: 3015
+  parent: 0
+  url: http://foolishmortal.org/dan
+- author: Dave Cross
+  content: The title is a permalink. That's quite a common set-up, isn't it?
+  date: 2010-11-16 07:29:02
+  depth: 0
+  id: 3019
+  parent: 0
+  url: http://dave.org.uk/
+- author: dankuck
+  content: Yeah. My first instinct is to look for the link called "permalink" when
+    I get to the bottom of a post. So I had to scroll all the way back up to the top.
+    I almost broke a sweat.
+  date: 2010-11-16 22:17:34
+  depth: 1
+  id: 3023
+  parent: 3019
+  url: http://foolishmortal.org/dan

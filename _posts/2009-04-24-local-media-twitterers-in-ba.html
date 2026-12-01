@@ -1,0 +1,20 @@
+---
+comments: true
+date: 2009-04-24 13:10:12
+layout: single
+permalink: /2009/04/local-media-twitterers-in-ba.html
+render_with_liquid: false
+title: Local Media - Twitterers in Balham
+wordpress_comments: 1
+wordpress_id: 1523
+categories: ["tech"]
+tags: ["balham","local","perl","twitter"]
+---
+
+<p>As I mentioned <a href="http://blog.dave.org.uk/2009/04/local-planets.html">a couple of days ago</a>, I'm becoming very interested in using the internet to bring local communities together. So here's something else that I've built over the last few days.</p>
+<p>About a week ago I saw Paul Carvill's new site <a href="http://www.twitian.co.uk/">Twitian</a>. It brings together all of the people from <a href="http://guardian.co.uk/">The Guardian</a> who use <a href="http://twitter.com/">Twitter</a> and reposts their tweets. It's an interesting way for people to find other people who might share their interests. I thought that it would be interesting to aggregate tweets on the basis of geography.</p>
+<p>I contacted Paul and asked if he planned to release his code as open source. He said that he would, but that it wasn't quite ready. But then I discovered the Perl <a href="http://search.cpan.org/dist/Net-Twitter/lib/Net/Twitter.pm">Net::Twitter</a> module and realised that it would be pretty simple to recreate a lot of what Twitian does. A couple of evenings of hacking and <a href="http://balhamtwits.co.uk/">Balham Twits</a> is ready to go.</p>
+<p>It's a pretty simple set-up. And I don't do things quite the same way as Twitian. I've set up a new user on Twitter called <a href="http://twitter.com/balhamtwits">balhamtwits</a> and the site is generated using information about the people that user is following. One feature that I think is rather clever is that the program automatically follows anyone that follows it. So anyone can add themselves to the site by simply following balhamtwits. Of course that could lead to spam accounts being included automatically, so there's a mechanism to manually remove and block undesirable accounts.</p>
+<p>Anyway, I've put <a href="http://github.com/davorg/localtwits">the code up on Github</a> so that anyone else who wants to have a go can do so. It's a surprisingly small amount of code. Of course, like all quickly hacked together projects, the documentation is a bit lacking. But I'll work on that over the weekend. Honest.</p>
+<p>Please let me know if you find it useful. And if you're twittering in SW12, please follow <a href="http://twitter.com/balhamtwits">balhamtwits</a>.</p>
+

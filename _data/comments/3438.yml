@@ -1,0 +1,22 @@
+---
+- author: sim-o
+  content: "It's one thing to campaign for a change in the regulations and for different
+    access levels, but it's completely another when you're doing it with someone elses
+    money.\r\n\r\nGiving your bank passwords to *anyone* is such a ludricrusly ridiculous
+    thing to do. I wouldn't trust my mother with it, never mind a bloody website."
+  date: 2015-07-28 11:16:01
+  depth: 0
+  id: 672148
+  parent: 0
+  url: http://sim-o.me.uk
+- author: Stuart Watt
+  content: Nice discussion of the problem but I'm not sure OAuth is the right way
+    forward. It's too vulnerable to spoofing for one thing. I'd rather see banks issuing
+    client certificates which authorize read-only access, and which we could then
+    pass to providers. I get it's a more human-intensive task, but I'll never really
+    trust any system that is a simple as a single password for financial access anyway.
+  date: 2015-08-15 16:51:38
+  depth: 0
+  id: 689682
+  parent: 0
+  url: ''

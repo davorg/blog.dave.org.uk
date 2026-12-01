@@ -1,0 +1,129 @@
+---
+- author: kd
+  content: I think that you didn't make the point that all this DRM crap actually
+    encourages people to obtain pirate copies of books.
+  date: 2010-11-18 21:11:03
+  depth: 0
+  id: 3044
+  parent: 0
+  url: ''
+- author: Pedro Figueiredo
+  content: Which is why we need MOAR DRM!
+  date: 2010-11-18 23:10:56
+  depth: 1
+  id: 3051
+  parent: 3044
+  url: ''
+- author: Terence Eden
+  content: "I had been using an eBook reader for the last year which read DRM'd ePub
+    but not mobi.  Since getting the Kindle, I've just done what everyone with an
+    minidisc player did when they saw the light and got an mp3 player.  Strip the
+    DRM and convert.\r\n\r\nCalibre will happily deal with a library of books in multiple
+    formats and convert merrily between all of them.  I tend to stick to epub, mobi
+    and .txt.  Come the apocalypse there will still be devices which read ASCII!\r\n\r\nI
+    would imagine that it will be less than a year before the Kindle allows ePub on
+    it.  The device feeds back all the files on it over to Amazon - they're likely
+    to realise they can make more money selling ePub than it will cost them to use
+    Adobe's DRM.\r\n\r\nThat said, the publishers are currently going insane over
+    eBook lending in public libraries - and that's <em>with</em> all the crazy restrictions
+    they already have (see http://shkspr.mobi/blog/index.php/2010/08/ebook-libraries-and-drm/
+    )\r\n\r\nI didn't feel bad about copying my tapes to minidisc - I don't feel bad
+    about converting my ebooks between text formats."
+  date: 2010-11-18 21:36:50
+  depth: 0
+  id: 3045
+  parent: 0
+  url: http://shkspr.mobi/blog/
+- author: Robert
+  content: "Been wanting to write this post for a few weeks - you've summed it all
+    up.\r\n\r\nGutenberg has some classic SF appearing. But I want the recent bestsellers.\r\n\r\nWhy
+    is it so difficult :("
+  date: 2010-11-18 22:08:30
+  depth: 0
+  id: 3048
+  parent: 0
+  url: ''
+- author: Louis
+  content: "I was thinking about this today as I'm thinking about getting a Kindle
+    for Christmas. It looks like the Kindle DRM has been cracked. There are a few
+    free tools that strip the DRM and leave you with a .mobi file that you can then
+    convert to ePub.\r\n\r\nhttp://nyquil.org/archives/1128-Converting-Kindle-Books-a-painful-process-that-works-for-reading-Kindle-books-without-a-Kindle.html"
+  date: 2010-11-18 22:20:20
+  depth: 0
+  id: 3049
+  parent: 0
+  url: http://www.louishoughton.com
+- author: Pedro Figueiredo
+  content: "Funnily enough I've been thinking about this for a couple of weeks now,
+    and you almost nailed it.\r\n\r\nI say \"almost\" because I think things are actually
+    much worse than what we had with music 5 or 6 years ago:\r\n\r\n* book publishers
+    seem to have learned nothing with the film and music industries. I'm pretty sure
+    they're thinking \"oh, our use case is different\".\r\n\r\n* as you rightly point
+    out, it's nigh on impossible to \"rip\" a book; if a digital store didn't sell
+    the music I wanted to listen to on my iPod I could always go and buy the CD (if
+    I didn't have it already) and have it digitised 5 minutes later. No so with books.\r\n\r\nFinally,
+    O'Reilly is the perfect example of how to do things: if you make it harder for
+    me to buy a legal copy of something than it is to get a pirate version, guess
+    what happens. And that $5 price matters to me, I'm not indifferent to the fact
+    that publishers aren't spending money on printing, shipping, and storing books.
+    If they're priced at the same price, it's the intertorrentwebs for me, and publishers
+    and authors can go screw themselves (I believe authors - both literary and musical
+    - have the power to change the way their publishers work, if they don't then they're
+    part of the problem and as far as I'm concerned can die a slow whining death)."
+  date: 2010-11-18 23:19:46
+  depth: 0
+  id: 3052
+  parent: 0
+  url: ''
+- author: Ian Howlett
+  content: Nice post Dave. I like the Kindle but I haven't bought one, because based
+    on previous experience technology always moves on, and you're left with a whole
+    load of data you can't use any more. So I haven't even bothered getting started
+    with migrating to an eReader (which would probably be a Kindle), because with
+    my physical books I'll always have them until either I die or my house catches
+    fire (both of these might happen at the same time!), whereas I suspect that any
+    money I spend on eBooks right now will just be money in the fire in a few years
+    time.
+  date: 2010-11-25 16:30:34
+  depth: 0
+  id: 3103
+  parent: 0
+  url: http://www.publisha.com
+- author: claudio
+  content: "\"O’Reilly also allow you to upgrade from a paper copy of a book to the
+    ebook edition for $5\"\r\n\r\nDo you have a link for that? I have several O'Reilly
+    (physical) books and that seems an interesting alternative when a digital version
+    is handy..."
+  date: 2010-11-28 10:03:26
+  depth: 0
+  id: 3111
+  parent: 0
+  url: http://nxadm.wordpress.com
+- author: Pedro Figueiredo
+  content: Like Dave said, Your account -&gt; Your products -&gt; Print books. There
+    you'll find a link to <a href="https://members.oreilly.com/account/register/index"
+    rel="nofollow">register</a> your books, and upon returning to "Print books" they'll
+    be listed there with an upgrade offer button.
+  date: 2010-12-01 22:58:55
+  depth: 1
+  id: 3142
+  parent: 3111
+  url: ''
+- author: Dave Cross
+  content: "@Claudio,\r\n\r\nI can't find a public page for the O'Reilly offer, but
+    if you go to <a href=\"https://members.oreilly.com/account/benefits\" rel=\"nofollow\">this
+    page</a> and log into your O'Reilly account then you'll the eBook upgrade offer
+    listed."
+  date: 2010-11-29 11:02:36
+  depth: 0
+  id: 3125
+  parent: 0
+  url: http://dave.org.uk/
+- author: Claudio
+  content: 'Wow, thx! (Too bad "Perl Testing: A Developer''s Notebook" doesn''t have
+    the upgrade available...).'
+  date: 2010-12-02 14:59:39
+  depth: 0
+  id: 3151
+  parent: 0
+  url: http://nxadm.wordpress.com

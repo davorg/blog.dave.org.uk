@@ -1,0 +1,30 @@
+---
+comments: true
+date: 2005-01-26 10:18:34
+layout: single
+permalink: /2005/01/taming-archive-1.html
+render_with_liquid: false
+title: Taming Archive Lists
+wordpress_comments: 3
+wordpress_id: 566
+categories: ["tech"]
+---
+
+<p>One slight irritation with Movable Type is that when you've been running a blog for some time, the list of monthly archives that (by default) appears on the index page can get a bit long and take up too much space.</p>
+<p>So I've written a bit of Javascript that addresses that problem. I'll package it up nicely and release it later, but in case anyone is interested, the code is <a href="http://dave.org.uk/js/mt-years.js">here</a>.</p>
+<p>What you need to do is to put that code in the &lt;head> section of any template where you want the abbreviated list to appear. You then need to make two other changes to the template:</p>
+<ol>
+<li>You need to run the <tt>show_yr</tt> function as the pages loads. You can do this by changing the &lt;body> tag to look like this:<br />
+<code><br />
+&lt;body onload="show_yr(max_year, 'years')"><br />
+</code></li>
+<li>You then need to define a &lt;div> element where you want the list to appear. It needs to have an id which matches the second argument to the <tt>show_yr</tt> call (so in the example above, that's "years". It will look something like this:<br />
+<code><br />
+&lt;div id="years"><br />
+&lt;/div><br />
+</code></li>
+</ol>
+<p>And that's it. When you rebuild the site, you'll get an abbreviated list of the monthly archives. There's an example on this page. Clicking on a year will open out the list to display the months for that year.</p>
+<p>Any comments and suggestions are welcome - particularly on my Javascript as I know it's not great.</p>
+<p>It even seems to work in IE6 - which is a bonus as I wasn't aiming at that at all :)</p>
+

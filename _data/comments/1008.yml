@@ -1,0 +1,39 @@
+---
+- author: Ian Howlett
+  content: WebTrends are a pack of idiots anyway. I emailed them weeks ago about evaluating
+    their software with a view to purchase, and they never even bothered getting back
+    to me!
+  date: 2006-05-10 12:22:49
+  depth: 0
+  id: 1979
+  parent: 0
+  url: ''
+- author: Ian Howlett
+  content: I don't have any problems using the Orange site in FireFox. Perhaps they
+    fixed it.
+  date: 2006-05-10 12:24:15
+  depth: 0
+  id: 1980
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Ian, it's specifically the Orange <a href="http://www.business.orange.co.uk/"
+    rel="nofollow">business</a> site that is broken. The rest of it still works (albeit
+    a little slowly).
+  date: 2006-05-10 12:32:18
+  depth: 0
+  id: 1981
+  parent: 0
+  url: http://dave.org.uk
+- author: nostradamuszen.myopenid.com
+  content: Well, I've been trying to set up an account on Orange's uk consumer site
+    for over a year now. In Firefox it goes around in circles, and when in despair
+    I tried IE - well, IE just freezes. So does Opera. With Safari, the site just
+    manages to get out a message 'the registration process is under way' before it
+    freezes.This happens on two tested 4Mb connections at separate addresses.Looks
+    like they've got Group 4 doing their programming.
+  date: 2009-02-02 13:54:34
+  depth: 0
+  id: 1982
+  parent: 0
+  url: ''

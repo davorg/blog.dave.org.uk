@@ -1,0 +1,45 @@
+---
+- author: Kev Spencer
+  content: Here here.  'set expandtab' is one of the first things in my .vimrc :-)
+  date: 2005-01-14 22:39:14
+  depth: 0
+  id: 1237
+  parent: 0
+  url: http://vek.perlmonk.org
+- author: Aristotle
+  content: 'Heh, I break both of these. Although my rule for tabs is strict: only
+    for indentation, only at the start of line. Lining up things like assignments
+    vertically is always done with spaces.And when I need to indent so far that I
+    can''t reasonably keep lines under 80 cols without unnatural contortions, I break
+    that rule too. Though I''ll try to keep the indentation in check. In lines without
+    large indentation level it is almost always possible to keep them under 80 cols
+    without any gnashing of teeth.I have toyed with the idea of :set expandtab and
+    leaving tabs behind, though...'
+  date: 2005-01-15 06:42:05
+  depth: 0
+  id: 1238
+  parent: 0
+  url: http://plasmasturm.org/
+- author: Simon Brunning
+  content: Just run python\Tools\Scripts\untabify.py over everything. That'll learn
+    them.Wait - you *are* using Python, aren't you?
+  date: 2005-01-27 09:51:44
+  depth: 0
+  id: 1239
+  parent: 0
+  url: http://www.brunningonline.net/simon/blog/
+- author: Dave Cross
+  content: Using python? Of course not. But there's always <a href="http://search.cpan.org/~shancock/Perl-Tidy-20031021/bin/perltidy"
+    rel="nofollow">perltidy</a>.
+  date: 2005-01-27 09:56:58
+  depth: 0
+  id: 1240
+  parent: 0
+  url: http://dave.org.uk
+- author: Simon Brunning
+  content: Perl, tidy? *That's* an oxymoron if ever I've heard one. ;-)
+  date: 2005-01-27 10:15:17
+  depth: 0
+  id: 1241
+  parent: 0
+  url: http://www.brunningonline.net/simon/blog/

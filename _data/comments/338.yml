@@ -1,0 +1,24 @@
+---
+- author: diffrentcolours
+  content: abcde handles this quite nicely - it works out what style of Various Artist
+    quoting is being used and asks you to confirm.From my config file:OUTPUTFORMAT='music/${ARTISTFILE}/${ALBUMFILE}/${TRACKNUM}
+    - ${TRACKFILE}'VAOUTPUTFORMAT='music/Various Artists/${ALBUMFILE}/${TRACKNUM}
+    - ${ARTISTFILE} - ${TRACKFILE}'In Windows, Exact Audio Copy ( <a href="http://www.exactaudiocopy.de/"
+    rel="nofollow"><a href="http://www.exactaudiocopy.de/" rel="nofollow"><a href="http://www.exactaudiocopy.de/"
+    rel="nofollow">http://www.exactaudiocopy.de/</a></a></a> ) does similar things,
+    with a GUI
+  date: 2004-03-05 12:43:21
+  depth: 0
+  id: 514
+  parent: 0
+  url: http://www.livejournal.com/users/diffrentcolours/
+- author: 2lmc spool
+  content: |-
+    <strong>2004/03/10 22:01</strong>
+
+    <a href='http://www.macworld.co.uk/news/main_news.cfm?NewsID=8130' rel="nofollow">What do you want from iTunes?</a>
+  date: 2004-03-10 22:07:38
+  depth: 0
+  id: 515
+  parent: 0
+  url: http://2lmc.org/spool/?id=4120

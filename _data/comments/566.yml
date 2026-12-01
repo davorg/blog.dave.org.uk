@@ -1,0 +1,31 @@
+---
+- author: Aristotle
+  content: <p>innerHTML is yuck… :-)</p><p>See my comment on <a href="http://use.perl.org/~samtregar/journal/22473"
+    rel="nofollow">an entry of Sam Tregar's journal</a> for a demo of the technique
+    I'd use to do this.</p>
+  date: 2005-01-26 19:36:05
+  depth: 0
+  id: 1250
+  parent: 0
+  url: http://plasmasturm.org/
+- author: Dave Cross
+  content: In what way is innerHTML "yuck"? I'm just starting to write Javascript,
+    so any more information you could give me would be much appreciated.
+  date: 2005-01-27 08:11:05
+  depth: 0
+  id: 1251
+  parent: 0
+  url: http://dave.org.uk
+- author: Aristotle
+  content: 'Because it''s inserting literal text in the serialized form of the document.
+    Conceptually it''s on par with using regexes to grope around in XML documents.
+    It won''t work with XHTML either for this reason. Use the DOM interface instead:
+    call createElement on the document to create a node and appendChild or such to
+    establish relationships.This <a href="http://www.oreilly.com/catalog/jscript4/chapter/ch17.html"
+    rel="nofollow">chapter from O''Reilly''s JavaScript: The Definitive Guide</a>
+    should contain more than enough pointers to get you going.'
+  date: 2005-01-31 18:16:40
+  depth: 0
+  id: 1252
+  parent: 0
+  url: http://plasmasturm.org/

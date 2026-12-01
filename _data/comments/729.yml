@@ -1,0 +1,32 @@
+---
+- author: Philip Newton
+  content: '<blockquote><p><i>Additionally, if you''re one of the twenty-five people
+    who reads my blog through the Live Journal davorg_full account, then now might
+    be a good time to update your subscription so it points to davorg_blog or the
+    misnamed daveorg_burn instead.</i></p></blockquote><p>The easiest way to ensure
+    this might be to request a syn_merge: write to support@livejournal.com and ask
+    them to merge davorg_full into davorg_blog, using the URL of davorg_blog. If,
+    that is, davorg_full no longer needs to exist on its own.</p><p>Readers of davorg_full
+    will automatically be subscribed to davorg_blog instead.</p><blockquote><ul><li><i>full.xml
+    is now a permanent HTTP redirect to index.xml</i></li><li><i>index.xml is now
+    a permanent HTTP redirect to atom.xml</i></li></ul></blockquote><p>Why not redirect
+    full.xml directly to atom.xml and save one redirect?</p>'
+  date: 2005-07-20 20:36:22
+  depth: 0
+  id: 1451
+  parent: 0
+  url: http://pne.livejournal.com/
+- author: Dave Cross
+  content: <blockquote><i>write to support@livejournal.com and ask them to merge davorg_full
+    into davorg_blog, using the URL of davorg_blog</i></blockquote>I think that is
+    what has happened. Or, at least, that's what Live Journal support tell me has
+    happened.Why do people still use Live Journal? Why can't they read their RSS feeds
+    through something like <a href="http://bloglines.com/" rel="nofollow">Bloglines</a>?<blockquote><i>Why
+    not redirect full.xml directly to atom.xml and save one redirect?</i></blockquote>Yeah,
+    I thought of that. But as it's issuing HTTP permanent redirect responses, every
+    client should only get it once, so it shouldn't be much of a problem.
+  date: 2005-07-21 09:03:49
+  depth: 0
+  id: 1452
+  parent: 0
+  url: http://dave.org.uk

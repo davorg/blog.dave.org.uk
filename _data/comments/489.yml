@@ -1,0 +1,32 @@
+---
+- author: Philip Newton
+  content: 'I wish my situation were as easily fixable; when I had a look at why my
+    server logs suddenly started being quite a bit bigger than in previous months,
+    I found that there''s a picture of mine that lots of people are using as their
+    avatar on various online boards. (It doesn''t help that it''s the #2 hit on a
+    Google Images search for ''avatar''.)Even after some fiddling with RewriteEngine
+    and redirecting requests not containing LiveJournal or Google to another image,
+    I still get requests for it. Apparently, people don''t care that their avatar
+    says "I''m a bandwidth thief". And writing to every single BBS that uses the picture
+    would be quite a bit of work.As such, I sympathise.'
+  date: 2004-10-29 12:57:52
+  depth: 0
+  id: 966
+  parent: 0
+  url: http://pne.livejournal.com/
+- author: David Cantrell
+  content: So up the stakes to make it say something like "I fuck small children and
+    sell the pictures", or replace it with an animated gif of some hot girl-on-dog
+    action.  Which you can no doubt find in your daily spam feed.
+  date: 2004-10-29 13:44:21
+  depth: 0
+  id: 967
+  parent: 0
+  url: http://www.cantrell.org.uk/david/
+- author: Philip Newton
+  content: Hm, food for thought.
+  date: 2004-10-29 16:52:09
+  depth: 0
+  id: 968
+  parent: 0
+  url: http://pne.livejournal.com/

@@ -1,0 +1,30 @@
+---
+- author: zu
+  content: Thanks for this tips. It's quiet complicated and I'm still looking forward
+    for a integrated solution. Until then I will continue to use evolution. With the
+    new exchange-MAPI plugin it's better than with the OWA (Outlook Web Access) based
+    exchange-plugin.Nevertheless to go the way via Google I recommand gSyncit (//www.daveswebsite.com/software/gsync/).
+    This Outlook add-in syncs more than one Google calendar with Outlook and can use
+    different Outlook categories for different Google calendars. Also syncing contacts
+    between Google and Outlook works well.
+  date: 2009-12-10 09:53:29
+  depth: 0
+  id: 2549
+  parent: 0
+  url: ''
+- author: Markus
+  content: "I think Evolution is probably the worst default client. Very buggy, and
+    it's extremely slow. Mozilla is putting a lot of work into Thunderbird and is
+    very stable now.\r\nSee the link to configure thunder with exchange\r\n\r\nhttp://www.markuss.co.cc/2011/01/complete-how-to-setup-thunderbird-31x.html"
+  date: 2011-01-12 07:21:42
+  depth: 0
+  id: 5743
+  parent: 0
+  url: http://markuss.co.cc
+- author: fourforces
+  content: "Nice guide. Also check out:\r\nhttp://fourforces.blogspot.com/2010/11/setup-mozilla-thunderbird-to-work-with.html\r\nand\r\nhttp://fourforces.blogspot.com/2010/11/connect-to-exchange-server-without.html"
+  date: 2011-07-21 11:49:58
+  depth: 0
+  id: 6657
+  parent: 0
+  url: http://fourforces.blogspot.com/

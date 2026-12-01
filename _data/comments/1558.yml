@@ -1,0 +1,63 @@
+---
+- author: http://openid.aol.com/mintywalker
+  content: "I agree :)\r\n\r\nI try my best to remember ...\r\n\r\nFirst, keep asking
+    what they're trying to do.\r\n\r\nPeople tell you they \"need a website\", but
+    they're often trying to communicate and there are many ways to do that these days.\r\n\r\nSecond,
+    keep trying to find a simpler solution until it's embarrassing how simple it is.\r\n\r\nFor
+    example, I kept seeing problems and thinking people needed a wiki, yet non geeks
+    seem to struggle with them a lot.\r\n\r\nHowever a \"word\" doc on docs.google
+    has most of the core elements of a wiki (revision control, shared, links) and
+    many that a lot of wiki's don't have (no setup, no hosting, rich formating, decent
+    access controls out of the box and a UI many people are familiar with).\r\n\r\nIt's
+    not perfect, but it's so much simpler than a wiki and it works more often because
+    of it."
+  date: 2009-09-29 23:36:16
+  depth: 0
+  id: 2586
+  parent: 0
+  url: ''
+- author: tadpoleX
+  content: I have made this type of hosted site for clients when it seemed the best
+    option. One huge advantage is that the client can maintain the site themselves
+    and don't need to keep coming back to the site builder with updates. It's cheaper
+    for them and less hassle. I suppose some web designers don't like that, though,
+    as it's an end to the income from that site!
+  date: 2009-09-30 16:00:01
+  depth: 0
+  id: 2587
+  parent: 0
+  url: ''
+- author: yaph
+  content: "You mention wordpress and drupal. I know some folks are big on joomla
+    too. Signing up to your site here I see you're using Movable Type. Care to comment
+    on pros and cons (or have any links to where to find good discussion and advice
+    on such things)?\r\n\r\nI must admit I tend to write websites in HTML with a bit
+    of bash or perl to automate stuff where needed, but I know that's far from ideal.
+    Trouble is from the little I've played around with drupal and joomla I don't see
+    whether they're even capable of doing the things I want, typically pages with
+    a mix of flowplayer videos and still pictures (or ideally slideshows) e.g. <a
+    href=\"http://manband.org.uk/\" rel=\"nofollow\">http://manband.org.uk/</a>"
+  date: 2010-01-04 13:00:27
+  depth: 0
+  id: 2588
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: "Yeah, Joomla is another one that I hear people talking about - but not
+    to anywhere near the same extent as Drupal or Wordpress.\r\n\r\nYes, this site
+    (and many of my sites) use Movable Type. It was about the only reasonable choice
+    for blogs when I started blogging in 2002. Also it's written in Perl so I stand
+    at least some chance of being able to track down problems or develop plugins to
+    add functionality. Of course, in almost eight years of using it I've never done
+    that.\r\n\r\nI stick with MT because I know it. It's  far more powerful and flexible
+    than most people realise. There are a number of plugins available which add lots
+    of interesting stuff. To be honest, I'm not sure that I'd recommend it for new
+    users. Drupal and Wordpress are just as powerful and more more likely to be installed
+    (or easily installable) on an average web hosting plan.\r\n\r\nI suspect that
+    Drupal, Wordpress and MT would all be capable of building the sites you're talking
+    about. Probably not out of the box though, you'd need to look at plugins and extensions."
+  date: 2010-01-04 18:56:59
+  depth: 0
+  id: 2589
+  parent: 0
+  url: ''

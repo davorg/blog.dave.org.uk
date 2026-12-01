@@ -1,0 +1,46 @@
+---
+- author: Mr.Rehab
+  content: MT 3.3 requires minimum Perl version 5.6.1.
+  date: 2006-08-24 20:11:38
+  depth: 0
+  id: 2086
+  parent: 0
+  url: http://www.cirquelodge.com
+- author: Kevin Spencer
+  content: Would <a href="http://www.learningmovabletype.com/archives/001554commentscgi_and_server_loads.php"
+    rel="nofollow">this</a> be the article in question by chance?
+  date: 2006-08-24 20:28:36
+  depth: 0
+  id: 2087
+  parent: 0
+  url: ''
+- author: Ian Howlett
+  content: Why don't you just host your blog somewhere else and let them deal with
+    all the hassle?
+  date: 2006-08-25 11:31:29
+  depth: 0
+  id: 2088
+  parent: 0
+  url: http://www.facultyoftrading.com
+- author: Dave Cross
+  content: "Mr.Rehab,\r\n\r\nThe Perl version is not a problem. I'm running 5.8.6
+    on this server.\r\n\r\nKevin,\r\n\r\nSpot on. That's the article I meant.\r\n\r\nIan,\r\n\r\nI've
+    <a href=\"http://blog.dave.org.uk/archives/001023.html\" rel=\"nofollow\">considered
+    that before</a> and I'm currently experimenting with <a href=\"http://davorg.vox.com/\"
+    rel=\"nofollow\">Vox</a>. But I do like having my own site. It gives me far more
+    control - not to mention the income from the Google Ads :)"
+  date: 2006-08-25 12:48:02
+  depth: 0
+  id: 2089
+  parent: 0
+  url: http://dave.org.uk
+- author: Elise
+  content: Actually,  the problem was pre-MT3.2.  I think it was fixed in MT3.2, if
+    you used default MT3.2 templates and javascript.  I had never the templates and
+    therefore was calling the comments.cgi every time a Typekey icon was displayed.  Or
+    something like that.
+  date: 2006-08-30 05:44:34
+  depth: 0
+  id: 2090
+  parent: 0
+  url: http://www.learningmovabletype.com

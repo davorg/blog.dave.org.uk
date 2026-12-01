@@ -1,0 +1,23 @@
+---
+comments: true
+date: 2008-03-25 20:48:04
+layout: single
+permalink: /2008/03/fireeagle.html
+render_with_liquid: false
+title: FireEagle
+wordpress_comments: 1
+wordpress_id: 1419
+categories: ["tech"]
+tags: ["cpan","fireeagle","lazyweb","location","perl","yahoo"]
+---
+
+<p>I've been dabbling with Yahoo!'s new location service <a href="http://fireeagle.yahoo.net/">FireEagle</a>. Well, when I say "dabbling" I really mean "looking at it and thinking that I should really get round to trying to write something that uses it". All I've actually been doing is updating it (when I remember) to tell it that I'm at home or at work.</p>
+<p>The key point there is "when I remember". A location service is no use at all if it isn't accurate. And, currently, my FireEagle location has about a 50% chance of being accurate as after the first few days of excitement I soon get bored of keeping it up date. I expect there will be applications that keep it updated in real time using information about which cell your mobile phone is connected to - but those are still in the future.</p>
+<p>So I even knew exactly what my first application was going to be. I was going to write a command line application for setting your location which I could set up as a regular job to run twice a day and tell FireEagle when I was going to work and when I was coming home. Of course, that still wouldn't be accurate all of the time, but it would be better than the current situation.</p>
+<p>I was going to write it over last weekend. But I got too caught up in other things. And this morning I found that I no longer needed to write it. That <a href="http://deflatermouse.livejournal.com/">nice Mr. Wistow</a> had released a <a href="http://search.cpan.org/dist/Net-FireEagle/">Net::FireEagle</a> module to CPAN and it included a simple command line program for querying and setting your location.</p>
+<p>So now I have what I wanted. FireEagle currently knows that I'm at home. And at 8am tomorrow morning (assuming everything works) it will automatically be updated to know that I'm at work. And at 5:30pm it should get updated again to know that I'm at home. If I wanted to be really clever I could time a few journeys in each direction and make it update at approximately the time I pass each tube station on the way. Perhaps that might be seen as overkill.</p>
+<p>So the lazyweb triumphs again. By not doing something when I planned to do it, I've managed to not have to do it at all. It's a procrasinator's dream.</p>
+<p>Of course, now I need to thing of something else to write using FireEagle.</p>
+<p>Oh, and by the way, I have a few FireEagle invitations left over. If you're interested in playing with FireEagle, then email me.</p>
+<p><b>Update:</b> Ooh. It worked this morning.</p>
+

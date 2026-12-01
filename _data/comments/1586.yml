@@ -1,0 +1,18 @@
+---
+- author: therealdrhyde
+  content: Of course, 01/01/(21)01, and all other variations of 10 and 11 instead
+    of 01 are within 100 years, up to 11/01/(21)10, so there's a load more for you.
+  date: 2010-01-13 10:35:32
+  depth: 0
+  id: 2614
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: And we're forgetting that 00 is a valid value in our abbreviated representation
+    of years. So there were nine binary dates in 2000 (01/01/(20)00, etc) and there
+    will be nine in 2100 (01/01/(21)00, etc).
+  date: 2010-01-13 21:46:38
+  depth: 0
+  id: 2615
+  parent: 0
+  url: ''

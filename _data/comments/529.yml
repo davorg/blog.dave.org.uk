@@ -1,0 +1,13 @@
+---
+- author: chris
+  content: My comment spam has dropped to practically nil (~1 per month from about
+    5-6 per day) since I removed the action=""s from my forms and hacked my apache
+    config a bit. This appears to confuse spambots for some reason. ;-)Sadly, once
+    you know the trick it's trivial to route around (like changing the script name
+    from mt-comments.cgi) but it works for now and is sufficiently geeky that it isn't
+    likely to gain mass adoption (and thus attention) any time soon.
+  date: 2004-12-15 12:17:31
+  depth: 0
+  id: 1218
+  parent: 0
+  url: ''

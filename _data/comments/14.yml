@@ -1,0 +1,18 @@
+---
+- author: deeden.co.uk
+  content: The content types for the two are different. The Times is reporting 'text/html'
+    while the Guardian is giving 'text/xml'. I'd guess (and I haven't checked this)
+    that that's the reason.
+  date: 2008-01-07 14:15:08
+  depth: 0
+  id: 11
+  parent: 0
+  url: http://deeden.co.uk/
+- author: Dave Cross
+  content: Hmm... I could have sworn that they were both text/xml when I checked them
+    yesterday.But, yes, you're right. That's almost certainly the problem.
+  date: 2008-01-07 14:27:51
+  depth: 0
+  id: 12
+  parent: 0
+  url: http://dave.org.uk

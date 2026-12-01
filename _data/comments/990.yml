@@ -1,0 +1,51 @@
+---
+- author: Ian Howlett
+  content: Well my Nokia 6680 is very disappointing, so I hope you do better! The
+    email client was written by a total cretin, and the whole user interface is slow
+    and very crappy.
+  date: 2006-04-25 14:56:50
+  depth: 0
+  id: 1956
+  parent: 0
+  url: ''
+- author: Paul Mison
+  content: <p>You mean it's actually finally launched, after being previewed in <a
+    href="http://www.theregister.co.uk/2005/06/15/nokia_n91_preview/" rel="nofollow">The
+    Register</a> nearly a year ago? Coo.</p><p>I don't think a microdrive-toting mobile
+    is right for me, but I'll be interested in what you make of it. Can we expect
+    some thoughts on it to be posted here?</p>
+  date: 2006-04-26 12:35:40
+  depth: 0
+  id: 1957
+  parent: 0
+  url: http://husk.org/blog/
+- author: Dave Cross
+  content: <blockquote>Can we expect some thoughts on it to be posted here?</blockquote>Oh
+    I expect so. I've just heard that the phone is at home waiting for me - along
+    with my new laptop. So expect some thoughts before too long.Of course, I'll generally
+    be moaning that the music player doesn't support Ogg and that the synchronisation
+    stuff doesn't work with Linux :)
+  date: 2006-04-26 13:27:27
+  depth: 0
+  id: 1958
+  parent: 0
+  url: http://dave.org.uk
+- author: iamdecal
+  content: you read my mind - does it support ogg and will it sync to linux (i'm guessing
+    maybe and no in that order)
+  date: 2006-06-01 16:02:56
+  depth: 0
+  id: 1959
+  parent: 0
+  url: http://www.iamdecal.co.uk
+- author: Dave Cross
+  content: <blockquote>does it support ogg</blockquote>There's a version of <a href="http://symbianoggplay.sourceforge.net/S60V3.html"
+    rel="nofollow">OggPlay</a> in development. Not ready yet tho'.<blockquote>will
+    it sync to linux</blockquote>I haven't got it working yet, but I haven't had much
+    of a chance to experiment. It does support SyncML as does <a href="http://www.opensync.org/"
+    rel="nofollow">OpenSync</a> - so I think it'll be possible.
+  date: 2006-06-01 16:11:26
+  depth: 0
+  id: 1960
+  parent: 0
+  url: http://dave.org.uk

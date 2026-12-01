@@ -1,0 +1,34 @@
+---
+- author: Robert
+  content: You ordered running shoes? Did you go into a shop, get expert advice and
+    try some on a treadmill, and then order the ones you need as they weren't in stock?
+    Can't imagine any other scenario - you couldn't have randomly picked some off
+    the internet?
+  date: 2012-07-08 20:37:50
+  depth: 0
+  id: 8795
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: "Do people still go into shops?\r\n\r\nYes, I can see how someone who is
+    taking running seriously would want to do something like that. If it turns out
+    that I'm going to be doing a lot of it then I'm sure that in a few months time
+    I'm going to want to buy my second pair of running shoes that way.\r\n\r\nBut
+    this is just me trying out jogging to see how it goes. It's a bit of a spur of
+    a moment thing and if I had planned to do this the right way I would almost certainly
+    never have got round to it.\r\n\r\nSo, yes, I ordered them off the internet. As,
+    I'm sure many people do."
+  date: 2012-07-09 06:24:02
+  depth: 1
+  id: 8798
+  parent: 8795
+  url: http://dave.org.uk/
+- author: Robert
+  content: "You'll probably be OK, but as you've recently been injured, it could have
+    been useful to go to a Sweatshop[1] and ask for advice; it's free, and could save
+    you some pain. Good luck with it.\r\n\r\n[1]other running shoe emporiums are available"
+  date: 2012-07-09 20:47:29
+  depth: 0
+  id: 8800
+  parent: 0
+  url: ''

@@ -1,0 +1,8 @@
+---
+- author: Dominic Mitchell
+  content: Surely only the incorrect ones need changing?grep { $_ ne time() } @clocks-Dom
+  date: 2004-11-02 09:27:55
+  depth: 0
+  id: 970
+  parent: 0
+  url: http://happygiraffe.net

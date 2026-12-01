@@ -1,0 +1,22 @@
+---
+- author: Frank Wales
+  content: "Have you tried reading 'The Week'? It summarizes the last week's news,
+    including international, throws in a bunch of context, features, opinion pieces,
+    reviews and interviews, letters pages spats, cartoons, a couple of puzzles and
+    at least one in-depth article.\r\n\r\nAlso, Desert Island Discs and 'The Archers',
+    if you like that kind of thing."
+  date: 2011-07-25 19:53:20
+  depth: 0
+  id: 6676
+  parent: 0
+  url: http://blog.frankwales.com
+- author: Dave Cross
+  content: "You know, as I was writing that I was thinking \"hmmm... this sounds vaguely
+    familiar\". I'll take a look at The Week.\r\n\r\n<strong>Update:</strong> Oh,
+    what I actually want is <a href=\"http://www.guardian.co.uk/weekly\" rel=\"nofollow\">Guardian
+    Weekly</a>."
+  date: 2011-07-26 06:33:51
+  depth: 1
+  id: 6682
+  parent: 6676
+  url: http://dave.org.uk/

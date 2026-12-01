@@ -1,0 +1,16 @@
+---
+- author: Mark Fowler
+  content: Oi, stop it with the relative links.  They don't work at all well with
+    your RSS feed.
+  date: 2003-11-06 10:40:21
+  depth: 0
+  id: 348
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Oh bum. You're right of course. It will be fixed forthwith.
+  date: 2003-11-06 11:04:00
+  depth: 0
+  id: 349
+  parent: 0
+  url: http://dave.org.uk

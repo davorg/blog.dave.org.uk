@@ -1,0 +1,40 @@
+---
+- author: Mark Fowler
+  content: "So far, I have this in my where_to_guv (a pperl script that tells procmail
+    where to shove my mail)\r\n\r\n# check for bounces that arn't for me\r\nif ($subject
+    =~ /failure notice/i ||\r\n    $subject =~ /Warning: could not send/i ||\r\n    $subject
+    =~ /Returned mail/i ||\r\n    $subject =~ /Mail delivery failed/i ||\r\n    $subject
+    =~ /Undelivered Mail Returned to Sender/i ||\r\n    $subject =~ /Mail System Error/i
+    ||\r\n    $subject =~ /Undeliverable Mail/i ||\r\n    $subject =~ /Delivery Status
+    Notification/i ||\r\n    $subject =~ /Delivery reports about your e?mail/i ||\r\n
+    \   $subject =~ /Delivery failure/i ||\r\n    $subject =~ /Undeliverable/i ||\r\n
+    \   $subject =~ /Unable to deliver your message/i ||\r\n    $subject =~ /Devliery
+    Reports/i ||\r\n    $from    =~ /Mail Delivery/i ||\r\n    $from    =~ /Postmaster/i
+    ||\r\n    $from    =~ /The Post Office/i ||\r\n    $from    =~ /mailsweeper/i
+    ||\r\n    $from    =~ /mailer-daemon/i ||\r\n    $from    =~ /mailserver/i ||\r\n
+    \   $from    =~ /mailscanner/i ||\r\n    $from    =~ /Mail Administrator/i ||\r\n
+    \   $subject =~ /message undelivered/i ||\r\n    $subject =~ /undelivered mail/i
+    ||\r\n    $from    =~ /spam/i ||\r\n    $subject =~ /return receipt/i ||\r\n    $subject
+    =~ /ambiguous address/i ||\r\n    $subject =~ /Mail delivery problems/i ||\r\n
+    \   $subject =~ /mail delivery status/i ||\r\n    $subject =~ /unable to process
+    your message/i ||\r\n    $subject =~ /Delivery Notification/i ||\r\n    $subject
+    =~ /Your e?mail did not reach the intended/i ||\r\n    $subject =~ /Your Message
+    Could Not Be Delivered/i ||\r\n    $subject =~ /Delivery Notification/i ||\r\n
+    \   $subject =~ /Warning:.*?User unknown/i) {\r\n  # work out if there's mark@twoshortplanks.com
+    in the body\r\n  unless (grep { /mark\\@(2|two)shortplanks\\.com/ } @{ $message->body}
+    ){\r\n    print $mail_location . \"/odd_bounce\";\r\n    exit 0;\r\n  }\r\n}\r\n\r\nThis
+    catches 95% of my fake bounces without dropping real bounces.  Doesn't get them
+    all, but then again you never can.\r\n\r\nHth.Mark."
+  date: 2003-08-20 16:16:30
+  depth: 0
+  id: 271
+  parent: 0
+  url: http://2shortplanks.com
+- author: Mark Fowler
+  content: "Just to note, in the the last two weeks I have received 3200 bounce emails
+    which wern't for me.\r\n\r\nNice.Mark."
+  date: 2003-08-20 16:20:28
+  depth: 0
+  id: 272
+  parent: 0
+  url: http://2shortplanks.com

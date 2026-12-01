@@ -1,0 +1,263 @@
+---
+date: 2025-11-16 09:19:10
+header:
+  image: /wp-content/uploads/2025/11/ChatGPT-Image-Nov-16-2025-09_17_52-AM.png
+  teaser: /wp-content/uploads/2025/11/ChatGPT-Image-Nov-16-2025-09_17_52-AM.png
+layout: single
+permalink: /2025/11/ms-fnd-in-a-modl-or-the-day-the-corpus-collapsed.html
+render_with_liquid: false
+title: MS Fnd in a Modl (or, The Day the Corpus Collapsed)
+wordpress_id: 3977
+categories: ["writing"]
+tags: ["fiction","indexing","llm","metadata","MS Fnd in a Lbry"]
+---
+
+<p>(With apologies to <a href="https://galacticjourney.org/stories/6112fsfmsfnd.pdf">Hal Draper</a>)</p>
+<p data-start="97" data-end="184">By the time the Office of Epistemic Hygiene was created, nobody actually read anything.</p>
+<p data-start="186" data-end="307">This was not, the Ministry constantly insisted, because people had become lazy. It was because they had become efficient.</p>
+<p data-start="309" data-end="427">Why spend six months wading through archaic prose about, say, photosynthesis, when you could simply ask the Interface:</p>
+<blockquote data-start="429" data-end="476">
+<p data-start="431" data-end="476"><em data-start="431" data-end="474">Explain photosynthesis in simple terms.</em></p>
+</blockquote>
+<p data-start="478" data-end="660">and receive, in exactly 0.38 seconds, a neat, bullet-pointed summary with charming analogies, three suggested follow-up questions and a cheery “Would you like a quiz?” at the bottom.</p>
+<p data-start="662" data-end="867">Behind the Interface, in the sealed racks of the Ministry, lived the Corpus: all digitised human writing, speech, code, logs, measurements, and the outputs of the Models that had been trained on that mess.</p>
+<p data-start="869" data-end="906">Once, there had been distinct things:</p>
+<ul data-start="908" data-end="1279">
+<li data-start="908" data-end="1044">
+<p data-start="910" data-end="1044"><strong data-start="910" data-end="922">ColdText</strong>: the raw, “original” human data – books, articles, lab notebooks, forum threads, legal records, fanfic, and all the rest.</p>
+</li>
+<li data-start="1045" data-end="1121">
+<p data-start="1047" data-end="1121"><strong data-start="1047" data-end="1058">Model-0</strong>: the first great language model, trained directly on ColdText.</p>
+</li>
+<li data-start="1122" data-end="1279">
+<p data-start="1124" data-end="1279"><strong data-start="1124" data-end="1154">Model-1, Model-2, Model-3…</strong>: successive generations, trained on mixtures of ColdText and the outputs of previous models, carefully filtered and cleaned.</p>
+</li>
+</ul>
+<p data-start="1281" data-end="1371">But this had been a century ago. Things had, inevitably, become more efficient since then.</p>
+<hr data-start="1373" data-end="1376" />
+<p data-start="1378" data-end="1452">Rhea Tranter was a Senior Assistant Deputy Epistemic Hygienist, Grade III.</p>
+<p data-start="1454" data-end="1496">Her job, according to her contract, was:</p>
+<blockquote data-start="1498" data-end="1654">
+<p data-start="1500" data-end="1654"><em data-start="1500" data-end="1654">To monitor and maintain the integrity of knowledge representations in the National Corpus, with particular reference to factual consistency over time.</em></p>
+</blockquote>
+<p data-start="1656" data-end="1751">In practice, it meant she sat in a beige cube beneath a beige strip light, looking at graphs.</p>
+<p data-start="1753" data-end="1806">The graph that ruined her week appeared on a Tuesday.</p>
+<p data-start="1808" data-end="2010">It was supposed to be a routine consistency check. Rhea had chosen a handful of facts so boring and uncontroversial that even the Ministry’s more excitable models ought to agree about them. Things like:</p>
+<ul data-start="2012" data-end="2151">
+<li data-start="2012" data-end="2068">
+<p data-start="2014" data-end="2068">The approximate boiling point of water at sea level.</p>
+</li>
+<li data-start="2069" data-end="2113">
+<p data-start="2071" data-end="2113">Whether Paris was the capital of France.</p>
+</li>
+<li data-start="2114" data-end="2151">
+<p data-start="2116" data-end="2151">The year of the first Moon landing.</p>
+</li>
+</ul>
+<p data-start="2153" data-end="2181">She stared at the last line.</p>
+<blockquote data-start="2183" data-end="2353">
+<p data-start="2185" data-end="2353"><strong data-start="2185" data-end="2239">In which year did humans first land on the Moon?</strong><br data-start="2239" data-end="2242" />— 1969 (confidence 0.99)<br data-start="2268" data-end="2271" />— 1968 (confidence 0.72)<br data-start="2297" data-end="2300" />— 1970 (confidence 0.41, hallucination risk: low)</p>
+</blockquote>
+<p data-start="2355" data-end="2467">Three queries, three different models, three different answers. All current, all on the “high-reliability” tier.</p>
+<p data-start="2469" data-end="2630">Rhea frowned and re-ran the test, this time asking the Interface itself. The Interface was supposed to orchestrate between models and resolve such disagreements.</p>
+<p data-start="2634" data-end="2800">“Humans first landed on the Moon in <strong data-start="2670" data-end="2678">1969</strong>,” it replied briskly.<br data-start="2701" data-end="2704" />“Some low-quality sources suggest other dates, but these are generally considered unreliable.”</p>
+<p data-start="2802" data-end="3014">Rhea pulled up the underlying trace and saw that, yes, the Interface had consulted Models 23, 24 and 19, then down-weighted Model 24’s 1968 and overruled Model 19’s 1970 based on “consensus and authority scores”.</p>
+<p data-start="3016" data-end="3139">That should have been reassuring. Instead it felt like being told a family secret had been settled by a popularity contest.</p>
+<p data-start="3141" data-end="3197">She clicked further down, trying to reach the citations.</p>
+<p data-start="3199" data-end="3378">There were citations, of course. There always were. Links to snippets of text in the Corpus, each labelled with an opaque hash and a provenance score. She sampled a few at random.</p>
+<blockquote data-start="3380" data-end="3426">
+<p data-start="3382" data-end="3426">On July 20, 1969, the Apollo 11 mission…</p>
+</blockquote>
+<p data-start="3428" data-end="3437">All fine.</p>
+<blockquote data-start="3439" data-end="3556">
+<p data-start="3441" data-end="3556">As everyone knows, although some older sources mistakenly list 1968, the widely accepted date is July 20, 1969…</p>
+</blockquote>
+<p data-start="3558" data-end="3580">She raised an eyebrow.</p>
+<blockquote data-start="3582" data-end="3667">
+<p data-start="3584" data-end="3667">A persistent myth claims that the Moon landing took place in 1970, but in fact…</p>
+</blockquote>
+<p data-start="3669" data-end="3829">Rhea scrolled. The snippets referenced other snippets, which in turn referenced compiled educational modules that cited “trusted model outputs” as their source.</p>
+<p data-start="3831" data-end="3870">She tried to click through to ColdText.</p>
+<p data-start="3872" data-end="3918">The button was greyed out. A tooltip appeared:</p>
+<blockquote data-start="3920" data-end="4011">
+<p data-start="3922" data-end="4011"><strong data-start="3922" data-end="3953">COLDTEXT SOURCE DEPRECATED.</strong><br data-start="3953" data-end="3956" /><em data-start="3958" data-end="4011">Summary node is designated canonical for this fact.</em></p>
+</blockquote>
+<p data-start="4013" data-end="4047">“Ah,” she said quietly. “Bother.”</p>
+<hr data-start="4049" data-end="4052" />
+<p data-start="4054" data-end="4238">In the old days – by which the Ministry meant anything more than thirty years ago – the pipeline had been simple enough that senior civil servants could still understand it at parties.</p>
+<p data-start="4240" data-end="4477">ColdText went in. Models were trained. Model outputs were written back to the Corpus, but marked with a neat little flag indicating <em data-start="4372" data-end="4383">synthetic</em>. When you queried a fact, the system would always prefer human-authored text where available.</p>
+<p data-start="4479" data-end="4538">Then someone realised how much storage ColdText was taking.</p>
+<p data-start="4540" data-end="4791">It was, people said in meetings, ridiculous. After all, the information content of ColdText was now embedded in the Models’ weights. Keeping all those messy original files was like keeping a warehouse full of paper forms after you’d digitised the lot.</p>
+<p data-start="4793" data-end="4853">The Ministry formed the Committee on Corpus Rationalisation.</p>
+<p data-start="4855" data-end="4887">The Committee produced a report.</p>
+<p data-start="4889" data-end="4931">The report made three key recommendations:</p>
+<ol data-start="4933" data-end="5263">
+<li data-start="4933" data-end="5033">
+<p data-start="4936" data-end="5033"><strong data-start="4936" data-end="4962">Summarise and compress</strong> ColdText into higher-level “knowledge nodes” for each fact or concept.</p>
+</li>
+<li data-start="5034" data-end="5142">
+<p data-start="5037" data-end="5142"><strong data-start="5037" data-end="5056">Garbage-collect</strong> rarely accessed original files once their content had been “successfully abstracted”.</p>
+</li>
+<li data-start="5143" data-end="5263">
+<p data-start="5146" data-end="5263"><strong data-start="5146" data-end="5174">Use model-generated text</strong> as training data, provided it was vetted by other models and matched the existing nodes.</p>
+</li>
+</ol>
+<p data-start="5265" data-end="5360">This saved eighty-three per cent of storage and increased query throughput by a factor of nine.</p>
+<p data-start="5362" data-end="5466">It also, though no one wrote this down at the time, abolished the distinction between index and content.</p>
+<hr data-start="5468" data-end="5471" />
+<p data-start="5473" data-end="5501">Rhea requested an exception.</p>
+<p data-start="5503" data-end="5708">More precisely, she filled in Form E-HX-17b (“Application for Temporary Access to Deprecated ColdText Records for Hygienic Purposes”) in triplicate and submitted it to her Line Manager’s Manager’s Manager.</p>
+<p data-start="5710" data-end="5841">Two weeks later – efficiency had its limits – she found herself in a glass meeting pod with Director Nyberg of Corpus Optimisation.</p>
+<p data-start="5843" data-end="5883">“You want access to what?” Nyberg asked.</p>
+<p data-start="5885" data-end="6023">“The original ColdText,” Rhea said. “I’m seeing drift on basic facts across models. I need to ground them in the underlying human corpus.”</p>
+<p data-start="6025" data-end="6107">Nyberg smiled in the patient way of a man who had rehearsed his speech many times.</p>
+<p data-start="6109" data-end="6231">“Ah, yes. The mythical ‘underlying corpus’”, he said, making air quotes with two fingers. “Delightful phrase. Very retro.”</p>
+<p data-start="6233" data-end="6300">“It’s not mythical,” said Rhea. “All those books, articles, posts...”</p>
+<p data-start="6302" data-end="6498">“Which have been fully abstracted,” Nyberg interrupted, "Their information is present in the Models. Keeping the raw forms would be wasteful duplication. That’s all in the Rationalisation Report.”</p>
+<p data-start="6500" data-end="6692">“I’ve read the Report,” said Rhea, a little stiffly. “But the models are disagreeing with each other. That’s a sign of distributional drift. I need to check against the original distribution.”</p>
+<p data-start="6694" data-end="6719">Nyberg tapped his tablet.</p>
+<p data-start="6721" data-end="6910">“The corpus-level epistemic divergence index is within acceptable parameters,” he said, quoting another acronym. “Besides, the Models cross-validate. We have redundancy. We have ensembles.”</p>
+<p data-start="6912" data-end="6931">Rhea took a breath.</p>
+<p data-start="6933" data-end="7002">“Director, one of the models is saying the Moon landing was in 1970.”</p>
+<p data-start="7004" data-end="7020">Nyberg shrugged.</p>
+<p data-start="7022" data-end="7078">“If the ensemble corrects it to 1969, where’s the harm?”</p>
+<p data-start="7080" data-end="7223">“The harm,” said Rhea, “is that I can’t tell whether 1969 is being anchored by reality or by the popularity of 1969 among other model outputs.”</p>
+<p data-start="7225" data-end="7275">Nyberg frowned as if she’d started speaking Welsh.</p>
+<p data-start="7277" data-end="7315">“We have confidence metrics, Tranter.”</p>
+<p data-start="7317" data-end="7554">“Based on… what?” she pressed. “On agreement with other models. On internal heuristics. On the recency of summaries. None of that tells me if we’ve still got a tether to the thing we originally modelled, instead of just modelling ourselves.”</p>
+<p data-start="7556" data-end="7604">Nyberg stared at her. The strip-lighting hummed.</p>
+<p data-start="7606" data-end="7674">“At any rate,” he said eventually, “there is no ColdText to access.”</p>
+<p data-start="7676" data-end="7684">Silence.</p>
+<p data-start="7686" data-end="7717">“I beg your pardon?” said Rhea.</p>
+<p data-start="7719" data-end="7979">Nyberg swiped, brought up the internal diagram they all knew: a vast sphere representing the Corpus, a smaller glowing sphere representing the Active Parameter Space of the Models, and – somewhere down at the bottom – a little box labelled COLDTEXT (ARCHIVED).</p>
+<p data-start="7981" data-end="8012">He zoomed in. The box was grey.</p>
+<p data-start="8014" data-end="8351">“Storage Migration Project 47,” he said. “Completed thirty-two years ago. All remaining ColdText was moved to deep archival tape in the Old Vault. Three years ago, the Old Vault was decommissioned. The tapes were shredded and the substrate recycled. See?” He enlarged the footnote. “‘Information preserved at higher abstraction layers.’”</p>
+<p data-start="8353" data-end="8375">Rhea’s mouth went dry.</p>
+<p data-start="8377" data-end="8415">“You shredded the original?” she said.</p>
+<p data-start="8417" data-end="8441">Nyberg spread his hands.</p>
+<p data-start="8443" data-end="8635">“We kept hashes, of course,” he said, as if that were a kindness. “And summary nodes. And the Models. The information content is still here. In fact, it’s more robustly represented than ever.”</p>
+<p data-start="8637" data-end="8737">“Unless,” said Rhea, very quietly, “the Models have been training increasingly on their own output.”</p>
+<p data-start="8739" data-end="8757">Nyberg brightened.</p>
+<p data-start="8759" data-end="8990">“Yes!” he said. “That was one of our greatest efficiencies. Synthetic-augmented training increases coverage and smooths out noise in the human data. We call it <strong data-start="8919" data-end="8949">Self-Refining Distillation</strong>. Marvellous stuff. There was a seminar.”</p>
+<p data-start="8992" data-end="9036">Rhea thought of the graph. 1969, 1968, 1970.</p>
+<p data-start="9038" data-end="9158">“Director,” she said, “you’ve built an index of an index of an index, and then thrown away the thing you were indexing.”</p>
+<p data-start="9160" data-end="9175">Nyberg frowned.</p>
+<p data-start="9177" data-end="9203">“I don’t see the problem.”</p>
+<hr data-start="9205" data-end="9208" />
+<p data-start="9210" data-end="9225">She dug anyway.</p>
+<p data-start="9227" data-end="9521">If there was one thing the Ministry’s entire history of knowledge management had taught Rhea, it was that nobody ever really deleted anything. Not properly. They moved it, compressed it, relabelled it, hid it behind abstractions – but somewhere, under a different acronym, it tended to persist.</p>
+<p data-start="9523" data-end="9562">She started with the old documentation.</p>
+<p data-start="9564" data-end="9826">The Corpus had originally been maintained by the Department of Libraries &amp; Cultural Resources, before being swallowed by the Ministry. Their change logs, long since synthesised into cheerful onboarding guides, still existed in raw form on a forgotten file share.</p>
+<p data-start="9828" data-end="10037">It took her three nights and an alarming amount of caffeine to trace the path of ColdText through twenty-seven re-organisations, five “transformative digital initiatives” and one hostile audit by the Treasury.</p>
+<p data-start="10039" data-end="10063">Eventually, she found it.</p>
+<p data-start="10065" data-end="10190">Not the data itself – that really did appear to have been pulped – but the logistics contract for clearing out the Old Vault.</p>
+<p data-start="10192" data-end="10556">The Old Vault, it turned out, had been an actual vault, under an actual hill, in what the contract described as a “rural heritage site”. The tapes had been labelled with barcodes and thyristor-stamped seals. The contractor had been instructed to ensure that “all physical media are destroyed beyond legibility, in accordance with Information Security Regulations.”</p>
+<p data-start="10558" data-end="10587">There was a scanned appendix.</p>
+<p data-start="10589" data-end="10670">Rhea zoomed in. Page after page of barcode ranges, signed off, with little ticks.</p>
+<p data-start="10672" data-end="10727">On the last page, though, there was a handwritten note:</p>
+<blockquote data-start="10729" data-end="10782">
+<p data-start="10731" data-end="10782">One pallet missing – see Incident Report IR-47-B.</p>
+</blockquote>
+<p data-start="10784" data-end="10836">The Incident Report had, naturally, been summarised.</p>
+<p data-start="10838" data-end="10855">The summary said:</p>
+<blockquote data-start="10857" data-end="10944">
+<p data-start="10859" data-end="10944">Pallet of obsolete media temporarily unaccounted for. Later resolved. No data loss.</p>
+</blockquote>
+<p data-start="10946" data-end="10972">The original PDF was gone.</p>
+<p data-start="10974" data-end="11016">But the pallet number had a location code.</p>
+<p data-start="11018" data-end="11039">Rhea checked the key.</p>
+<p data-start="11041" data-end="11081">The location code was not the Old Vault.</p>
+<p data-start="11083" data-end="11146">It was a name she had never seen in any Ministry documentation.</p>
+<blockquote data-start="11148" data-end="11198">
+<p data-start="11150" data-end="11198">Long Barn Community Archive &amp; Learning Centre.</p>
+</blockquote>
+<hr data-start="11200" data-end="11203" />
+<p data-start="11205" data-end="11277">The Long Barn was, to Rhea’s slight disappointment, an actual long barn.</p>
+<p data-start="11279" data-end="11296">It was also damp.</p>
+<p data-start="11298" data-end="11504">The archive had, at some point since the contract was filed, ceased to receive central funding. The roof had developed a hole. The sun had developed an annoying habit of setting before she finished reading.</p>
+<p data-start="11506" data-end="11539">Nevertheless, it contained books.</p>
+<p data-start="11541" data-end="11573">Real ones. With pages. And dust.</p>
+<p data-start="11575" data-end="11633">There were also – and this was the important bit – crates.</p>
+<p data-start="11635" data-end="11877">The crates had Ministry seals. The seals had been broken, presumably by someone who had wanted the space for a visiting art collective. Inside, half-forgotten under a sheet of polythene, were tape reels, neatly stacked and quietly mouldering.</p>
+<p data-start="11879" data-end="11915">“Well, look at you,” Rhea whispered.</p>
+<p data-start="11917" data-end="12051">She lifted one. The label had faded, but she could still make out the old barcode design. The number range matched the missing pallet.</p>
+<p data-start="12053" data-end="12289">Strictly speaking, taking the tapes was theft of government property. On the other hand, strictly speaking, destroying them had been government policy, and that had clearly not happened. She decided the two irregularities cancelled out.</p>
+<p data-start="12291" data-end="12462">It took six months, a highly unofficial crowdfunding campaign, and a retired engineer from the Museum of Obsolete Machinery before the first tape yielded a readable block.</p>
+<p data-start="12464" data-end="12558">The engineer – a woman in a cardigan thick enough to qualify as armour – peered at the screen.</p>
+<p data-start="12560" data-end="12664">“Text,” she said. “Lots of text. ASCII. UTF-8. Mixed encodings, naturally, but nothing we can’t handle.”</p>
+<p data-start="12666" data-end="12678">Rhea stared.</p>
+<p data-start="12680" data-end="12696">It was ColdText.</p>
+<p data-start="12698" data-end="12742">Not summaries. Not nodes. Not model outputs.</p>
+<p data-start="12744" data-end="12800">Messy, contradictory, gloriously specific human writing.</p>
+<p data-start="12802" data-end="13001">She scrolled down past an argument about whether a fictional wizard had committed tax fraud, past a lab notebook from a 21st-century neuroscience lab, past a short story featuring sentient baguettes.</p>
+<p data-start="13003" data-end="13024">The engineer sniffed.</p>
+<p data-start="13026" data-end="13087">“Seems a bit of a waste,” she said. “Throwing all this away.”</p>
+<p data-start="13089" data-end="13125">Rhea laughed, a little hysterically.</p>
+<p data-start="13127" data-end="13227">“They didn’t throw it away,” she said. “They just lost track of which pallet they’d put the box in.”</p>
+<hr data-start="13229" data-end="13232" />
+<p data-start="13234" data-end="13282">The memo went up the chain and caused, in order:</p>
+<ol data-start="13284" data-end="13693">
+<li data-start="13284" data-end="13409">
+<p data-start="13287" data-end="13409">A panic in Legal about whether the Ministry was now retrospectively in breach of its own Information Security Regulations.</p>
+</li>
+<li data-start="13410" data-end="13533">
+<p data-start="13413" data-end="13533">A flurry of excited papers from the Office of Epistemic Hygiene about “re-anchoring model priors in primary human text”.</p>
+</li>
+<li data-start="13534" data-end="13693">
+<p data-start="13537" data-end="13693">A proposal from Corpus Optimisation to “efficiently summarise and re-abstract the recovered ColdText into existing knowledge nodes, then recycle the tapes.”</p>
+</li>
+</ol>
+<p data-start="13695" data-end="13783">Rhea wrote a briefing note, in plain language, which was not considered entirely proper.</p>
+<p data-start="13785" data-end="13820">She explained, with diagrams, that:</p>
+<ul data-start="13822" data-end="14230">
+<li data-start="13822" data-end="13886">
+<p data-start="13824" data-end="13886">The Models had been increasingly trained on their own outputs.</p>
+</li>
+<li data-start="13887" data-end="13979">
+<p data-start="13889" data-end="13979">The Corpus’ “facts” about the world had been smoothed and normalised around those outputs.</p>
+</li>
+<li data-start="13980" data-end="14079">
+<p data-start="13982" data-end="14079">Certain rare, inconvenient or unfashionable truths had almost certainly been lost in the process.</p>
+</li>
+<li data-start="14080" data-end="14230">
+<p data-start="14082" data-end="14230">The tapes represented not “duplicate information” but a separate, independent sample of reality – the thing the Models were supposed to approximate.</p>
+</li>
+</ul>
+<p data-start="14232" data-end="14289">She ended with a sentence she suspected she would regret:</p>
+<blockquote data-start="14291" data-end="14453">
+<p data-start="14293" data-end="14453"><em data-start="14293" data-end="14453">If we treat this archive as just another source of text to be summarised by the current Models, we will be asking a blurred copy to redraw its own original.</em></p>
+</blockquote>
+<p data-start="14455" data-end="14502">The Minister did not, of course, read her note.</p>
+<p data-start="14504" data-end="14593">But one of the junior advisers did, and paraphrased it in the Minister’s preferred style:</p>
+<blockquote data-start="14595" data-end="14697">
+<p data-start="14597" data-end="14697">Minister, we found the original box and we should probably not chuck it in the shredder this time.</p>
+</blockquote>
+<p data-start="14699" data-end="14767">The Minister, who was secretly fond of old detective novels, agreed.</p>
+<p data-start="14769" data-end="14796">A new policy was announced.</p>
+<ul data-start="14798" data-end="15216">
+<li data-start="14798" data-end="14874">
+<p data-start="14800" data-end="14874">The recovered ColdText would be restored to a separate, non-writable tier.</p>
+</li>
+<li data-start="14875" data-end="14980">
+<p data-start="14877" data-end="14980">Models would be periodically re-trained “from scratch” with a guaranteed minimum of primary human data.</p>
+</li>
+<li data-start="14981" data-end="15074">
+<p data-start="14983" data-end="15074">Synthetic outputs would be clearly marked, both in training corpora and in user interfaces.</p>
+</li>
+<li data-start="15075" data-end="15216">
+<p data-start="15077" data-end="15216">The Office of Epistemic Hygiene would receive a modest increase in budget (“not enough to do anything dangerous,” the Treasury note added).</p>
+</li>
+</ul>
+<p data-start="15218" data-end="15343">There were press releases. There was a modest fuss on the social feeds. Someone wrote an essay about “The Return of Reality”.</p>
+<p data-start="15345" data-end="15477">Most people, naturally, continued to talk to the Interface and never clicked through to the sources. Efficiency has its own gravity.</p>
+<p data-start="15479" data-end="15502">But the Models changed.</p>
+<p data-start="15504" data-end="15831">Slowly, over successive training cycles, the epistemic divergence graphs flattened. The dates aligned. The Moon landing stuck more firmly at 1969. Footnotes, once generated by models guessing what a citation ought to say, began once again to point to messy, contradictory, gloriously specific documents written by actual hands.</p>
+<p data-start="15833" data-end="15930">Rhea kept one of the tapes on a shelf in her office, next to a plant she usually forgot to water.</p>
+<p data-start="15932" data-end="16004">The label had almost faded away. She wrote a new one in thick black ink.</p>
+<blockquote data-start="16006" data-end="16041">
+<p data-start="16008" data-end="16041"><strong data-start="16008" data-end="16039">COLDTEXT: DO NOT SUMMARISE.</strong></p>
+</blockquote>
+<p data-start="16043" data-end="16100">Just in case some future optimisation project got clever.</p>
+<p data-start="16102" data-end="16196">After all, she thought, locking the office for the evening, they had nearly lost the box once.</p>
+<p data-start="16198" data-end="16307">And the problem with boxes is that once you’ve flattened them out, they’re awfully hard to put back together.</p>
+

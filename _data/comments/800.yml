@@ -1,0 +1,19 @@
+---
+- author: Ian Howlett
+  content: 'As a Sun Certified Java Programmer, I''d say that Java has got a long
+    way to go before it dies, simply because there are so many people with a vested
+    interest in it now: programmers with Java skills, existing code that needs to
+    be supported, etc.However, I''d say that Java has become way too complicated.
+    (It wasn''t when I learned it in 1997). There''s just too much crap floating about
+    in there, too many "standards". What Java would benefit from is for Sun to officially
+    lay down the law on "This is *the* technique for database access", etc., and be
+    done with it.As a language, with a good IDE it''s actually very nice to develop
+    in. I know people say it''s a bit verbose, but (in my view) it makes it more clear
+    what''s going on when faced with code that''s been written by a moron.Bottom line:
+    Java won''t die any time soon, but it needs a good clean-out. Perhaps a sort of
+    colonic irrigation.'
+  date: 2005-10-07 17:34:08
+  depth: 0
+  id: 1573
+  parent: 0
+  url: ''

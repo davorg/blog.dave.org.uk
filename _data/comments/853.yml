@@ -1,0 +1,22 @@
+---
+- author: Ian Howlett
+  content: I quite like Java as a language for doing things, but not for doing web
+    things. It's so heavy it's stupid, you have to know sooooo much just to do anything.I
+    know PHP has its shortcomings but at least you can blast out a quick web app really
+    quickly.
+  date: 2005-11-17 16:23:14
+  depth: 0
+  id: 1655
+  parent: 0
+  url: ''
+- author: yDNA
+  content: I finally just started using Catalyst this week. I'd say Catalyst is using
+    the right message (fun, easy, etc.). Now the message just has to get out. There's
+    some conceptual stuff I'm still struggling with, but if the payoff is anything
+    like struggling to learn Perl, then I anticipate that I'll be extremely happy
+    with Catalyst. I'll be pimping Catalyst everywhere now.
+  date: 2005-11-17 23:48:41
+  depth: 0
+  id: 1656
+  parent: 0
+  url: ''

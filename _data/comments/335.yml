@@ -1,0 +1,111 @@
+---
+- author: 2lmc spool
+  content: |-
+    <strong>2004/02/29 15:37</strong>
+
+    <a href='http://dave.org.uk/blog/archives/000318.html' rel="nofollow">Music tagging</a>
+  date: 2004-02-29 15:39:49
+  depth: 0
+  id: 510
+  parent: 0
+  url: http://2lmc.org/spool/?id=4034
+- author: George
+  content: There's a few things being done on this front.  The first is being done
+    with next generation filesystems, where you can query them like databases.  BeOS
+    was the first OS that I know of that did this, so you could create a folder that
+    was really a search for all the MP3s where the ID3 matched "The Grey Album" or
+    whatever.  Then it doesn't matter where the mp3s are because you can get at them
+    by their metadata.  WinFS will supposedly operate this way in Longhorn and the
+    guys who designed BeFS are now working on Apple's next generation file system.The
+    second thing is <a href="http://www.musicbrainz.org/," rel="nofollow"><a href="http://www.musicbrainz.org/,"
+    rel="nofollow">http://www.musicbrainz.org/,</a></a> which associates music metadata
+    with "audio fingerprints."  These are hashes of songs that allow you to identify
+    a specific song regardless of format as long as it's reasonably encoded.  By associating
+    metadata with audio fingerprints a system could be queried on any metadata that
+    matched that song.  That would more or less normalize the database.
+  date: 2004-03-01 19:08:41
+  depth: 0
+  id: 504
+  parent: 0
+  url: http://george.hotelling.net/
+- author: kasei
+  content: "The problem with moving metadata out of the files and up tot he album
+    is that the moment you copy a file across the network, or onto a CD, it's now
+    lost it's context and metadata. While tracks do exist that appear on multiple
+    albums, I think this is probably still more of an exception to the rule; For the
+    most part, an instance of a song belongs to one album, and so storing that data
+    in the file isn't a big problem.I find it interesting that you have a playlist
+    for each album. Primarily using iTunes, I've grown accustomed to the mp3 player
+    being able to dynamically show albums without needing explicit playlists.\r\n\r\nGeorge:
+    Regarding BeFS, life filesystem queries on mp3s was really great, but the data
+    usually came from ID3 tags anyway. It would be possible to utilize BeFS to do
+    what you want, but it would require new software as the current system still has
+    the issue of the album and track information being stored in the mp3."
+  date: 2004-03-10 18:09:07
+  depth: 0
+  id: 505
+  parent: 0
+  url: http://kasei.us/
+- author: paul mison
+  content: "After being very harsh about this post on the spool (id 4034, if you care
+    to pick over Sunday afternoon grumpiness), candace talked me into accepting some
+    points, and I argued her out of some. Some bullet points, then:\r\n\r\n* The database
+    must be at library level, not album level.\r\n* iTunes (and most of the Linux
+    iTunes clones) maintain a database.\r\n* This database is invariable sourced,
+    and synced, with the id3 tags.\r\n* Finding albums from such a database is simple;
+    simpler, even, than using the filesystem and m3u.\r\n\r\nI'm still happy to, say,
+    shove JPGs into id3 tags to preserve the integrity of copying over the network.
+    However, I'm also using a small database (which takes about 10m to populate with
+    about 8000 mp3s) to let me find which mp3s need editing. (For example, the 4000+
+    tracks which just had id3v1(.1) tags in my collection are now tagged with v2.3,
+    based on a SELECT from that database).\r\n\r\nI'm also toying with the idea of
+    a DBD::iTunes, but I haven't quite finished picking over the bones of DBD::Google
+    or DBD::Mock enough to actually get anywhere yet."
+  date: 2004-03-10 21:53:29
+  depth: 0
+  id: 506
+  parent: 0
+  url: http://husk.org/blog/
+- author: gary
+  content: I'm surprised that no one has mentioned the fact that the same song on
+    two albums is not actually the same track. Even if the tracks come from the same
+    original recording, different albums might have different effects applied to the
+    track (e.g. equalizations, volume normalization, etc.). Now granted that this
+    is a very minor point and for all intents and purposes those tracks are really
+    the same thing. But some people might want to be able to keep track of the tracks
+    as different entities.Especially if we're talking about differences in volume
+    normalization, it would be very annoying to be listening to an album mastered
+    at one volume level, and all of a sudden have the volume jump because your MP3
+    player pulled in the same track from a different album that had been mastered
+    at a different volume level.
+  date: 2004-03-11 06:03:22
+  depth: 0
+  id: 507
+  parent: 0
+  url: http://realify.com/~gary/
+- author: tinman
+  content: I am joining the party late, but being a fairly recent arrival to the UK,
+    I'm not clear on one point.UK does NOT support fair use for audio in any shape
+    or form, IIRC. So, ripping to hard disk, even if it's your own CDs, is supposedly
+    illegal here? Is this not the case ?The reason I ask is that I embarked on a similar
+    project and a friend made a comment that as of November last year, a law passed
+    makes it illegal.
+  date: 2004-03-13 21:10:47
+  depth: 0
+  id: 508
+  parent: 0
+  url: http://use.perl.org/~tinman
+- author: dan
+  content: "Well, it's good to see someone else feeling my pain.\r\n\r\nFirst, tinman,
+    in the US, when I buy a CD, I can copy it all I want, but it has to be for my
+    personal use.Now for the bigger point. My hard drive is 80 meg, and I have about
+    650 CDs (I'm a former wedding DJ)I'm ripping to it. I wish I could have just one
+    copy of Louie Louie instead of 6. Or Come Together on the Blue CD and Abbey Road.
+    Otherwise, I will run out of room for sure!\r\n\r\nThanks for the mastering issue...didn't
+    really think of that. If anyone comes up with a solution, let me know. You would
+    think Media Player would address this, but maybe not enough people complain.\r\n\r\nCheers."
+  date: 2005-02-09 20:31:13
+  depth: 0
+  id: 509
+  parent: 0
+  url: ''

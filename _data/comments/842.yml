@@ -1,0 +1,81 @@
+---
+- author: Mark Fowler
+  content: The advantage in a Tivo is (at least with the UK version) you control the
+    content.  You can record anything you want and the damn thing won't decide to
+    delete it (unlike the sky plus box that'll delete pay for view films after a while,
+    etc.)  You can also tell it to use shitty quality for programs you don't care
+    so much about so you can fit 40hours of programs on the box if you really want.  Oh,
+    and if you're prepared to crack the lid and modify it, then you can stick *lots*
+    of storage space in it.The advantage in a sky plus box is that it's really coupled
+    into the decoder box.  Yes, this means you can record one channel while watching
+    the other.  This also means the picture quality is perfect, because it's recording
+    the stream direct to disk without having to re-encode it first.  And finally it
+    means that you don't have to use an IR blaster, meaning that you never accidentally
+    record the wrong channel (which happens to me with my Tivo about one every couple
+    of months.)One really really annoying thing with a Sky+ box.  You can't pause
+    live TV and access the EPG.  This means you can't pause the current program and
+    set it to record the other channel.  It means you can't find a program you'd *quite*
+    like to see, pause it, then look at the EPG to see if there's anything better
+    on.  Stupid user interface design.  Drives me up the wall, glad I don't have one.Both
+    these solutions 'just work'.  The MythTV style aproach requires you to think a
+    lot more.  Also, you need somewhere to get TV listings from.  This got a lot easier
+    all of a sudden thanks to a couple of enterprising young hackers.  Still, you
+    need to HACK on these things.  It's not a case of unpacking it and plugging it
+    in.   When something goes wrong with my Tivo (rarely) I call up technical support
+    and they tell me what to do.  Not so with MythTV.Should you ever buy a PSP or
+    iPod video, you're going to want the MythTV box.  You'll be able to transfer tee-vee
+    to it.You missed an option;  You can always get a Freeview box with a hard drive
+    in it.  They're a bit clunky and the user interface sucks, but they tend to be
+    cheap and you're not bound into paying a monthly fee.  Like the sky plus box,
+    they don't re-encode (writing the mpeg stream directly to disk too) and some can
+    even record one channel while you watch the other.  The user interface sucks normally
+    however, since they can't know about any program before the over the air EPG starts
+    broadcasting about it (which is normally about a week in advance.)  This means
+    that they normally don't do things like "Record all episodes of *this* program".  Oh,
+    and jerakeen has a box where you can't tell it to record from the point where
+    you've paused a live program.  Which sucks.Along these lines, there's always an
+    eyeTV.  I never use mine. My mac's too busy being my mac to be a video recorder.It's
+    all much of a muchness.  I'm sticking with the Tivo, not because it's the best
+    solution (though I might be able to make a case for that) but because I've got
+    one already and eventually something better will come along, but for now I've
+    got a working solution so I'm not going to be making any changes.
+  date: 2005-11-08 09:56:30
+  depth: 0
+  id: 1647
+  parent: 0
+  url: http://2shortplanks.com/contact/
+- author: Mark Fowler
+  content: I just noticed this link to <a href="http://www.emsee.co.uk/pvr/" rel="nofollow">A
+    Freeview PVR comparison table</a> from bob's del.icio.us feed that you might be
+    intrerested in.
+  date: 2005-11-12 13:12:08
+  depth: 0
+  id: 1648
+  parent: 0
+  url: http://2shortplanks.com/contact/
+- author: Jules Bean
+  content: 'The hacker solution is clearly the Myth box :-)I''m just in the process
+    of buying the bits for one. It is *not* cheap at all. But what you win is almost
+    infinite flexibility: as much hard disk space as you want; upgrade later when
+    things become cheaper; a sensible backend-frontend split meaning you can have
+    multiple front-ends attached to different TVs; as many tuner cards as you can
+    afford/have PCI slots for; the ability to also play MP3s through it, browse your
+    photos, check out the weather, etc etc etc.The program guide is a non-issue with
+    DVB; the signal itself contains a program guide (although there are some advantages
+    to teaching myth to go grab one from the web instead).'
+  date: 2005-11-18 15:39:11
+  depth: 0
+  id: 1649
+  parent: 0
+  url: ''
+- author: sturner
+  content: The TiVo is amazing... but Sky+ is almost as good...I've just bought a
+    twin tuner Sky+ receiver (Pace TDS470N PVR3) and upgraded the disk with a 250GB
+    disk upgrade kit from XtendedPlay (http://www.xtendedplay.co.uk/sky-hard-disk-upgrade-kit-250gb-drive-p-47.html)Now
+    I have an incredible 125 hours of recording space for all that TV... I think I
+    need a new Sky+ HD receivers with a 300GB disk!
+  date: 2006-09-07 00:19:56
+  depth: 0
+  id: 1650
+  parent: 0
+  url: http://www.xtendedplay.co.uk/sky-hard-disk-upgrade-kit-250gb-drive-p-47.html

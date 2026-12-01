@@ -1,0 +1,39 @@
+---
+- author: Simon Willison
+  content: Drizzle uses InnoDB only, which means that it supports foreign keys and
+    the corresponding referential integrity features properly out of the box. It's
+    more about massively decreasing the complexity of the MySQL source code than it
+    is about dumbing down the database - they're prioritising the features that people
+    actually use. It looks like triggers will be relegated to a plugin (Drizzle is
+    designed to be massively extensible using plugins) but there's a reasonable chance
+    that materialised views will make it in, which makes sense as they're a powerful
+    tool for performance improvements via controlled denormalisation (which is the
+    kind of thing many people use triggers for).
+  date: 2008-07-30 10:58:35
+  depth: 0
+  id: 2447
+  parent: 0
+  url: ''
+- author: fcw.myopenid.com
+  content: "I think this is the natural consequence of the extreme programming adage
+    \"do the simplest thing that could possibly work\", writ large.\r\n\r\nMany software
+    developers are under pressure these days to deliver things based on technologies
+    they barely have time to come to grips with. Consequently, apparently 'simpler'
+    technologies can seem to be natural choices, because you can grasp what they're
+    for, and how to apply them to your problem, more quickly than their complex counterparts.
+    When your understanding of databases is at the level of \"pile of data\", a tool
+    that presents you with a similar metaphor can actually look like the right one
+    for you, even if it's really just your ticket to the debugging casino.\r\n\r\nOf
+    course, there's 'simple' and there's 'naive'; one of the perils of being an experienced
+    developer in almost any non-trivial domain is that you can foresee how these 'simple'
+    systems often have failure modes that, as you say, can jeopardize the integrity
+    of your data, as well as causing many actual problems. In other words, you're
+    doomed to be Cassandra Q Developer, much-ignored CEO of 'I Told You So, Inc.'.\r\n\r\nSadly,
+    I don't see a way around this problem, other than learning how to dodge their
+    wayward bullets, gnash your teeth more comfortably, and walk tightropes without
+    rollback recovery."
+  date: 2008-08-01 00:13:43
+  depth: 0
+  id: 2448
+  parent: 0
+  url: ''

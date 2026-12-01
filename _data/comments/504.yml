@@ -1,0 +1,15 @@
+---
+- author: Simon Brunning
+  content: 'This sort of thing is usually due to somebody linking to your site, and
+    the link text they''ve used. But in this case - <a href="http://www.google.com/search?q=link:http%3A//www.ars.org.uk/"
+    rel="nofollow"><a href="http://www.google.com/search?q=link:http%3A//www.ars.org.uk/"
+    rel="nofollow">http://www.google.com/search?q=link:http%3A//www.ars.org.uk/</a></a>
+    - that doesn''t seem to be it.I''ve had #1 Google hit problems of my own: <a href="http://www.brunningonline.net/simon/blog/archives/001582.html."
+    rel="nofollow"><a href="http://www.brunningonline.net/simon/blog/archives/001582.html."
+    rel="nofollow">http://www.brunningonline.net/simon/blog/archives/001582.html.</a></a>
+    Though thankfully, I''m no longer a hit for that.'
+  date: 2004-11-19 11:58:20
+  depth: 0
+  id: 989
+  parent: 0
+  url: http://www.brunningonline.net/simon/blog/

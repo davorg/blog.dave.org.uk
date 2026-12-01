@@ -1,0 +1,173 @@
+---
+- author: Will
+  content: Very useful Dave, especially when used in conjunction with David Janes'
+    BlogMatrix Jager (beta-ish) (<a href="http://jaeger.blogmatrix.com/)" rel="nofollow"><a
+    href="http://jaeger.blogmatrix.com/)" rel="nofollow"><a href="http://jaeger.blogmatrix.com/)"
+    rel="nofollow">http://jaeger.blogmatrix.com/)</a></a></a>Will
+  date: 2004-11-28 13:28:03
+  depth: 0
+  id: 1001
+  parent: 0
+  url: http://cricket.mailliw.com
+- author: Nicholas Clark
+  content: Not picking up Today? You'd better get that fixed within a couple of weeks
+    to avoid any danger of accidental nuclear retaliation.
+  date: 2004-11-28 17:51:54
+  depth: 0
+  id: 1002
+  parent: 0
+  url: http://www.ccl4.org/~nick/
+- author: Dave Cross
+  content: The streams for Today are given as pnm:// URLs whereas most of the other
+    streams are rtsp://. I've now fixed the program to check for both and the latest
+    version of <a href="http://dave.org.uk/streams/" rel="nofollow"><a href="http://dave.org.uk/streams/"
+    rel="nofollow"><a href="http://dave.org.uk/streams/" rel="nofollow">http://dave.org.uk/streams/</a></a></a>
+    has Today listed - although, annoying, the word "Today" doesn't appear in the
+    link so it's just called '7-8am' and '8-9am'.
+  date: 2004-11-28 18:02:07
+  depth: 0
+  id: 1003
+  parent: 0
+  url: http://dave.org.uk
+- author: Will
+  content: Is your stream page (http://dave.org.uk/streams/) going to be updated regularly
+    via a handy cron job Dave?  Would be most useful...
+  date: 2004-11-28 20:27:19
+  depth: 0
+  id: 1004
+  parent: 0
+  url: http://cricket.mailliw.com
+- author: Dave Cross
+  content: Will, yes, almost certainly. I need to watch it for a couple of days to
+    work out how frequently it makes sense to update it.
+  date: 2004-11-28 20:48:45
+  depth: 0
+  id: 1005
+  parent: 0
+  url: http://dave.org.uk
+- author: Ben Hammersley's Dangerous Precedent
+  content: |-
+    <strong>BBC streams for the taking, RadioPod style</strong>
+
+    If you're using RadioPod, then Dave.org.uk's list of the Real streams for each programme, will be the most useful thing *ever*. What he did, here. Very very useful, and just right for the forthcoming RadioPod upgrade....
+  date: 2004-11-29 09:58:42
+  depth: 0
+  id: 1014
+  parent: 0
+  url: http://www.benhammersley.com/weblog/2004/11/29/bbc_streams_for_the_taking_radiopod_style.html
+- author: Tomski
+  content: |-
+    <strong>'Pure' BBC RadioPlayer links</strong>
+
+    DavBlog has made BBC radio programmes available as a simple list of realplayer links. (The code is here.) Disintermediation. In....
+  date: 2004-11-29 12:31:11
+  depth: 0
+  id: 1015
+  parent: 0
+  url: http://www.tomski.com/archive/001071.html
+- author: christopher-hill.com
+  content: |+
+    <strong>BBC to iTunes</strong>
+
+  date: 2004-11-29 17:56:10
+  depth: 0
+  id: 1016
+  parent: 0
+  url: http://christopher-hill.com/archive/2004/11/29/3039.aspx
+- author: Thomas Edwards
+  content: It's not going to piss anyone off is it? I mean, presumably there's a reason
+    why they don't just have them as real audio files?
+  date: 2004-11-29 18:25:44
+  depth: 0
+  id: 1006
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: "Thomas, to be honest I have no idea. All I'm doing is republishing stuff
+    that is already in the public domain (albeit stuff that's pretty well hidden away).\r\n\r\nI
+    believe that people at the BBC are aware of my page already, so I'm just going
+    to wait and see."
+  date: 2004-11-29 22:41:55
+  depth: 0
+  id: 1007
+  parent: 0
+  url: http://dave.org.uk
+- author: nardo
+  content: "champion effort! like you say, not too hard to find the direct link, but
+    this makes more sense\r\n\r\nrequest: 1xtra (for example) has archived interviews,
+    etc -- which are on-demand for more than a week -- any chance of getting these
+    spidered?\r\n\r\nthanks again"
+  date: 2004-12-01 01:27:43
+  depth: 0
+  id: 1008
+  parent: 0
+  url: http://www.soulpacific.com
+- author: RogerCO
+  content: "Excellent service - thank you. Two comments- firstly it seems that not
+    everything is getting found by the spider - any idea why. My perl is not good
+    enough to follow exactly what it is doing.- secondly what do you reckon the best
+    technique for manually finding the correct rtsp:// links is, half the time the
+    link is just a parameter to an /aod html page, and when you do find a link visible
+    on a page it is to a .ram and the way of deriving the corresponding .ra url doesn't
+    seem to be consistent.\r\n\r\nthanks for what you've done - now at last we can
+    convert to mp3 and get non-linear broadcast radio. Maybe one day Auntie will wake
+    up."
+  date: 2004-12-07 20:13:33
+  depth: 0
+  id: 1009
+  parent: 0
+  url: ''
+- author: Colin
+  content: "I used to use R7C to capture the streams but I killed the URL fetcher
+    and without it the BBC website is unworkable.\r\n\r\nNot sure how you prog works,
+    far to complaex for me,  but is it possible to put a URL in a and parse the Ram
+    file and from that the stream from it.\r\n\r\nExcellent job."
+  date: 2004-12-14 01:23:36
+  depth: 0
+  id: 1010
+  parent: 0
+  url: ''
+- author: Ricky
+  content: Yes, the BBC does know about your site. And yes, there is a reason why
+    the BBC doesn't just provide these streams in full as real audio files.
+  date: 2005-02-04 15:51:21
+  depth: 0
+  id: 1011
+  parent: 0
+  url: ''
+- author: Leigh's persistent thoughts
+  content: "<strong>Dirac</strong>\r\n\r\nThe BBC is developing an open source video
+    compression codec called Dirac.\r\n\r\nGood to see the BBC looking to provide
+    alternatives to the spyware-ridden bloatware that is Real Player, and Windows
+    Media Player. Jogin explains better than I can what I hat..."
+  date: 2005-03-05 19:42:30
+  depth: 0
+  id: 1017
+  parent: 0
+  url: http://langloishunt.plus.com/blog/index.php?p=58
+- author: Graham Jones
+  content: "Hi There,\r\n\r\nThank you for providing this info - it saved me having
+    to decypher all that javascript myself to work out how the radio player works.I
+    have a litle query that you might know the answer to.\r\n\r\nThe problem is that
+    I have set up a Hauppauge MediaMVP in one of our rooms, using the mvpmc application.
+    \ The mvp does not understand RealAudio format (it has a hardware mpeg decoder),
+    so I can not listen to the BBC radio with it.  I could grab the RealAudio steeam
+    and convert it to an mp3 file to play, but I would like to be able to listen to
+    live radio.  Have you any idea how to convert from RealAudio to MP3 in real time
+    and re-stream it to my local network?  I have been searching about on the internet
+    for this without success....\r\n\r\nGraham"
+  date: 2005-11-06 22:12:29
+  depth: 0
+  id: 1012
+  parent: 0
+  url: http://www.graham-jones.me.uk
+- author: Dave Cross
+  content: "Graham,\r\n\r\nBen Hammersley's <a href=\"http://www.benhammersley.com/weblog/2004/11/14/releasing_radiopod.html\"
+    rel=\"nofollow\">Radio Pod</a> program might do what you want. It basically ties
+    together a number of Linux applications."
+  date: 2005-11-07 21:30:53
+  depth: 0
+  id: 1013
+  parent: 0
+  url: http://dave.org.uk
+...

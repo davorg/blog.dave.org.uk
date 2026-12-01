@@ -1,0 +1,71 @@
+---
+- author: Paul Mison
+  content: "Actually, it played fine on my Mac. Mind you, that's because it used a
+    Java applet to play the Theora file. (Um, wait. Isn't Java also proprietary? And,
+    until recently, not included with Linux distributions? Maybe it's now free enough.)\r\n\r\nI
+    don't really think this detracts from your point, mind."
+  date: 2008-09-02 11:58:45
+  depth: 0
+  id: 2458
+  parent: 0
+  url: ''
+- author: matt.lee.name
+  content: "Dave,\r\n\r\nThe Java Applet is actually what Wikipedia uses for all of
+    its audio/video content. I have confidence in Wikipedia's ability to serve up
+    lots of different videos and audio files to the public, so it was a pretty safe
+    bet.\r\n\r\nAs for the FSF putting the video under that license to prevent people
+    from putting the video out under different formats, well, it's a shame you didn't
+    actually read the license before jumping to that conclusion.\r\n\r\n\"The above
+    rights may be exercised in all media and formats whether now known or hereafter
+    devised. The above rights include the right to make such modifications as are
+    technically necessary to exercise the rights in other media and formats, but otherwise
+    you have no rights to make Derivative Works.\" So, the license explicitly allows
+    you to do just that.\r\n\r\ngNewSense isn't really a new distribution, it's just
+    Ubuntu with proprietary bits taken out and its own artwork.\r\n\r\nI hope this
+    clears things up, and I hope you enjoyed the video.\r\n\r\nBest,\r\n\r\nMatt LeeWriter/Producer
+    of \"Happy Birthday to GNU\""
+  date: 2008-09-06 18:48:20
+  depth: 0
+  id: 2459
+  parent: 0
+  url: ''
+- author: https://login.launchpad.net/+id/cMCFxsB
+  content: "What a bunch of FUD.\r\n\r\nInstalling Theora codecs is absolutely effortless.\r\n\r\nAnd
+    VLC which many Windows and Mac users already use also plays Ogg Theora very nicely.\r\n\r\nMaybe
+    you can waste less time writing such nonsense and research a subject ( for like,
+    5 minutes ?) before your next post ? Like, read the link on EVERY DOWNLOAD PAGE
+    THERE, \"How to play ogg\" ? <a href=\"http://www.fsf.org/resources/formats/playogg/how\"
+    rel=\"nofollow\">http://www.fsf.org/resources/formats/playogg/how</a>\r\n\r\nUploading
+    this video now to Internet Archive. Uh, zero effort conversion to gazillion formats.
+    But you knew that."
+  date: 2008-09-07 01:33:40
+  depth: 0
+  id: 2460
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: "login.launchpad.net/+id/cMCFxsB (cool name!),\r\n\r\nI never said that
+    installing the Theora codecs wasn't painless. I never said that there weren't
+    easily found and very clear explanations on how to do it.\r\n\r\nMy point is that
+    people won't do that.\r\n\r\nOr, rather, the only people who will do that are
+    the people who are already well aware of the FSF message.\r\n\r\nMost people think
+    that their computer is set up to view videos, because it plays all of the flash
+    videos and quicktime files that they come across without any problems. If they
+    come across a video which they can't play then they are unlikely to investigate
+    much further.\r\n\r\nIt's very disappointing, I know. And I wish that it wasn't
+    true. But if the GNU project had put a flash video up on the page then it would
+    have been seen by far more people. Anyone denying that is overestimating the technical
+    abilities of the average computer user by several orders of magnitude."
+  date: 2008-09-08 10:49:15
+  depth: 0
+  id: 2461
+  parent: 0
+  url: ''
+- author: Brisbane web designer
+  content: "It's a bit silly to not spread the word notwithstanding the file format
+    that the distribution site uses.\r\n\r\nI admire their integrity but not the logic."
+  date: 2008-10-27 05:42:45
+  depth: 0
+  id: 2462
+  parent: 0
+  url: ''

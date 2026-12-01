@@ -1,0 +1,18 @@
+---
+- author: Philip Newton
+  content: "Though the maths doesn't work out if we have bizarreness similar to IPv4
+    address classes, which lead to the fact that there may by millions (substitute
+    your favourite power of ten here) of addresses available but unusable because
+    a whole block was assigned to someone who only uses a fraction of them.\r\n\r\nFor
+    example, MIT has about 16 million IP addresses and surely doesn't use them all,
+    but if IP address allocation in, say, China starts running out, they probably
+    can't use addresses from 18.0.0.0/8 without major hassle. Router tables are getting
+    really large already without dividing IP address ranges up further.\r\n\r\nI can
+    imagine this sort of thing might mean we can only use a tiny fraction of all addresses,
+    or whatever, so it's good that there is such a huge number to begin with. Still,
+    it's not a cure-all."
+  date: 2003-07-30 20:42:51
+  depth: 0
+  id: 257
+  parent: 0
+  url: http://pne.livejournal.com/

@@ -1,0 +1,36 @@
+---
+- author: Nik
+  content: '<p>I like your rebuttal to the "no metadata" arguments. Very succinct.</p><p>Though
+    I suspect the secret title of this talk is "what people are doing wrong with ORM
+    and what improvements could be made to ORM tools, though ORM itself itsn''t inherently
+    flawed".</p><p>You might also tackle the topic of what happens when there isn''t
+    a 1:1 mapping between your business objects and your database tables. Or to put
+    it another way: your ORM objects aren''t necessarily the layer just below your
+    application logic. I don''t that''s controversial, but perhaps worth including.</p><p>BTW,
+    "consistency", with an e, slide 15.</p>'
+  date: 2006-03-24 12:10:33
+  depth: 0
+  id: 1921
+  parent: 0
+  url: http://blog.pigsaw.org
+- author: Dave Cross
+  content: It's certainly true that making the title as short as it is means I lost
+    a little bit of accuracy. Perhaps "What's Wrong With Current ORM Implementions"
+    would have been more accurate. But you get larger audiences if you sound a bit
+    controversial.And, yes, there are a number of other topics I can include. Which
+    is good as I've proposed a 45 minute version of the talk for this year's EuroOSCON.
+    This version is really just something to get out there to see if people are interested
+    in the topic.
+  date: 2006-03-24 12:29:03
+  depth: 0
+  id: 1922
+  parent: 0
+  url: http://dave.org.uk
+- author: Paul Mison
+  content: If you really want to be controversial, you need to call it "What's wrong
+    with ActiveRecord" and mention Class::DBI and friends as little as possible.
+  date: 2006-03-24 15:03:34
+  depth: 0
+  id: 1923
+  parent: 0
+  url: http://husk.org/blog/

@@ -1,0 +1,22 @@
+---
+comments: true
+date: 2005-11-28 12:57:18
+layout: single
+permalink: /2005/11/templates.html
+render_with_liquid: false
+title: Templating Systems
+wordpress_comments: 6
+wordpress_id: 861
+categories: ["tech"]
+tags: ["django","perl","php","programming","python","rails","ruby","smarty","tech","template toolkit","tt","web"]
+---
+
+<p>I've been thinking about templating systems a lot recently. By templating systems I mean technologies that allow you to mix some data with some fixed text to produce some kind of output. One obvious use is in creating dynamic web pages where, for example, you would create a row in a table for each item that you pulled out of a database table. Templating systems form the view component (the 'V' in 'MVC') of many web frameworks.</p>
+<p>There seem to be two schools of thought on templates. Some people think that the best language to use for templates is the same language that you use for the rest of the system. This is the approach taken by Ruby on Rails, where the you templates will contain a lot of Ruby code. Other people, and I'm one of them, think that it's better if your templating language is completely different from the rest of the system. We believe that presentation logic is (or, at least, should be) much simpler than the rest of your code and that using a deliberately simplified language forces you to separate your business logic from your presentation logic and that leads to cleaner systems. Also, it's often the case that templates are written by a different set of people than the rest of the system and you shouldn't really require the template developers to be experts in the programming language that is used for the rest of the system.</p>
+<p>It seems that this separate language approach is starting to catch on. Perl has the Template Toolkit which has its own presentation language. PHP now has a separate templating language called Smarty. Django (a web framework written in Python) has uses a similar approach. And even Ruby on Rails has just gained a new separate templating language called Liquid.</p>
+<p>But that's not all. As I noted when I wrote about the recent <a href="http://blog.dave.org.uk/archives/000852.html">web frameworks night</a>, all of these templating languages look very similar. And that's what got me thinking.</p>
+<p>Consider the (common) case where the templates are written by a different team of people to the backend code. We've already established that this team shouldn't need to know whatever programming language the rest of the system is written in. If we assume that this is a web-based system then those people will already be experts in HTML, XHTML, CSS and JavaScript. There's really no reason for them to be experts in Perl, Python or Ruby as well.</p>
+<p>But the way things are currently they might not need to know Perl, Python or Ruby, but they do need to know whatever templating system is being used. So the choice of backend language <i>is</i> effecting what the frontend developers are using. And that seems wrong to me. Given that many of the templating languages seem to be converging on a similar syntax, isn't it worth giving them that extra push so they just become the same language? That way, frontend developers can just become experts in "templating" and it doesn't matter to them what language is being used at the backend.</p>
+<p>We don't expect frontend developers to use a different type of HTML because the backend is written in a different language. Surely it's a bit weird to expect them to use a different templating language.</p>
+<p>Oh, I realise there would be a lot of work to do. Working out a "best of breed" syntax across all the existing templating systems would be difficult. And then you need to work out how each individual programming language would interface with the templates. But isn't it something at least worth investigating?</p>
+

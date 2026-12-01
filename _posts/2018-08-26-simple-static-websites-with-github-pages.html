@@ -1,0 +1,47 @@
+---
+date: 2018-08-26 11:17:07
+header:
+  image: /wp-content/uploads/2018/08/Screenshot-from-2018-08-26-12-14-24.png
+  teaser: /wp-content/uploads/2018/08/Screenshot-from-2018-08-26-12-14-24.png
+layout: single
+permalink: /2018/08/simple-static-websites-with-github-pages.html
+render_with_liquid: false
+title: Simple Static Websites With GitHub Pages
+wordpress_id: 3685
+categories: ["tech"]
+tags: ["github","github pages","static site","tech","web hosting"]
+---
+
+<p>Over the last few months, I've noticed that I've created a few quick and dirty websites using GitHub Pages. And when I mentioned <a href="https://soapdodger.website/">the latest one</a> on Twitter yesterday, a friend asked if I could take the time to explain how I did it. Which, of course, I'm very happy to do.</p>
+<p>https://twitter.com/cpan_author/status/1033315297908932608</p>
+<p>Let's start with a couple of caveats. Firstly, GitHub Pages is a service provided by GitHub (the clue is in the name). If you're not comfortable with the idea of source code control, Git and GitHub then GitHub Pages probably isn't the best place for you to host your simple static websites. Secondly, GitHub Pages were originally introduced to enable Open Source Software projects to have a quick and easy way to create a good-looking website to market their wares. I'm not sure how happy GitHub is that people are using their services to host free websites. So please don't take liberties with their generosity. If you're planning to create a site that will be heavily visited or that you will make a load of money from, then please look elsewhere for hosting.</p>
+<p>With that all out of the way, perhaps I should explain what GitHub Pages are.</p>
+<p><a href="https://help.github.com/articles/what-is-github-pages/">GitHub Pages</a> is a service provided by GitHub which allows you to create simple static websites and host them on GitHub's infrastructure. You can use a static site generator called <a href="https://help.github.com/articles/using-jekyll-as-a-static-site-generator-with-github-pages/">Jekyll</a> to build your website automatically whenever you change your input files or you can use some other system to build your site (including maintaining all the HTML files manually - which I really don't recommend).</p>
+<h2>Our first (very simple) site</h2>
+<p>Each GitHub Pages site is built from a GitHub code repository ("repo" for short), so we'll start by creating a new repo (mine was called <a href="https://github.com/davorg/simple-website/">simple-website</a>). Use whatever workflow you usually prefer to create a new repo and add to it a file called <tt>index.md</tt>. Jekyll works with a text markup system called <a href="https://daringfireball.net/projects/markdown/">Markdown</a>, so you'll need to pick up a bit of that (it's really not hard - which is pretty much why it was created). <a href="https://raw.githubusercontent.com/davorg/simple-website/master/index.md">My file</a> looks like this:</p>
+<pre class="lang:default decode:true"># Simple Test Website
+
+This site is built on [GitHub pages](https://pages.github.com/), so
+the source code is
+[available on GitHub](https://github.com/davorg/simple-website/).
+
+(Made by [@davorg](https://twitter.com/davorg))</pre>
+<p>Once you have committed this file and pushed it back to GitHub, we're ready to turn on GitHub Pages support for your repo. Go to the "settings" page for your repo and scroll down until you find the GitHub Pages section which will look like this:</p>
+<p><a href="https://blog.dave.org.uk/wp-content/uploads/2018/08/Screenshot-from-2018-08-26-11-28-39.png"><img class="size-full wp-image-3691 aligncenter" src="https://blog.dave.org.uk/wp-content/uploads/2018/08/Screenshot-from-2018-08-26-11-28-39.png" alt="" width="753" height="353" /></a></p>
+<p>Change the "source" dropdown to "master branch" and hit save. The section will change to look like this:</p>
+<p><a href="https://blog.dave.org.uk/wp-content/uploads/2018/08/Screenshot-from-2018-08-26-11-31-58.png"><img class="size-full wp-image-3692 aligncenter" src="https://blog.dave.org.uk/wp-content/uploads/2018/08/Screenshot-from-2018-08-26-11-31-58.png" alt="" width="744" height="659" /></a></p>
+<p>You'll see that the information includes a link to your new site. It will be <tt>https://<i>your-github-username</i>.github.io/<i>your-repo-name</i>/</tt>. If you click on that link, you'll see your site. In my case, it looked like this:</p>
+<p><a href="https://blog.dave.org.uk/wp-content/uploads/2018/08/Screenshot-from-2018-08-26-11-46-40.png"><img class="size-full wp-image-3694 aligncenter" src="https://blog.dave.org.uk/wp-content/uploads/2018/08/Screenshot-from-2018-08-26-11-46-40.png" alt="" width="620" height="259" /></a></p>
+<p>That is the default look of a website that is generated from Markdown file by Jekyll. It's certainly simple, but there are ways that we can improve it with very little effort. For a start, we can add a Jekyll theme. That's a button on the GitHub Pages settings. I chose the "Slate" theme and almost immediately, my website changed to look like this:</p>
+<p><a href="https://blog.dave.org.uk/wp-content/uploads/2018/08/Screenshot-from-2018-08-26-11-52-02.png"><img class="size-full wp-image-3695 aligncenter" src="https://blog.dave.org.uk/wp-content/uploads/2018/08/Screenshot-from-2018-08-26-11-52-02.png" alt="" width="684" height="540" /></a></p>
+<p>Notice that the theme has added a few more pieces of information taken from the repo's metadata If you look at your code, you'll see that the theme chooser has simply added a file called <tt>_config.yml</tt> to your repo. That file will become more important if you choose to dig further into Jekyll.</p>
+<p>You'll also see that your GitHub Pages is automatically served over HTTPS - so you get all the security and SEO boosts that brings.</p>
+<p>From here, there are a few ways to go in order to improve our site:</p>
+<ol>
+<li>We can add more pages to the site by adding more Markdown files</li>
+<li>We can dig deeper into <a href="https://jekyllrb.com/">Jekyll</a> and make more use of its features</li>
+<li>We can abandon Jekyll and switch to <a href="https://staticsitegenerators.net/">a different static site generator</a></li>
+<li>We can start to use a custom domain for our website</li>
+</ol>
+<p>I plan to cover some of these options in other articles.</p>
+

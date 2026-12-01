@@ -1,0 +1,211 @@
+---
+date: 2026-04-28 16:33:29
+header:
+  image: /wp-content/uploads/2026/04/ChatGPT-Image-Apr-28-2026-04_20_42-PM.png
+  teaser: /wp-content/uploads/2026/04/ChatGPT-Image-Apr-28-2026-04_20_42-PM.png
+layout: single
+permalink: /2026/04/how-i-cross-post-blog-articles-without-making-it-complicated.html
+render_with_liquid: false
+title: How I Cross-Post Blog Articles (Without Making It Complicated)
+wordpress_id: 4015
+categories: ["blogging"]
+tags: ["content syndication","cross-posting","github pages","rss","seo"]
+---
+
+<p data-start="279" data-end="507">Someone asked me on LinkedIn recently how to cross-post blog content from a <a href="https://docs.github.com/en/pages">GitHub Pages</a> site to places like <a href="https://medium.com/"><span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">Medium</span></span></a>, <a href="https://dev.to/"><span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">dev.to</span></span></a> and <a href="https://linkedin.com/"><span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">LinkedIn</span></span></a>.</p>
+<p data-start="509" data-end="643">I started writing a quick reply and, as often happens, it turned into something longer. So here’s the slightly more organised version.</p>
+<h2 data-section-id="xefues" data-start="645" data-end="670">Two different problems</h2>
+<p data-start="672" data-end="744">There are actually <em data-start="691" data-end="696">two</em> separate things people mean when they ask this.</p>
+<hr data-start="746" data-end="749" />
+<h2 data-section-id="3p5l27" data-start="751" data-end="786">1. Sharing links on social media</h2>
+<p data-start="788" data-end="809">This is the easy one.</p>
+<p data-start="811" data-end="859">When I publish a post, I’ll usually share it by:</p>
+<ul data-start="860" data-end="949">
+<li data-section-id="1wb19pj" data-start="860" data-end="878">pasting the link</li>
+<li data-section-id="70cxy4" data-start="879" data-end="907">adding a short description</li>
+<li data-section-id="rdwq3d" data-start="908" data-end="949">maybe tweaking the wording per platform</li>
+</ul>
+<p data-start="951" data-end="1067">The only slightly technical thing worth doing here is making sure your site has <a href="https://en.wikipedia.org/wiki/Open_Graph_protocol"><strong data-start="1031" data-end="1050">Open Graph tags</strong></a> set up properly.</p>
+<p data-start="1069" data-end="1082">That ensures:</p>
+<ul data-start="1083" data-end="1191">
+<li data-section-id="1rfe6t1" data-start="1083" data-end="1110">the right title appears</li>
+<li data-section-id="yzq37u" data-start="1111" data-end="1144">the right description is used</li>
+<li data-section-id="1m84d2x" data-start="1145" data-end="1191">and, importantly, the right image is shown</li>
+</ul>
+<p data-start="1193" data-end="1283">If you don’t do this, your carefully written post ends up looking like a random bare link.</p>
+<h3 data-section-id="1rjw1ii" data-start="1285" data-end="1320">What about “Share to…” buttons?</h3>
+<p data-start="1322" data-end="1406">Many blogging platforms (and themes) offer “Share to Facebook/LinkedIn/etc.” buttons.</p>
+<p data-start="1408" data-end="1413">They:</p>
+<ul data-start="1414" data-end="1467">
+<li data-section-id="40eubi" data-start="1414" data-end="1444">generate a pre-filled post</li>
+<li data-section-id="10hpavf" data-start="1445" data-end="1467">save a bit of time</li>
+</ul>
+<p data-start="1469" data-end="1631">I don’t tend to use them - I prefer writing a slightly different intro per platform - but they’re perfectly reasonable if you want something quick and consistent.</p>
+<hr data-start="1633" data-end="1636" />
+<h2 data-section-id="179c921" data-start="1638" data-end="1675">2. Reposting the article elsewhere</h2>
+<p data-start="1677" data-end="1716">This is where it gets more interesting.</p>
+<p data-start="1718" data-end="1739">My usual workflow is:</p>
+<ul data-start="1740" data-end="1844">
+<li data-section-id="k85ixy" data-start="1740" data-end="1811">write on my own site (WordPress in my case, but GitHub Pages is fine)</li>
+<li data-section-id="1ikn46b" data-start="1812" data-end="1844">then repost to other platforms</li>
+</ul>
+<p data-start="1846" data-end="1933">The two I use most are Medium and dev.to - and they take slightly different approaches.</p>
+<hr data-start="1935" data-end="1938" />
+<h2 data-section-id="18gkp40" data-start="1940" data-end="1981">First requirement: you need a web feed</h2>
+<p data-start="255" data-end="325">If you want any level of automation, your site needs an RSS/Atom feed.</p>
+<ul data-start="327" data-end="417">
+<li data-section-id="1659kd" data-start="327" data-end="368">WordPress: you get this automatically</li>
+<li data-section-id="1j6udho" data-start="369" data-end="417">GitHub Pages: depends how your site is built</li>
+</ul>
+<p data-start="419" data-end="608">A lot of people use <a href="https://jekyllrb.com/">Jekyll</a> on GitHub Pages (it’s the default and best-supported option), but it’s not the only choice — you can also use other static site generators or even pre-built HTML.</p>
+<p data-start="610" data-end="690"><strong data-start="610" data-end="690">Whichever approach you use, you’ll need to make sure it produces a web feed.</strong></p>
+<h3 data-section-id="1js3qwv" data-start="692" data-end="718">If you’re using Jekyll</h3>
+<p data-start="720" data-end="749">Add the official feed plugin:</p>
+<div class="relative w-full mt-4 mb-1">
+<div class="">
+<div class="relative">
+<div class="h-full min-h-0 min-w-0">
+<div class="h-full min-h-0 min-w-0">
+<div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl">
+<div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback">
+<div class="pointer-events-none absolute inset-x-4 top-12 bottom-4">
+<div class="pointer-events-none sticky z-40 shrink-0 z-1!">
+<div class="sticky bg-token-border-light">
+<pre class="lang:yaml decode:true ">plugins:
+- jekyll-feed</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>GitHub Pages supports this plugin natively, so there’s no extra build step needed.</p>
+<p data-start="873" data-end="912">Your feed will usually be available at:</p>
+<div class="relative w-full mt-4 mb-1">
+<div class="">
+<div class="relative">
+<div class="h-full min-h-0 min-w-0">
+<div class="h-full min-h-0 min-w-0">
+<div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl">
+<div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback">
+<div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1">
+<pre class="lang:default decode:true ">/feed.xml</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<h3>If you’re using something else</h3>
+<p data-start="969" data-end="1051">Most static site generators (<a href="https://gohugo.io/">Hugo</a>, <a href="https://www.11ty.dev/">Eleventy</a>, <a href="https://astro.build/">Astro</a>, etc.) can generate feeds, but:</p>
+<ul data-start="1052" data-end="1118">
+<li data-section-id="2i58dl" data-start="1052" data-end="1089">it’s often not enabled by default</li>
+<li data-section-id="f2f3rv" data-start="1090" data-end="1118">the configuration varies</li>
+</ul>
+<p data-start="1120" data-end="1138">So you’ll need to:</p>
+<ul data-start="1139" data-end="1246">
+<li data-section-id="fw2jrr" data-start="1139" data-end="1180">check the documentation for your tool</li>
+<li data-section-id="1qvq211" data-start="1181" data-end="1215">enable or add a feed generator</li>
+<li data-section-id="17p0k8o" data-start="1216" data-end="1246">confirm the feed URL works</li>
+</ul>
+<p data-start="1248" data-end="1342">That feed is what tools like <span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">dev.to</span></span> use to discover your posts.</p>
+<hr data-start="2477" data-end="2480" />
+<h2 data-section-id="12zf2f0" data-start="2482" data-end="2509">Medium: “Import a story”</h2>
+<p data-start="2511" data-end="2589"><span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">Medium</span></span> has a built-in <em data-start="2564" data-end="2580">Import a story</em> feature.</p>
+<p data-start="2591" data-end="2640">You give it the URL of your original post and it:</p>
+<ul data-start="2641" data-end="2730">
+<li data-section-id="16qvo3t" data-start="2641" data-end="2665">pulls in the content</li>
+<li data-section-id="cdqsr9" data-start="2666" data-end="2691">recreates the article</li>
+<li data-section-id="1sjp4o4" data-start="2692" data-end="2730">lets you edit it before publishing</li>
+</ul>
+<p data-start="2732" data-end="2759">It works surprisingly well.</p>
+<p data-start="2732" data-end="2759">The only slight downside is that it always takes me a few minutes to find the option. It's on <a href="https://medium.com/me/stories">your Stories page</a> (when you're logged in). Look for the big button in the top right corner.</p>
+<hr data-start="2761" data-end="2764" />
+<h2 data-section-id="oj7yi4" data-start="2766" data-end="2797">dev.to: RSS-based automation</h2>
+<p data-start="2799" data-end="2867"><span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">dev.to</span></span> does something a bit cleverer.</p>
+<p data-start="2869" data-end="2877">You can:</p>
+<ul data-start="2878" data-end="2982">
+<li data-section-id="1f0btmd" data-start="2878" data-end="2912">point it at your RSS/Atom feed</li>
+<li data-section-id="17l1xbz" data-start="2913" data-end="2982">and it will automatically create <strong data-start="2948" data-end="2963">draft posts</strong> for new articles</li>
+</ul>
+<p data-start="2984" data-end="3012">A few notes from experience:</p>
+<ul data-start="3013" data-end="3155">
+<li data-section-id="uffbfp" data-start="3013" data-end="3061">it can take a few hours for drafts to appear</li>
+<li data-section-id="eo40d" data-start="3062" data-end="3092">formatting is usually good but you'll probably want to tweak it a bit</li>
+<li data-section-id="z1dt9h" data-start="3093" data-end="3155">it often misses the <em data-start="3115" data-end="3131">featured image</em>, so I add that manually</li>
+</ul>
+<hr data-start="3157" data-end="3160" />
+<h2 data-section-id="ybmf36" data-start="3162" data-end="3205">The really important bit: canonical URLs</h2>
+<p data-start="3207" data-end="3246">This is the part that many people miss.</p>
+<p data-start="3248" data-end="3358">When you repost content, you are technically creating <strong data-start="3302" data-end="3323">duplicate content</strong> - which search engines don’t love.</p>
+<p data-start="3360" data-end="3368">However…</p>
+<p data-start="3370" data-end="3409">If you use the <em data-start="3385" data-end="3395">official</em> import tools:</p>
+<ul data-start="3410" data-end="3431">
+<li data-section-id="bkovth" data-start="3410" data-end="3420">Medium</li>
+<li data-section-id="1tqniga" data-start="3421" data-end="3431">dev.to</li>
+</ul>
+<p data-start="3433" data-end="3496">…they both add a <strong data-start="3450" data-end="3468">canonical link</strong> back to your original post.</p>
+<p data-start="3498" data-end="3530">That’s the equivalent of saying:</p>
+<blockquote data-start="3532" data-end="3612">
+<p data-start="3534" data-end="3612">“This content originally lives over here - treat that as the primary version.”</p>
+</blockquote>
+<p data-start="3614" data-end="3626">Which means:</p>
+<ul data-start="3627" data-end="3714">
+<li data-section-id="9ov83d" data-start="3627" data-end="3670">your original site gets the SEO benefit</li>
+<li data-section-id="yxlibd" data-start="3671" data-end="3714">you don’t get penalised for duplication</li>
+</ul>
+<p data-start="3716" data-end="3830">If you’re manually copying and pasting, you need to be careful about this - or at least be aware of the trade-off.</p>
+<hr data-start="3832" data-end="3835" />
+<h2 data-section-id="1ortoe3" data-start="3837" data-end="3860">What about LinkedIn?</h2>
+<p data-start="3862" data-end="3919"><span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">LinkedIn</span></span> is a bit different.</p>
+<p data-start="3921" data-end="3976">As far as I’m aware, there isn’t a clean equivalent of:</p>
+<ul data-start="3977" data-end="4033">
+<li data-section-id="1jn8fp6" data-start="3977" data-end="4001">Medium’s import tool</li>
+<li data-section-id="qmfkep" data-start="4002" data-end="4033">or dev.to’s RSS integration</li>
+</ul>
+<p data-start="4035" data-end="4116">It’s worth checking - platforms change - but I haven’t found anything comparable.</p>
+<p data-start="4118" data-end="4136">So my approach is:</p>
+<ul data-start="4137" data-end="4192">
+<li data-section-id="15l61vu" data-start="4137" data-end="4162">write a short summary</li>
+<li data-section-id="d6t1aj" data-start="4163" data-end="4192">link to the original post</li>
+</ul>
+<p data-start="4194" data-end="4247">That also tends to fit LinkedIn better as a platform.</p>
+<p data-start="4194" data-end="4247">I’ve seen various guides suggesting ways to automate LinkedIn reposting, but many of them rely on long-dead platforms or brittle integrations. As far as I can tell, there’s no clean, supported equivalent of Medium’s import tool or dev.to’s RSS integration. These days, I treat LinkedIn as a place to <em data-start="1972" data-end="1981">promote</em> posts rather than republish them.</p>
+<hr data-start="4249" data-end="4252" />
+<h2 data-section-id="12zagmn" data-start="4254" data-end="4282">Is any of this automated?</h2>
+<p data-start="4284" data-end="4311">A bit, but not completely.</p>
+<ul data-start="4313" data-end="4415">
+<li data-section-id="1l3g6hu" data-start="4313" data-end="4353">Medium: semi-automated (import tool)</li>
+<li data-section-id="4cmpnh" data-start="4354" data-end="4394">dev.to: semi-automated (RSS → draft)</li>
+<li data-section-id="6s3wby" data-start="4395" data-end="4415">LinkedIn: manual</li>
+</ul>
+<p data-start="4417" data-end="4484">You <em data-start="4421" data-end="4428">could</em> build a fully automated pipeline with APIs and scripts.</p>
+<p data-start="4486" data-end="4502">But in practice:</p>
+<ul data-start="4503" data-end="4612">
+<li data-section-id="fin47n" data-start="4503" data-end="4549">a small amount of manual editing is useful</li>
+<li data-section-id="1h1b5fy" data-start="4550" data-end="4612">each platform benefits from slightly different positioning</li>
+</ul>
+<p data-start="4614" data-end="4649">So I don’t try to over-automate it.</p>
+<hr data-start="4651" data-end="4654" />
+<h2 data-section-id="k032dl" data-start="4656" data-end="4671">The takeaway</h2>
+<p data-start="4673" data-end="4733">There’s no standard protocol for cross-posting blog content.</p>
+<p data-start="4735" data-end="4761">What you actually have is:</p>
+<ul data-start="4762" data-end="4855">
+<li data-section-id="2q48p7" data-start="4762" data-end="4797">a few helpful platform features</li>
+<li data-section-id="17krv7i" data-start="4798" data-end="4827">a bit of light automation</li>
+<li data-section-id="1qx79qi" data-start="4828" data-end="4855">and some copy-and-paste</li>
+</ul>
+<p data-start="4857" data-end="4897">And honestly, that works perfectly well.</p>
+<p data-start="4857" data-end="4897">Like most things on the web, there’s no single ‘right’ way to do this — just a collection of tools that mostly work if you don’t try to be too clever.</p>
+<hr />
+<p data-start="815" data-end="936">If you’d like help building this kind of thing without overcomplicating it, there’s a brief overview of what I do here:</p>
+<ul>
+<li data-start="943" data-end="978"><a class="decorated-link" href="https://davecross.co.uk/services/" target="_new" rel="noopener" data-start="945" data-end="978">https://davecross.co.uk/services/</a></li>
+</ul>
+

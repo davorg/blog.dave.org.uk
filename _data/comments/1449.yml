@@ -1,0 +1,43 @@
+---
+- author: http://openid.aol.com/mintywalker
+  content: This ought to give you a good start:<a href="http://www.google.com/search?q=site:politics.guardian.co.uk+inurl:person&filter=0"
+    rel="nofollow">http://www.google.com/search?q=site:politics.guardian.co.uk+inurl:person&filter=0</a>not
+    least, because the first result is an a-z listing of all the mps<a href="http://www.google.com/search?q=site%3Anews.bbc.co.uk+inurl%3Ampdb"
+    rel="nofollow">http://www.google.com/search?q=site%3Anews.bbc.co.uk+inurl%3Ampdb</a>
+  date: 2008-06-16 13:33:28
+  depth: 0
+  id: 2435
+  parent: 0
+  url: ''
+- author: http://www.dracos.co.uk/openid/
+  content: 'You called? Firstly, there are 646 MPs :-)TheyWorkForYou already offers
+    postcode to MP/constituency lookup via its API: <a href="http://www.theyworkforyou.com/api/docs/getMP"
+    rel="nofollow">http://www.theyworkforyou.com/api/docs/getMP</a>It also already
+    has all the Guardian/BBC data in various XML files/databases mapping their ID
+    numbers - I''d have a look around in <a href="http://ukparse.kforge.net/svn/parlparse/members/"
+    rel="nofollow">http://ukparse.kforge.net/svn/parlparse/members/</a> or try the
+    getMPInfo API call. We have some, but not all, MP website information in websites.xml
+    - improving that would be good!Sadly it''s not as simple as taking name and constituency
+    for TWFY URLs, e.g. Lady Hermon isn''t listed under her actual name of Sylvia
+    Hermon - this is because she is listed as Lady Hermon in Hansard.Wikipedia''s
+    external links section on MP pages might be a good place to get some links from
+    programatically? :)P.S. Without JavaScript, I enter all this text, click Submit
+    and just get told "Invalid request" :('
+  date: 2008-06-16 13:51:57
+  depth: 0
+  id: 2436
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: This is why I love the internet. Within minutes I get one really useful
+    answer and not long afterwards I get another, even better, one.Thanks to both
+    of you. I'll certainly be playing with these suggestions this evening.The "649"
+    was a typo... honestly. I do really know how many MPs there are in the House of
+    Commons.And, hopefully, the comment submission error is due to the fact that this
+    is a beta version of Movable Type. I should really update it to the newest release
+    candidate.
+  date: 2008-06-16 15:28:45
+  depth: 0
+  id: 2437
+  parent: 0
+  url: http://dave.org.uk

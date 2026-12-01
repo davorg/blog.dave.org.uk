@@ -1,0 +1,13 @@
+---
+- author: Simon Rumble
+  content: "Oh it's far worse than that.  The studios put their faith in all kinds
+    of security theatre.  For example, the location where the raw uncompressed, un-DRMed
+    files are stored has to have, get this, thumbprint scanner-secured doors. Cos
+    there's no way to fool those, oh no.  And physical security is all important.\r\n\r\nIf
+    you build a DRM-decoding piece of hardware, the studios require you to send them
+    a manifest of chip serial numbers for some reason."
+  date: 2011-12-01 20:46:55
+  depth: 0
+  id: 7444
+  parent: 0
+  url: http://www.rumble.net/

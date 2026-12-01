@@ -1,0 +1,11 @@
+---
+- author: thegreatgonzo
+  content: I would offer you some code to generate some maps like this using tags
+    and geocoding on flickr, but it is a particularly ugly piece of PHP and serously
+    needs an overhaul. If nothing else it is at least one version of the google maps
+    API behind.
+  date: 2008-05-22 15:55:58
+  depth: 0
+  id: 2429
+  parent: 0
+  url: ''

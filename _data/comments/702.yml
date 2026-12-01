@@ -1,0 +1,42 @@
+---
+- author: Ian Howlett
+  content: I would slightly refine this argument to say "know your audience". A friend
+    of mine had a website done which doesn't work on the Apple Mac, which is a disaster
+    since it's a site for creative types who happen to use Macs, so they make up a
+    large part of her target audience. On the other hand, if you know for some reason
+    that your audience will be overwhelmingly using IE, it may well not make commercial
+    sense to do full browser testing.
+  date: 2005-06-23 13:25:25
+  depth: 0
+  id: 1415
+  parent: 0
+  url: ''
+- author: Rich
+  content: I remain astounded that developers actually write for IE, as opposed to
+    writing for W3.org's standards. What can Firefox (and co) do but adhere to the
+    laid out standards set for web design? If I ever hear that complaint in regards
+    to Firefox (that it doesn't render a page properly), I point out that this is
+    due to the page being written for IE users, not correctly.
+  date: 2005-06-25 01:01:47
+  depth: 0
+  id: 1416
+  parent: 0
+  url: http://rich.secondborn.co.uk
+- author: SciVisum_Deri
+  content: I was happy overall with the tone that the BBC pitched for their write
+    up - it focused on the benefits of designing to standards:<p>"... Web developers
+    who create code around the web standards recommended by the World Wide Web stand
+    to gain more than just..."<p>And if you look at our original <a href="http://www.scivisum.co.uk/press-releases/200506_Firefox_Web_Test_Study.htm"
+    rel="nofollow">SciVisum Firefox Study 2005</a> release, we also included some
+    sensible advice for designers to start with standards based browsers and only
+    tweak at the end of development, for IE and any other curiosities.<p>As <a href="http://www.scivisum.co.uk/services.htm"
+    rel="nofollow">web  site testing</a> people, we find a host of ways that organisations
+    leave their visitors high and dry - browser compatibility is just one of many.<p>Hopefully
+    Microsoft will release a fully standards compliant IE7 and the lost productivity
+    of browser incompatibility will go away for good...here's to wishful thinking!<p>Deri<br
+    />www.scivisum.co.uk <br />Web application testers</p></p></p></p></p>
+  date: 2005-06-27 11:31:59
+  depth: 0
+  id: 1417
+  parent: 0
+  url: ''

@@ -1,0 +1,27 @@
+---
+- author: http://openid.aol.com/mintywalker
+  content: Just for comparison sake, here is a theoretical model for something akin
+    to rsync.net, but running on Amazon S3.<a href="http://notes.minty.org/cgi-bin/wiki.pl?Offsite_Rsync_Backups_Using_Amazon_S3"
+    rel="nofollow">http://notes.minty.org/cgi-bin/wiki.pl?Offsite_Rsync_Backups_Using_Amazon_S3</a>
+  date: 2008-02-21 13:59:53
+  depth: 0
+  id: 2404
+  parent: 0
+  url: ''
+- author: jonah
+  content: Hi Dave, apologies in advance in the likely case that you're already aware
+    of this, but I thought that this looked pretty nifty for the hardware side of
+    a backup system:<a href="http://ihnatko.com/index.php/2008/02/18/sun-times-drobo-and-droboshare/"
+    rel="nofollow">http://ihnatko.com/index.php/2008/02/18/sun-times-drobo-and-droboshare/</a>
+  date: 2008-02-22 13:10:35
+  depth: 0
+  id: 2405
+  parent: 0
+  url: ''
+- author: jonah
+  content: Durr - just noticed that you're looking at OFFSITE backup solutions. Sorry.
+  date: 2008-02-22 13:37:12
+  depth: 0
+  id: 2406
+  parent: 0
+  url: ''

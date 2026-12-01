@@ -1,0 +1,24 @@
+---
+comments: true
+date: 2009-03-27 13:31:34
+layout: single
+permalink: /2009/03/simpler-facebook-urls.html
+render_with_liquid: false
+title: Simpler Facebook URLs
+wordpress_comments: 1
+wordpress_id: 1519
+categories: ["tech"]
+tags: ["facebook url web tech"]
+---
+
+<p>Love it or loathe it, Facebook is the biggest social network on the planet right now. Of course it will be overtaken by something else at some (unspecified) point in the future. But currently if someone wants to link with me on a social network then the chances are that it will be Facebook.</p>
+<p>The problem with Facebook[1] is that their URLs are horrible. If I want to send you the address of my Facebook profile then it's <a href="http://www.facebook.com/profile.php?id=581570410">http://www.facebook.com/profile.php?id=581570410</a> - which isn't exactly memorable. And everyone else will also have an equally difficult to remember URL. It would be nice if I could have http://www.facebook.com/davorg or http://www.facebook.com/dave_cross but that would quickly run into problems with name clashes (I often join social networks that I'm not particularly interested in just to grab the 'davorg' username in case I want to use it later).</p>
+<p>So what can we do to make it easier to swap Facebook addresses with each other. We can't change Facebook's URL structure. But many of us do have domains that we can control. So here's what I did.</p>
+<p>I've set up a redirection in my domain so that the URL <a href="http://www.facebook.com/profile.php?id=581570410">http://dave.org.uk/facebook</a> will send you to my Facebook profile. For those of you that aren't familar with Apache's redirection feature, I did that by creating a .htaccess file in the top level of my web server's document root and putting in it this line:</p>
+<p><tt>RedirectPermanent /facebook&nbsp;&nbsp;&nbsp;&nbsp; http://www.facebook.com/profile.php?id=581570410</tt></p>
+<p>Actually, as many of the people I want to share it with are Perl programmers and Perl programmers hate excessive typing, I also added this line:</p>
+<p><tt>RedirectPermanent /fb&nbsp;&nbsp; http://www.facebook.com/profile.php?id=581570410</tt></p>
+<p>Now it's easy to share my Facebook address with anyone else. I've just replaced a hard to remember URL with one that is I'm far more likely to remember. It's a bit like using a service like <a href="http://tinyurl.com/">TinyURL</a> to shorten a URL and giving it a memorable name.</p>
+<p>Now, I'm wondering if there's any mileage in a specialised "name to Facebook" directory service.</p>
+<p>[1] Ok, strictly speaking <b>one</b> of the problems with Facebook...</p>
+

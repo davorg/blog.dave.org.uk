@@ -1,0 +1,24 @@
+---
+date: 2009-04-21 13:19:39
+layout: single
+permalink: /2009/04/twitter-supports-oauth.html
+render_with_liquid: false
+title: Twitter Supports OAuth
+wordpress_id: 1521
+categories: ["tech"]
+tags: ["authentication","oauth","passwords","twitter"]
+---
+
+<p>I've been seeing various announcements and trials over the last few weeks, but it seems that the wait is over and <a href="http://apiwiki.twitter.com/OAuth-FAQ">Twitter finally officially supports OAuth</a>. This means that there is no longer any reason for third party web sites to store your Twitter password if they want to interact with Twitter on your behalf. This closes a security hole that I've been <a href="http://blog.dave.org.uk/2008/12/twitter-and-passwords.html">going on about for months</a>.</p>
+<p>Well, except, the security hole hasn't actually been closed. The third party applications still have the option to use the old authorisation mechanism. It wouldn't, of course, be fair for Twitter to force all of the third party applications to change their authorisation code overnight. Twitter say:</p>
+<blockquote><p>There is no requirement to move to OAuth at this time. If/When a date is set for the deprecation of Basic Auth we will publish a notice on the API Development Talk. We will not set a date for deprecation until several outstanding issues have been resolved. When we do set a date we plan to provide at least six months to transition.</p></blockquote>
+<p>So you can still use the old, and broken, authorisation mechanism. But over the coming days and weeks we should see fewer and fewer applications using it. And there's no excuse at all for new applications to use it.</p>
+<p>I'm looking forward to using some of the Twitter add-ons that I've been avoiding for security reasons. I've already turned on <a href="http://twitterfeed.com/">Twitterfeed</a> (which, as far as I can see, was one of the first applications to make the switch) and I'm planning to take closer look at <a href="http://ping.fm/">Ping.fm</a> just as soon as they switch over.</p>
+<p>As a user of these applications there are a couple of things that you can do.</p>
+<ol>
+<li>Check the services that you are using to see if they have switched to using OAuth. You'll know if they have as you'll know longer be prompted to enter your username and password. Instead you'll be shown a page on the Twitter site and asked to authenticate the application to interact with Twitter on your behalf.</li>
+<li>If your services have switched to using OAuth then do what ever you need to do in order to stop using the old mechanism. I can't really explain what form that might take as I've never had to do it. Then change your Twitter password so that your current password isn't still in someone's database in plain text.</li>
+<li>If services that you use haven't switched to using OAuth yet, then give the developers a gentle prod and tell them that you'll be far happier using their service once they've made the change. Maybe even tell them that you'll stop using their service <em>until</em> they've made the switch.</li>
+</ol>
+<p>I've been quite harsh in my criticism of Twitter for encouraging this horrible antipattern to become so acceptable across the internet. I still think that it was a terrible design decision on their part and that they have taken longer than necessary to respond to the criticism they have received from several people. But I'm glad that they've now introduced OAuth and I hope that we can all do all we can to assign the old-style authenication to the dustbin of history as soon as possible.</p>
+

@@ -1,0 +1,20 @@
+---
+date: 2007-02-19 20:17:37
+layout: single
+permalink: /2007/02/so-close-and-ye.html
+render_with_liquid: false
+title: So Close, And Yet...
+wordpress_id: 1209
+categories: ["tech"]
+---
+
+<p>Sometimes people make a real effort to follow the <a href="http://blog.dave.org.uk/archives/000873.html">basic rules of bulk email</a> only to fall at the last hurdle.</p>
+<p>I've just got a bulk email from <a href="http://prospectmsl.com/">Prospect</a> (no, I'd never heard of them either, I wonder when I signed up for their mailings). As is usual with these things, they really want you to read the HTML version. But they do bother to attach a plain text version for luddites like me. And they do include within that plain text version a link so you can read the full HTML version on their web site.</p>
+<p>Or... at least... they think they do. Actually, what the text version contains is this text:</p>
+<blockquote><p>If you can not see this email please follow this link</p></blockquote>
+<p>And that's it. There's no link to follow.</p>
+<p>A quick look at the HTML version reveals what has happened. The HTML version contains this:</p>
+<blockquote><p>If you can not see this email please follow this &lt;a href="...">link&lt;/a></p></blockquote>
+<p>But to create the plain text version they have passed the HTML version through some kind of HTML stripper. And that has removed the tag. Leaving them with plain text that is meaningless. So whilst they've tried to help the non-HTML-reading luddites, they've ended up potentially confusing them.</p>
+<p>I bet they paid some bulk mail company a lot of money to handle this mailing for them. And I bet someone in Prospect raised the question of plain text versions. And I bet the bulk mailers said "sure, we have code that handles that". But it didn't. So I hope someone in the bulk mail company gets in a lot of trouble.</p>
+

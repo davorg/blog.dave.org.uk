@@ -1,0 +1,73 @@
+---
+- author: Jericho Jones
+  content: I had a look and they do pop-unders not pop-ups. I don't mind those. I
+    think you are being over vexed on this issue Dave and perhaps you should give
+    both sides of the debate you are having. If it was my site, one I needed to pay
+    for to keep it going I'd have no problem with taking ads. Blimey, these are small
+    fry to the dominance of Google and its SuperCorp it's building. They are who I'm
+    worried about. Them and eBay. These media owners I'll be beholden to in many ways
+    in teh future and they'll know my browsing habits inside out. I think you need
+    to concentrate on the bigger fish.
+  date: 2005-09-13 17:59:55
+  depth: 0
+  id: 1544
+  parent: 0
+  url: ''
+- author: Aristotle Pagaltzis
+  content: <p>There is a realistic problem with your line of reasoning that, unfortunately,
+    marketroids predictably like to emphasise:</p><p>If the browser comes with a popup
+    blocker built in, and you didn&#8217;t download it with full awareness that it
+    would provide such a feature and have it enabled by default, you didn&#8217;t
+    make a conscious choice to avoid popups.</p><p>Of course, right now, that covers
+    a minority of the demographic. But if better browsers became standard, it could
+    well be a significant portion. Unfortunately, with regard to media in general,
+    and especially with regard to computers, many people have a very passive, disempowered
+    mindset. They won&#8217;t look for solutions to annoyances, even though they would
+    readily abandon the medium entirely once it became too painful.</p><p>I don&#8217;t
+    know what to do here. Maybe the browser should bring up a dialog the first time
+    you run it and explicitly ask your permission for blocking popups, so this argument
+    would be preempted.</p>
+  date: 2005-09-13 20:11:50
+  depth: 0
+  id: 1545
+  parent: 0
+  url: http://plasmasturm.org/
+- author: Dave Cross
+  content: Jericho,I'm not sure that I see a difference between popups and pop-unders.
+    Ok, so I know what the difference is, but I don't see that it matters. Sure, pop-unders
+    are less visible than popups, but they are still there and still need to be closed
+    down individually. And they're sneaky. It's like the advertiser is saying "well
+    we want you to read this, but we know you're not going to want to so we'll just
+    hide it for you to find later."Aristotle,The default installation for Firefox
+    <i>does</i> warn people when it blocks a popup and it's simple enough to change
+    the configuration so it stops blocking them. I think that the problem is that
+    whilst most people don't think about popups, if you were to ask them if they wanted
+    them blocked then they would say "hell, yes" so although Firefox makes it easy
+    to unblock popups, very few people ever do it.
+  date: 2005-09-14 09:22:46
+  depth: 0
+  id: 1546
+  parent: 0
+  url: http://dave.org.uk
+- author: Dave Cross
+  content: Oh, and the other side of the discussion I'm having seems to boil down
+    to "the popups must get through" and "the web needs advertising revenue". Of course,
+    I don't disagree with the second of those statements at all (witness the Google
+    ads on this site).I'd post a link to the archives, but they don't seem to be online
+    anywhere.
+  date: 2005-09-14 09:25:41
+  depth: 0
+  id: 1547
+  parent: 0
+  url: http://dave.org.uk
+- author: Aristotle Pagaltzis
+  content: <p>Hah, I totally forgot that &#8220;blocked popups&#8221; bar. That tears
+    down most of the argument.</p><p>And <em>of course</em> I expect most people will
+    say &#8220;hell yes&#8221; &#8211; it&#8217;d just be nice if they had to do so
+    explicitly, to shut up the marketroids with their &#8220;well maybe they did want
+    the ads&#8221; stance.</p>
+  date: 2005-09-14 14:28:45
+  depth: 0
+  id: 1548
+  parent: 0
+  url: http://plasmasturm.org/

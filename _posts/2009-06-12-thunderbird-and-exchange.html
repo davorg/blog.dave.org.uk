@@ -1,0 +1,23 @@
+---
+comments: true
+date: 2009-06-12 13:18:22
+layout: single
+permalink: /2009/06/thunderbird-and-exchange.html
+render_with_liquid: false
+title: Thunderbird and Exchange
+wordpress_comments: 3
+wordpress_id: 1537
+categories: ["tech"]
+tags: ["calendar","exchange","google","lightning","outlook","provider","sync","tech","thunderbird"]
+---
+
+<p>This morning a friend was complaining on Twitter about using <a href="http://en.wikipedia.org/wiki/Evolution_%28software%29">Evolution</a> on Linux to talk to his company's <a href="http://en.wikipedia.org/wiki/Microsoft_Exchange_Server">Exchange</a> server. Evolution is the default answer to the question "how do I talk to Exchange from Linux", but my past experience has been much like my friend's - it's really not a very good answer.</p>
+<p>I suggested <a href="http://en.wikipedia.org/wiki/Mozilla_Thunderbird">Thunderbird</a> to him. In my opinion, Thunderbird is the best email program out there. It's been my email program of choice for several years. It will happily work with Exchange to receive and send email. Googling for "<a href="http://www.google.ie/search?q=thunderbird+exchange">thunderbird exchange</a>" will bring back lots of useful results.</p>
+<p>But Exchange isn't just about email. There's a whole calendaring system there too. Evolution supports that, but (by default) Thunderbird doesn't. There is, however, a way to get your Exchange calendar into Thunderbird using a rather circuitous route. Here's how I do it.</p>
+<p>Firstly, you need the <a href="http://www.mozilla.org/projects/calendar/lightning/">Lightning add-on</a> for Thunderbird. Lightning adds calendar features to Thunderbird. You can create events and get alerts when they are about to happen. You can even subscribe to external calendars as long as they are in <a href="http://en.wikipedia.org/wiki/ICalendar">a standard format</a>. Unfortunately, Exchange calendars aren't in standard formats. So we need some kind of intermediary.</p>
+<p>The intermediary I use is <a href="http://www.google.com/calendar/">Google Calendar</a>. In fact I use Google Calendar as my definitive calendar. Every other calendar application I use reads from or writes to my Google Calendar. And Thunderbird (or, rather, Lightning) is one of the applications that interacts with it. Google Calendar writes calendars in the correct standard format, so Lightning will read a Google Calendar out of the box. But we can get cleverer than that using another Thunderbird add-on called <a href="https://addons.mozilla.org/en-US/thunderbird/addon/4631">Provider</a>. Once Provider is installed, communication between Lightning and Google Calendar becomes two-way. I can add events either in Lightning or in Google Calendar and they will turn up in both.</p>
+<p>There's one final step. We need to synchronise our Exchange calendar with Google Calendar. And Google have a product that does just that. It's called <a href="http://www.google.com/support/calendar/bin/answer.py?answer=98563">Google Calendar Sync</a>. With this installed, your Exchange calendar is automatically synchronised with Google Calendar regularly. So now we can edit our calendar anywhere and the new or updated events will show up in all of our calendars. I've even noticed that invitations to events from other Exchange users show up in Lightning - but I haven't tried replying from there yet.</p>
+<p>There are two things I don't like about Google Calendar Sync. Firstly, it has to be running on a PC running Windows which is connected to your Exchange Server. So it's not a solution that will work whilst you're (for example) out of the office with your office PC switched off. Secondly, it will only sync with your main Google Calendar. I would have liked to have a separate calendar for work events (and it's only work events that come from my Exchange calendar), but that doesn't seem to be supported yet.</p>
+<p>And there are a couple of caveats with Lightning and Provider. If you're using a Beta test version of Thunderbird 3 then the standard Lightning and Provider downloads don't work with it. There are <a href="http://ftp.mozilla.org/pub/mozilla.org/calendar/lightning/nightly/latest-trunk/">nightly builds of them both</a> available, and the version of Lightning that I tried worked fine but Provider still didn't seem to work. I expect that situation to change quickly over the next few weeks as the Thunderbird 3 launch gets closer.</p>
+<p>A year ago I was really disorganised. I never knew what I was supposed to be doing. Settling on Google Calendar as a definitive place to plan my life was a really good idea. At least now, I know which meetings I'm missing.</p>
+

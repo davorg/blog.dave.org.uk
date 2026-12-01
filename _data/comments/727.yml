@@ -1,0 +1,54 @@
+---
+- author: Philip Newton
+  content: <p>I presume this means that <a href="http://www.livejournal.com/userinfo.bml?user=davorg_full"
+    rel="nofollow">the LiveJournal syndicated account 'davorg_full'</a> should be
+    changed to feed not from <a href="http://dave.org.uk/blog/full.rdf" rel="nofollow"><a
+    href="http://dave.org.uk/blog/full.rdf" rel="nofollow">http://dave.org.uk/blog/full.rdf</a></a>
+    but from <a href="http://blog.dave.org.uk/index.rdf" rel="nofollow"><a href="http://blog.dave.org.uk/index.rdf"
+    rel="nofollow">http://blog.dave.org.uk/index.rdf</a></a> or <a href="http://blog.dave.org.uk/atom.xml."
+    rel="nofollow"><a href="http://blog.dave.org.uk/atom.xml." rel="nofollow">http://blog.dave.org.uk/atom.xml.</a></a></p>
+    <p>I'd prefer not to trust LiveJournal to do the right thing and follow HTTP redirects,
+    or whatever it is you're going to put in place for people going to the old URL,
+    and instead have LiveJournal explicitly update the URL to point to either the
+    new RSS feed or the new Atom feed. (Either should be fine, I think, so presumably
+    Atom if you think that's better.)</p> <p>If you agree with this suggestion, I
+    suggest you do arrange for the change by contacting support@livejournal.com and
+    asking for the syndicated account's URL to be changed; if you like, though, I
+    can do it.</p>
+  date: 2005-07-19 14:57:31
+  depth: 0
+  id: 1446
+  parent: 0
+  url: http://pne.livejournal.com/
+- author: Dave Cross
+  content: Yes, I agreed that this is a good idea and I'll do it this evening.And
+    incidently, I don't think that Atom is better than RSS 1.0. I think that Atom
+    makes RSS 2.0 obsolete, but that RSS 1.0 is still far superior to either of them.
+  date: 2005-07-19 15:08:21
+  depth: 0
+  id: 1447
+  parent: 0
+  url: http://dave.org.uk
+- author: Philip Newton
+  content: <p>Ah, then I didn't read closely enough. I'll see which URL you end up
+    asking them to change it to, then.</p>
+  date: 2005-07-19 20:53:55
+  depth: 0
+  id: 1448
+  parent: 0
+  url: http://pne.livejournal.com/
+- author: Aristotle Pagaltzis
+  content: <p>You probably want RSS 1.1 these days, not 1.0. :-)</p><p>And well, RSS
+    1.x might be better for cases where you need/want RDF, and if you are actually
+    reading it using an RDF parser. But only the tiniest minority of aggregators actually
+    do that; most of them treat RSS 1.x as any old XML document.</p><p>Even so, Atom
+    has a specified, if informal translation to RDF, and a well-specified extension
+    model. So you need RSS 1.x only if you want to do really far out triplet stuff.</p><p>But
+    anyway, yeah. We can finally get rid of that abortion of a format called RSS 2.0.
+    *clap* *clap* for removing those feeds.</p><p>I&#8217;ll be updating to Atom 1.0
+    (from 0.3) very soon, as well.</p>
+  date: 2005-07-20 07:26:22
+  depth: 0
+  id: 1449
+  parent: 0
+  url: http://plasmasturm.org/

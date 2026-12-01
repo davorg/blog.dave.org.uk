@@ -1,0 +1,38 @@
+---
+comments: true
+date: 2025-03-16 16:36:54
+header:
+  image: /wp-content/uploads/2025/03/Screenshot-2025-03-16-163505.png
+  teaser: /wp-content/uploads/2025/03/Screenshot-2025-03-16-163505.png
+layout: single
+permalink: /2025/03/how-i-build-websites-in-2025.html
+render_with_liquid: false
+title: How I build websites in 2025
+wordpress_comments: 2
+wordpress_id: 3955
+categories: ["web"]
+tags: ["tech tools","web development","website building"]
+---
+
+<p>I built and launched <a href="https://websiteguide.davecross.co.uk/">a new website</a> yesterday. It wasn't what I planned to do, but the idea popped into my head while I was drinking my morning coffee on Clapham Common and it seemed to be the kind of thing I could complete in a day - so I decided to put my original plans on hold and built it instead.</p>
+<p>The website is aimed at small business owners who think they need a website (or want to update their existing one) but who know next to nothing about web development and can easily fall prey to the many cowboy website companies that seem to dominate the "making websites for small companies" section of our industries. The site is structured around a number of questions you can ask a potential website builder to try and weed out the dodgier elements.</p>
+<p>I'm not really in that sector of our industry. But while writing the content for that site, it occurred to me that some people might be interested in the tools I use to build sites like this.</p>
+<h2>Content</h2>
+<p>I generally build websites about topics that I'm interested in and, therefore, know a fair bit about. But I probably don't know everything about these subjects. So I'll certainly brainstorm some ideas with ChatGPT. And, once I've written something, I'll usually run it through ChatGPT again to proofread it. I consider myself a pretty good writer, but it's embarrassing how often ChatGPT catches obvious errors.</p>
+<p>I've used DALL-E (via ChatGPT) for a lot of image generation. This weekend, I subscribed to <a href="https://www.midjourney.com/">Midjourney</a> because I heard it was better at generating images that include text. So far, that seems to be accurate.</p>
+<h2>Technology</h2>
+<p>I don't write much raw HTML these days. I'll generally write in Markdown and use a static site generator to turn that into a real website. This weekend I took the easy route and used <a href="https://jekyllrb.com/">Jekyll</a> with the <a href="https://mmistakes.github.io/minimal-mistakes/">Minimal Mistakes</a> theme. Honestly, I don't love Jekyll, but it integrates well with GitHub Pages and I can usually get it to do what I want - with a combination of help from ChatGPT and reading the <a href="https://github.com/mmistakes/minimal-mistakes">source code</a>. I'm (slowly) building my own Static Site Generator (<a href="https://aphra.perlhacks.com/">Aphra</a>) in Perl. But, to be honest, I find that when I use it I can easily get distracted by adding new features rather than getting the site built.</p>
+<p>As I've hinted at, if I'm building a static site (and, it's surprising how often that's the case), it will be hosted on <a href="https://pages.github.com/">GitHub Pages</a>. It's not really aimed at end-users, but I know how to use it pretty well now. This weekend, I used the default mechanism that regenerates the site (using Jekyll) on every commit. But if I'm using Aphra or a custom site generator, I know I can use <a href="https://github.com/features/actions">GitHub Actions</a> to build and deploy the site.</p>
+<p>If I'm writing actual HTML, then I'm old-skool enough to still use <a href="https://getbootstrap.com/">Bootstrap</a> for CSS. There's probably something better out there now, but I haven't tried to work out what it is (feel free to let me know in the comments).</p>
+<p>For a long while, I used jQuery to add Javascript to my pages - until someone was kind enough to tell me that vanilla Javascript had mostly caught up and jQuery was no longer necessary. I understand Javascript. And with help from <a href="https://github.com/features/copilot">GitHub Copilot</a>, I can usually get it doing what I want pretty quickly.</p>
+<h2>SEO</h2>
+<p>Many years ago, I spent a couple of years working in the SEO group at Zoopla. So, now, I can't think about building a website without considering SEO.</p>
+<p>I quickly lose interest in the content side of SEO. Figuring out what my keywords are and making sure they're scattered through the content at the correct frequency, feels like it stifles my writing (maybe that's an area where ChatGPT can help) but I enjoy Technical SEO. So I like to make sure that all of my pages contain the correct structured data (usually <a href="https://json-ld.org/">JSON-LD</a>). I also like to ensure my sites all have useful <a href="https://ogp.me/">OpenGraph</a> headers. This isn't really SEO, I guess, but these headers control what people see when they share content on social media. So by making that as attractive as possible (a useful title and description, an attractive image) it encourages more sharing, which increases your site's visibility and, in around about way, improves SEO.</p>
+<p>I like to register all of my sites with <a href="https://ahrefs.com/">Ahrefs</a> - they will crawl my sites periodically and send me a long list of SEO improvements I can make.</p>
+<h2>Monitoring</h2>
+<p>I add <a href="https://analytics.google.com/">Google Analytics</a> to all of my sites. That's still the best way to find out how popular your site it and where your traffic is coming from. I used to be quite proficient with Universal Analytics, but I must admit I haven’t fully got the hang of Google Analytics 4 yet—so I’m probably only scratching the surface of what it can do.</p>
+<p>I also register all of my sites with <a href="https://search.google.com/search-console/about">Google Search Console</a>. That shows me information about how my site appears in the Google Search Index. I also link that to Google Analytics - so GA also knows what searches brought people to my sites.</p>
+<h2>Conclusion</h2>
+<p>I think that covers everything—though I’ve probably forgotten something. It might sound like a lot, but once you get into a rhythm, adding these extra touches doesn’t take long. And the additional insights you gain make it well worth the effort.</p>
+<p>If you’ve built a website recently, I’d love to hear about your approach. What tools and techniques do you swear by? Are there any must-have features or best practices I’ve overlooked? Drop a comment below or get in touch—I’m always keen to learn new tricks and refine my process. And if you're a small business owner looking for guidance on choosing a web developer, check out my new site—it might just save you from a costly mistake!</p>
+

@@ -1,0 +1,128 @@
+---
+- author: Ian Howlett
+  content: Ta-da list from 37signals is bad at this. 37 dickheads more like it! It
+    emails your password back to you if you forget it, and doesn't log in with a secure
+    connection either. Oh yes, and the user interface is abysmal too. Quite why this
+    company is held up as a darling of the new economy I will never know.
+  date: 2005-11-30 14:11:54
+  depth: 0
+  id: 1681
+  parent: 0
+  url: ''
+- author: Ian Howlett
+  content: Getty Images also emails your password back to you. Oh dear.
+  date: 2005-12-06 12:18:07
+  depth: 0
+  id: 1682
+  parent: 0
+  url: ''
+- author: Ian Howlett
+  content: And Bananalotto.com just emailed me my password <i>without me even asking</i>,
+    totally out of the blue, in an attempt to get me to visit the site again!
+  date: 2005-12-08 11:54:47
+  depth: 0
+  id: 1683
+  parent: 0
+  url: http://www.ianhowlett.com
+- author: Ian Howlett
+  content: Yet another example. Palisade software, who make the @Risk Excel plugin
+    for doing Monte Carlo simulation, emails your password back to you as soon as
+    you join their support forums. This type of problem seems very widespread. I hope
+    these companies feel named and shamed!
+  date: 2005-12-08 20:43:13
+  depth: 0
+  id: 1684
+  parent: 0
+  url: http://www.ianhowlett.com
+- author: Dave Cross
+  content: Ian,I hope you're passing these complaints back to the site owners.Maybe
+    we need a web site to list sites who are known to have bad password handling policies.
+  date: 2005-12-08 23:04:38
+  depth: 0
+  id: 1685
+  parent: 0
+  url: http://dave.org.uk
+- author: Chisel
+  content: "Funnily enough I've been thinking the same, so I finally got myself motivated
+    and created http://badpasswordpolicies.tumblr.com/ yesterday.\r\n\r\nOnly one
+    post so far; I've got a few of my own to add.\r\n\r\nI'm definitely open to submissions.\r\n\r\nI'd
+    also like to link to your Marvel stories if you don't fancy submitting them yourself."
+  date: 2014-05-01 09:06:51
+  depth: 1
+  id: 23866
+  parent: 1685
+  url: http://badpasswordpolicies.tumblr.com/
+- author: jdavidb
+  content: IIRC, Mailman (Python mailing list manager) has a distressing habit of
+    sending your username and password to you once a month.  But I haven't gotten
+    one of those in a while, so perhaps the feature has been removed in recent versions.  Or
+    maybe I'm not on any Mailman lists any more.
+  date: 2005-12-15 18:33:54
+  depth: 0
+  id: 1686
+  parent: 0
+  url: http://use.perl.org/~jdavidb/
+- author: Dave Cross
+  content: Ah yes. Mailman. I'd forgotten about that.When you sign up to a mailman
+    mailing list it does tell you that it will send your password to you in plain
+    text and warns you not to use a "valuable password". And I think that in later
+    versions you have the option to turn off the automatic monthly password reminder
+    emails.But, yes, all in all they have a ridiculously cavalier approach to passwords.
+  date: 2005-12-16 11:20:21
+  depth: 0
+  id: 1687
+  parent: 0
+  url: http://dave.org.uk
+- author: jarrado sweeting
+  content: you a thief give me back my password
+  date: 2006-06-25 19:02:22
+  depth: 0
+  id: 1688
+  parent: 0
+  url: ''
+- author: craig [barkingiguana.com]
+  content: I've seen poor password protection often enough in codebases that I wrote
+    about it from a developers point of view:<a href="http://barkingiguana.com/2009/08/03/securing-passwords-with-salt-pepper-and-rainbows"
+    rel="nofollow">http://barkingiguana.com/2009/08/03/securing-passwords-with-salt-pepper-and-rainbows</a>
+  date: 2010-07-28 12:25:00
+  depth: 0
+  id: 1689
+  parent: 0
+  url: ''
+- author: http://www.google.com/profiles/nikclayton
+  content: WRT to rule 2.What if your username is your e-mail address?
+  date: 2010-07-28 18:24:10
+  depth: 0
+  id: 1690
+  parent: 0
+  url: ''
+- author: Puffle
+  content: "I once added an (extremely superficial but not-unappreciated) layer of
+    security to a system by never having the email even say the word \"password\",
+    but instead \"access key\", or \"secret codeword\", or the like.\r\n(BUT: This
+    was a system where if the user couldn't figure that out, then they were too stupid
+    to be trusted to use the system.  And incidentally, hundreds of people have used
+    the system-- and I never  heard a word of confusion or complaint from anyone.)\r\n\r\nAlso,
+    I often say: \"The access key will be the first word of the next message you'll
+    get from me.\"\r\n...and then have just that next thing be a one-word message.\r\n\r\nLike
+    I say, superficial, but at least it makes it not among the very lowest-hanging
+    fruit.\r\n\r\n(Me saying \"first word\" is just so any appended \"FORWARDED BY
+    YAHOO MAIL HURRRRR\" won't be considered part of the password.)"
+  date: 2014-05-01 07:11:14
+  depth: 0
+  id: 23788
+  parent: 0
+  url: ''
+- author: Puffle
+  content: "I've thought of using ImageMagick to generate an image of the text of
+    the password, and emailing that...\r\nOr generating a heavily obfuscated file
+    in some document format which, when opened in a relevant application, nevertheless
+    does just express the code as the text: \"]5q3W3_B\", in Times Roman or something.\r\n\r\nI'm
+    not sure if these actually gain any advantage, other than hopefully losing the
+    attention of algorithms that assume that binary goo isn't going to contain a password.\r\n\r\nAdvice
+    is welcome."
+  date: 2014-05-01 07:17:28
+  depth: 0
+  id: 23794
+  parent: 0
+  url: ''

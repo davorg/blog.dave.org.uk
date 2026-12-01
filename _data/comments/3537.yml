@@ -1,0 +1,28 @@
+---
+- author: Randalf
+  content: Um, could it just be that the auto-incrementing ID column of Twitter users
+    table skipped values (which is not uncommon) and there were no users with those
+    IDs in the first place?
+  date: 2016-03-21 08:12:44
+  depth: 0
+  id: 709087
+  parent: 0
+  url: ''
+- author: Dave Cross
+  content: Yeah, that's possible - of course. I think I'll do some more analysis of
+    the gaps to see if any patterns emerge. From what I saw, it seems that there are
+    some quite large gaps towards the end of the range.
+  date: 2016-03-21 08:56:39
+  depth: 1
+  id: 709094
+  parent: 709087
+  url: http://dave.org.uk/
+- author: Erez Schatz
+  content: "<blockquote>(ID 99983 – the closest we have to 100,000) exactly nine months
+    later on 21st December 2006</blockquote>\r\n\r\nMissed it by a hair! I joined
+    January 2007."
+  date: 2016-03-21 08:54:04
+  depth: 0
+  id: 709093
+  parent: 0
+  url: ''

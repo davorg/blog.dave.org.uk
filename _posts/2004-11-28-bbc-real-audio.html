@@ -1,0 +1,21 @@
+---
+comments: true
+date: 2004-11-28 13:01:56
+layout: single
+permalink: /2004/11/bbc-real-audio.html
+render_with_liquid: false
+title: BBC Real Audio
+wordpress_comments: 17
+wordpress_id: 515
+categories: ["tech"]
+---
+
+<p>The BBC makes a lot of its output available as Real Audio streams on its web site, both as a programme is being broadcast and also for (usually) a week later.</p>
+<p>The BBC techs have done a lot of work to make this all nice and seamless. There's a BBC Radio Player web application that does its best to hide the fact that it's actually Real Player doing all the work.</p>
+<p>Of course, there are those of us who would be much happier just listening to the feeds in Real Player. There are even some of us who would like to <a href="http://www.benhammersley.com/weblog/2004/11/14/releasing_radiopod.html">save a stream and convert it into an MP3</a>.</p>
+<p>But it can take a bit of work do get to the actual stream URL. It's not actually difficult, but there's a bit of work involved. And it gets a bit boring and repetitive if you want to listen to a few of them.</p>
+<p>So I spent a couple of hours last night knocking up a program that would do away with all this drudgery. <a href="https://github.com/davorg/get-streams/">get_streams</a> spiders the BBC radio web site and extracts all the Real Audio streams that it finds. I've run the program and dumped the results to <a href="http://dave.org.uk/streams/">a web page</a>.</p>
+<p>There are a still a few bugs. Or rather there are still a few inconsistancies in the BBC's HTML that I need to work around (currently it's not picking up the Today Programme feeds, which is a bit of a major hole) but I thought it was useful enough to release anyway.</p>
+<p>Share and Enjoy.</p>
+<p><b>Update:</b> The Today Programme problem is fixed. I think we're now getting all of the feeds. There are just a few problems left with the labels.</p>
+
