@@ -1,14 +1,18 @@
 ---
 author:
-  bio: A short biography goes here.
-  location: Your Location
-  name: Your Name
+  bio: A human
+  location: London
+  name: Dave Cross
+
 baseurl: ''
+
 category_archive:
   path: /categories/
   type: liquid
+
 comments:
   provider: wordpress
+
 defaults:
 - scope:
     path: ''
@@ -18,30 +22,51 @@ defaults:
     show_date: true
     read_time: true
     related: true
+    author_profile: true
+    share: true
+    comments: true
+
+home:
+  feature_latest: true
+  card_count: 3
+
+list_teasers: true
+
 description: In which someone you've never heard of writes about things you have no
   interest in
+
 exclude:
 - Gemfile
 - Gemfile.lock
 - README.md
 - vendor
+
 include:
 - _pages
+
 paginate: 10
+
 paginate_path: /page:num/
+
 plugins:
 - jekyll-remote-theme
 - jekyll-include-cache
 - jekyll-paginate
 - jekyll-feed
 - jekyll-sitemap
-remote_theme: davorg/minimal-improvements@v0.2.0
+
+remote_theme: davorg/minimal-improvements@v0.5.0
+
 search: true
+
 tag_archive:
   path: /tags/
   type: liquid
+
 timezone: Europe/London
+
 title: Davblog
+
 url: https://blog.dave.org.uk
 
 # Google Analytics 4: uncomment and replace the measurement ID.
