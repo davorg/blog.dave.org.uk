@@ -132,5 +132,10 @@ realise it's a bad time of the year to get a response from a customer
 support department. But I live in hope that it will be fixed before long
 and I get some kind of refund.
 
+Of course, if I were sufficiently unhappy with the service I was getting from
+my electricity supplier, I could switch to another company. But Thames Water is
+a regional monopoly. They don't even have to worry about losing me as a
+customer.
+
 I'll let you know what happens.
 
